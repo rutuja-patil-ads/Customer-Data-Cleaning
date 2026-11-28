@@ -1,0 +1,1526 @@
+Order_ID,Customer_ID,Customer_Name,Gender,Age,City,Product_Category,Product,Quantity,Unit_Price,Order_Date,Payment_Method,Order_Status
+ORD10876,CUST1049,Meera Kulkarni,Male,54,Chhatrapati Sambhajinagar,Grocery,Tea,5,238.63,22-09-2025,Credit Card,Completed
+ORD11213,CUST1211,Pooja Desai,Male,39,Nagpur,Grocery,Cooking Oil,4,161.16,10-11-2025,Cash,Completed
+ORD11241,CUST1152,Rahul Kulkarni,Female,19,Chhatrapati Sambhajinagar,Electronics,Smartphone,6,20232.98,12-09-2025,Cash,Pending
+ORD10173,CUST1083,Omkar Joshi,Male,44,Kolhapur,Fashion,Jeans,2,1538.27,27-01-2025,Debit Card,Completed
+ORD10660,CUST1189,Neha Shah,Female,46,Nashik,Fashion,Jeans,7,1218.07,28-11-2025,Cash,Completed
+ORD11122,CUST1129,Sara Sharma,Male,50,Pune,Fashion,Jacket,1,3162.25,03-03-2025,UPI,Completed
+ORD11227,CUST1174,Tara Sharma,Other,38,Pune,Electronics,Smartphone,4,19100.19,05-05-2025,Cash,Completed
+ORD11024,CUST1228,Pooja Shah,Female,-5,Kolhapur,Home & Kitchen,Cookware Set,7,2215.08,14-07-2025,Net Banking,Completed
+ORD10042,CUST1240,Aditya Sharma,Female,32,Kolhapur,Fashion,Jeans,5,1642.9,31-01-2025,Credit Card,Completed
+ORD11330,CUST1067,Sara Shah,Male,21,Nashik,Electronics,Smartwatch,4,5274.57,25-08-2025,Credit Card,Completed
+ORD11161,CUST1098,Rahul Kulkarni,Female,29,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,1,1963.32,04-11-2025,Cash,Shipped
+ORD10935,CUST1057,Kunal Desai,Male,57,Nagpur,Home & Kitchen,Mixer,4,2662.35,08-01-2025,Debit Card,Completed
+ORD10557,CUST1033,Meera Rao,Male,37,Thane,Beauty,Shampoo,7,327.81,03-10-2025,Net Banking,Completed
+ORD10225,CUST1213,Omkar Kulkarni,Male,53,Thane,Home & Kitchen,Bedsheet,3,808.79,27-01-2025,Credit Card,Returned
+ORD10132,CUST1100,Isha Desai,Male,46,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,3,186.46,30-08-2025,UPI,Completed
+ORD11358,CUST1220,Neha Patil,Male,37,Mumbai,Beauty,Moisturizer,3,431.94,04-07-2025,Debit Card,Pending
+ORD10202,CUST1229,Meera Shah,Male,33,Aurangabad,Electronics,Smartwatch,1,5278.31,16-08-2025,Credit Card,Completed
+ORD10026,CUST1039,Rohan Rao,Female,60,Thane,Electronics,Laptop,4,46771.46,17-11-2025,,Completed
+ORD10817,CUST1040,Aditya Desai,Male,36,Pune,Electronics,Smartphone,4,17995.23,01-04-2025,Debit Card,Completed
+ORD11012,CUST1153,Pooja Jadhav,Male,48,Kolhapur,Grocery,Biscuits,6,36.41,10-06-2025,Credit Card,Returned
+ORD10951,CUST1194,Rahul Kulkarni,Male,31,Pune,Grocery,Cooking Oil,2,159.82,30-05-2025,Debit Card,Shipped
+ORD10789,CUST1067,Tara Khan,Female,26,Chhatrapati Sambhajinagar,Grocery,Biscuits,2,38.89,05-09-2025,Cash,Completed
+ORD10798,CUST1109,Rahul Patil,Female,55,Nagpur,Home & Kitchen,Mixer,5,2918.31,21-11-2025,Debit Card,Cancelled
+ORD11428,CUST1078,Anaya Patil,Male,56,Aurangabad,Fashion,Jeans,5,1257.67,29-11-2025,Cash,Shipped
+ORD10687,CUST1144,Aarav Jadhav,Female,34,Nagpur,Fashion,T-Shirt,7,680.26,10-09-2025,Debit Card,Cancelled
+ORD11496,CUST1204,Kunal Khan,,60,Nagpur,Beauty,Shampoo,2,312.05,15-03-2025,Cash,Shipped
+ORD10404,CUST1144,Priya Kulkarni,Male,64,Aurangabad,Fashion,Jacket,6,3269.05,12-06-2025,Net Banking,Completed
+ORD11418,CUST1168,Rohan Rao,Female,55,Nagpur,Grocery,Rice,2,68.39,27-01-2025,Credit Card,Pending
+ORD11266,CUST1197,Sneha Sharma,Female,29,Pune,Home & Kitchen,Lamp,4,668.94,not available,UPI,Completed
+ORD10799,CUST1071,Rohan Kulkarni,Female,63,Nashik,Fashion,T-Shirt,2,696.74,18-09-2025,Cash,Shipped
+ORD10992,CUST1017,Priya More,,25,Chhatrapati Sambhajinagar,Fashion,Jacket,6,2794.62,23-03-2025,Cash,Completed
+ORD10047,CUST1214,Maya Joshi,Male,38,Nagpur,Beauty,Shampoo,5,323.63,05-12-2025,,Pending
+ORD10212,CUST1233,Dev Khan,Male,52,Thane,Home & Kitchen,Cookware Set,6,2081.35,28-04-2025,UPI,Completed
+ORD10333,CUST1084,Neha Kulkarni,Female,62,Nashik,Home & Kitchen,Mixer,3,2233.84,23-08-2025,Credit Card,Completed
+ORD10739,CUST1245,Vikram Khan,Male,19,Thane,Home & Kitchen,Bedsheet,7,1015.68,02-12-2025,Debit Card,Shipped
+ORD11357,CUST1161,Maya Khan,Male,40,Nashik,Home & Kitchen,Lamp,4,769.13,07-01-2025,Debit Card,Completed
+ORD10535,CUST1121,Anaya Shah,Female,53,,Grocery,Rice,0,87.74,01-02-2025,Debit Card,Cancelled
+ORD10383,CUST1095,Kabir Desai,Female,23,Aurangabad,Electronics,Smartwatch,4,5277.76,24-09-2025,Net Banking,Shipped
+ORD10549,CUST1014,Aarav Khan,Male,51,Chhatrapati Sambhajinagar,Beauty,Moisturizer,3,400.53,13-12-2025,Debit Card,Completed
+ORD10917,CUST1195,Pooja Joshi,Male,55,Chhatrapati Sambhajinagar,Beauty,Face Wash,3,257.89,30-01-2025,Net Banking,Shipped
+ORD10352,CUST1162,Sara Jadhav,Male,65,Pune,Fashion,Jacket,6,2493.78,21-02-2025,Net Banking,Completed
+ORD11467,CUST1154,Kunal More,Male,36,Thane,Fashion,Jacket,6,2542.22,30-04-2025,Net Banking,Shipped
+ORD10538,CUST1037,Pooja Kulkarni,Male,61,Pune,Electronics,Headphones,4,1903.07,20-03-2025,Credit Card,Completed
+ORD10542,CUST1111,Sneha More,Female,21,Pune,Grocery,Tea,2,249.7,24-08-2025,UPI,Completed
+ORD10437,CUST1234,Rohan Kulkarni,Female,18,Chhatrapati Sambhajinagar,Fashion,Jeans,7,1351.1,22-01-2025,Cash,Shipped
+ORD10273,CUST1166,Sara Kulkarni,Female,23,Mumbai,Fashion,Shoes,2,2364.08,08-11-2025,Credit Card,Completed
+ORD10399,CUST1166,Aarav Kulkarni,Male,53,Nashik,Beauty,Face Wash,6,273.05,21-11-2025,UPI,Completed
+ORD10380,CUST1039,Maya Shah,Male,49,Nashik,Electronics,Smartphone,6,21311.89,23-09-2025,Cash,Shipped
+ORD10278,CUST1114,Kunal Desai,Male,33,Kolhapur,Electronics,Headphones,6,1866.02,06-03-2025,UPI,Completed
+ORD10279,CUST1073,Sneha Khan,Female,63,Pune,Fashion,Jacket,1,2697.35,24-12-2025,UPI,Shipped
+ORD10337,CUST1115,Neha Shah,Female,61,Aurangabad,Grocery,Tea,1,248.07,23-05-2025,Credit Card,Completed
+ORD10864,CUST1094,Priya Joshi,Female,27,Kolhapur,Electronics,Laptop,6,50455.52,18-08-2025,Cash,Completed
+ORD10392,CUST1068,Anaya Desai,Male,25,Mumbai,Fashion,Shoes,5,2407.95,02-09-2025,UPI,Completed
+ORD10443,CUST1162,Sara Rao,Male,60,Mumbai,Grocery,Cooking Oil,6,138.26,10-03-2025,Cash,Completed
+ORD10217,CUST1163,Kunal Kulkarni,Male,33,Pune,Beauty,Face Wash,7,243.55,20-09-2025,Credit Card,Completed
+ORD10820,CUST1187,Aarav Jadhav,Female,49,Aurangabad,Beauty,Sunscreen,2,629.38,21-03-2025,Cash,Completed
+ORD10714,CUST1015,Priya Desai,Male,65,Kolhapur,Electronics,Headphones,5,2005.25,19-06-2025,Credit Card,Completed
+ORD10030,CUST1093,Vikram Patil,Female,64,Nagpur,Grocery,Biscuits,4,39.29,11-02-2025,Debit Card,Completed
+ORD11425,CUST1246,Sneha Khan,Female,21,Nashik,Home & Kitchen,Cookware Set,7,2008.82,21-02-2025,UPI,Completed
+ORD11365,CUST1214,Meera Patil,Female,62,Chhatrapati Sambhajinagar,Electronics,Laptop,7,57753.6,03-08-2025,Cash,Completed
+ORD11331,CUST1140,Omkar More,,59,Nagpur,Grocery,Rice,3,70.85,23-04-2025,Cash,Completed
+ORD10104,CUST1154,Neha Rao,Male,45,Pune,Fashion,Jeans,6,1562.81,07-09-2025,Cash,Shipped
+ORD11191,CUST1027,Kabir Kulkarni,Male,,Nagpur,Beauty,Moisturizer,3,395.22,09-01-2025,Net Banking,Completed
+ORD10407,CUST1224,Sara Jadhav,,32,Nagpur,Fashion,Jeans,2,1442.79,17-11-2025,Net Banking,Shipped
+ORD10316,CUST1041,Aarav Kulkarni,Female,23,Thane,Electronics,Smartwatch,3,3925.76,09-02-2025,Cash,Completed
+ORD11072,CUST1185,Aditya More,Male,35,Mumbai,Grocery,Biscuits,5,43.06,14-03-2025,UPI,Returned
+ORD10643,CUST1204,Omkar More,Female,24,Kolhapur,Grocery,Biscuits,5,45.42,14-06-2025,Debit Card,Shipped
+ORD10238,CUST1208,Maya Desai,Female,47,Nagpur,Electronics,Smartwatch,3,4273.66,13-06-2025,UPI,Completed
+ORD10428,CUST1185,Vikram Joshi,Female,23,Kolhapur,Electronics,Smartwatch,5,5208.59,25-11-2025,Net Banking,Cancelled
+ORD10533,CUST1156,Isha Khan,Male,28,Mumbai,Electronics,Headphones,3,1828.29,16-07-2025,Net Banking,Returned
+ORD10285,CUST1207,Rahul Rao,Female,51,Nagpur,Beauty,Moisturizer,6,412.54,06-01-2025,UPI,Returned
+ORD11130,CUST1131,Meera Joshi,Male,49,Thane,Electronics,Smartphone,1,21024.29,03-12-2025,Cash,Shipped
+ORD10872,CUST1004,Kabir Kulkarni,Male,44,,Grocery,Rice,6,73.7,26-02-2025,UPI,Completed
+ORD11388,CUST1205,Aditya Patil,Male,20,Nashik,Electronics,Headphones,2,1627.17,04-09-2025,Cash,Completed
+ORD11128,CUST1180,Maya Shah,Male,48,Thane,Electronics,Headphones,1,1831.94,22-02-2025,Net Banking,Returned
+ORD10692,CUST1159,Aditya Sharma,Male,45,Kolhapur,Home & Kitchen,Bedsheet,7,954.09,21-04-2025,Cash,Completed
+ORD11173,CUST1228,Sneha Khan,Other,18,Nagpur,Grocery,Tea,7,287.64,09-07-2025,Debit Card,Completed
+ORD10095,CUST1162,Sneha Jadhav,Male,22,Aurangabad,Beauty,Sunscreen,5,557.11,17-03-2025,UPI,Shipped
+ORD10513,CUST1008,Aditya Patil,Male,35,Kolhapur,electronics,Headphones,5,2152.4,23-06-2025,Credit Card,Shipped
+ORD10417,CUST1109,Priya Shah,Male,30,Aurangabad,Fashion,Shoes,1,2347.42,10-06-2025,UPI,Completed
+ORD10066,CUST1247,Rahul Rao,Male,37,Nashik,Home & Kitchen,Bedsheet,3,905.5,27-08-2025,Cash,Completed
+ORD10947,CUST1169,Arjun Khan,Female,55,Aurangabad,Beauty,Face Wash,5,230.85,09-09-2025,Net Banking,Shipped
+ORD11481,CUST1162,Anaya Kulkarni,Male,31,Mumbai,Beauty,Moisturizer,5,454.82,10-04-2025,Net Banking,Completed
+ORD11410,CUST1108,Anaya More,Female,32,Nashik,Fashion,Jeans,4,1270.08,04-03-2025,Credit Card,Pending
+ORD11411,CUST1053,Maya Khan,Female,33,Pune,Electronics,Headphones,2,1763.91,22-08-2025,Debit Card,Cancelled
+ORD10658,CUST1213,Aditya Jadhav,Female,20,Thane,Beauty,Sunscreen,1,547.78,15-10-2025,Cash,Cancelled
+ORD11043,CUST1040,Meera Sharma,Female,58,Nagpur,Grocery,Biscuits,3,35.89,16-05-2025,Credit Card,Completed
+ORD10971,CUST1123,Tara Khan,Female,64,Nashik,Grocery,Cooking Oil,5,free,14-03-2025,Cash,Completed
+ORD11125,CUST1162,Vikram More,Female,43,Kolhapur,Grocery,Biscuits,2,47.95,27-11-2025,Cash,Shipped
+ORD10693,CUST1170,Sneha Rao,Female,18,Aurangabad,Fashion,T-Shirt,4,617.6,04-08-2025,Cash,Pending
+ORD11051,CUST1092,Rahul Jadhav,Male,62,Chhatrapati Sambhajinagar,Beauty,Moisturizer,5,532.06,30-04-2025,Credit Card,Completed
+ORD11083,CUST1030,Kabir Khan,Male,59,Aurangabad,Fashion,Jacket,5,3094.69,21-03-2025,UPI,Completed
+ORD10721,CUST1152,Maya Joshi,Female,53,Mumbai,Grocery,Tea,3,257.62,22-10-2025,Credit Card,Completed
+ORD10852,CUST1226,Maya Joshi,Male,55,Kolhapur,Beauty,Face Wash,4,236.8,05-05-2025,Cash,Completed
+ORD11228,CUST1184,Vikram Joshi,Female,29,Aurangabad,Electronics,Laptop,1,47411.53,08-12-2025,Cash,Shipped
+ORD10336,CUST1240,Arjun Joshi,Female,23,Kolhapur,Electronics,Headphones,4,1751.35,05-05-2025,Debit Card,Completed
+ORD10861,CUST1210,Isha More,Female,30,Aurangabad,Beauty,Shampoo,5,324.64,13-07-2025,Debit Card,Shipped
+ORD10472,CUST1229,Priya Desai,Female,32,Kolhapur,Grocery,Tea,3,241.56,30-09-2025,Net Banking,Cancelled
+ORD10563,CUST1119,Rohan Patil,Male,28,Nagpur,Electronics,Smartphone,5,20998.39,27-08-2025,Credit Card,Completed
+ORD11141,CUST1127,Sara Shah,Female,49,Aurangabad,Fashion,Shoes,6,2170.67,18-05-2025,Net Banking,Shipped
+ORD10457,CUST1132,Tara Shah,Female,55,Mumbai,Home & Kitchen,Lamp,2,765.8,22-01-2025,UPI,Cancelled
+ORD11201,CUST1171,Priya Joshi,Female,26,Aurangabad,Grocery,Tea,5,221.22,26-03-2025,Debit Card,Completed
+ORD10839,CUST1174,Isha Jadhav,Female,38,Pune,Electronics,Smartwatch,3,5077.17,07-02-2025,UPI,Completed
+ORD11420,CUST1078,Vikram Sharma,Male,47,Nagpur,Fashion,T-Shirt,7,720.11,27-01-2025,Cash,Completed
+ORD10402,CUST1002,Isha More,Male,25,,Home & Kitchen,Lamp,5,742.33,23-12-2025,UPI,Completed
+ORD10840,CUST1209,Arjun Rao,Male,64,Aurangabad,Electronics,Smartwatch,4,4270.69,29-05-2025,UPI,Completed
+ORD10111,CUST1090,Sara Sharma,,35,Nashik,Beauty,Shampoo,1,305.8,26-02-2025,UPI,Completed
+ORD10294,CUST1079,Pooja Jadhav,Female,29,Nashik,Fashion,Jeans,2,1430.87,02-12-2025,Cash,Returned
+ORD11120,CUST1189,Neha Desai,Male,50,Nagpur,Grocery,Rice,2,81.54,21-01-2025,UPI,Completed
+ORD10038,CUST1230,Sneha More,Male,52,Kolhapur,Electronics,Headphones,6,1533.14,06-10-2025,Cash,Shipped
+ORD10662,CUST1175,Tara Rao,Male,47,Thane,Fashion,Jeans,1,1635.09,05-08-2025,,Shipped
+ORD10606,CUST1088,Priya Patil,Female,29,Chhatrapati Sambhajinagar,Fashion,T-Shirt,5,595.98,17-01-2025,Cash,Completed
+ORD11477,CUST1134,Aarav Shah,Female,34,Nagpur,Home & Kitchen,Lamp,7,674.51,15-09-2025,Credit Card,Completed
+ORD11062,CUST1249,Arjun Sharma,Female,43,Thane,Fashion,T-Shirt,1,767.4,03-01-2025,Cash,Pending
+ORD10865,CUST1216,Dev Kulkarni,Male,54,Kolhapur,Beauty,Shampoo,2,378.32,30-08-2025,Net Banking,Pending
+ORD11430,CUST1174,Rahul Jadhav,Female,18,Kolhapur,Beauty,Sunscreen,2,473.24,28-05-2025,Credit Card,Shipped
+ORD11392,CUST1067,Vikram Sharma,Male,36,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,3,725.47,22-12-2025,UPI,Completed
+ORD10685,CUST1070,Anaya More,Female,46,Mumbai,Beauty,Sunscreen,6,503.01,25-08-2025,UPI,Completed
+ORD11429,CUST1243,Isha Kulkarni,Female,50,Nashik,Electronics,Smartwatch,1,4198.06,27-04-2025,Cash,Shipped
+ORD10147,CUST1088,Kabir Khan,Female,24,Pune,Fashion,Shoes,6,2436.01,14-09-2025,Cash,Completed
+ORD10650,CUST1082,Sneha Joshi,Female,40,Kolhapur,Grocery,Tea,4,276.17,31-05-2025,UPI,Shipped
+ORD11187,CUST1161,Rahul More,Male,32,Mumbai,Fashion,Jeans,6,1241.03,14-06-2025,Net Banking,Completed
+ORD10257,CUST1041,Rahul Desai,Female,36,Thane,Fashion,T-Shirt,5,619.85,24-06-2025,Debit Card,Shipped
+ORD10505,CUST1153,Pooja Khan,Male,45,Nashik,Beauty,Face Wash,6,275.34,11-01-2025,Debit Card,Shipped
+ORD10120,CUST1071,Dev Sharma,Male,58,Pune,Grocery,Biscuits,7,37.82,14-09-2025,Cash,Shipped
+ORD10326,CUST1083,Kabir Patil,Female,50,Mumbai,Grocery,Biscuits,3,45.86,15-06-2025,Net Banking,Pending
+ORD10061,CUST1191,Tara Desai,Male,35,Aurangabad,Fashion,T-Shirt,4,741.46,04-09-2025,Debit Card,Completed
+ORD10357,CUST1162,Isha Joshi,Female,45,Mumbai,Fashion,T-Shirt,6,732.35,14-09-2025,Credit Card,Pending
+ORD10715,CUST1119,Aarav Desai,Female,21,Aurangabad,Electronics,Laptop,6,59709.66,08-09-2025,UPI,Completed
+ORD11296,CUST1211,Sara Jadhav,Male,42,Chhatrapati Sambhajinagar,Grocery,Biscuits,2,39.64,26-06-2025,Credit Card,Shipped
+ORD11466,CUST1207,Kabir Sharma,Female,65,Pune,Home & Kitchen,Mixer,1,2347.69,29-05-2025,Cash,Completed
+ORD10286,CUST1245,Sneha Kulkarni,Male,28,Aurangabad,Fashion,Jeans,3,1502.98,22-06-2025,UPI,Cancelled
+ORD10795,CUST1207,Rohan Desai,Male,59,Nagpur,Beauty,Sunscreen,7,,27-12-2025,UPI,Completed
+ORD11269,CUST1090,Kabir Jadhav,Male,33,Aurangabad,Home & Kitchen,Mixer,4,2931.7,12-05-2025,Debit Card,Completed
+ORD10709,CUST1134,Omkar Desai,Male,29,Nagpur,Fashion,Jeans,4,1405.13,12-11-2025,Net Banking,Shipped
+ORD10082,CUST1084,Sneha Sharma,Male,23,Nagpur,Fashion,Jacket,7,2491.63,18-01-2025,Credit Card,Completed
+ORD10431,CUST1080,Pooja Shah,Female,56,Pune,Electronics,Headphones,1,1884.39,24-01-2025,Debit Card,Completed
+ORD11168,CUST1164,Kunal Patil,Male,57,Nagpur,Grocery,Rice,6,79.32,19-01-2025,UPI,Cancelled
+ORD11254,CUST1152,Kabir Desai,Male,28,Kolhapur,Beauty,Moisturizer,2,466.09,10-06-2025,Debit Card,Pending
+ORD10138,CUST1102,Kunal Patil,Male,50,Pune,Beauty,Moisturizer,4,391.45,22-07-2025,Credit Card,Cancelled
+ORD11190,CUST1116,Omkar Desai,Male,41,Pune,Grocery,Biscuits,2,40.91,30-12-2025,Credit Card,Pending
+ORD11452,CUST1056,Sara Joshi,Male,56,Pune,Home & Kitchen,Cookware Set,6,2262.49,11-06-2025,UPI,Completed
+ORD10044,CUST1219,Maya Jadhav,Other,65,Nashik,Home & Kitchen,Bedsheet,5,905.93,01-06-2025,Cash,Shipped
+ORD10899,CUST1148,Arjun Desai,Other,36,Pune,Fashion,Jeans,7,1255.41,28-08-2025,UPI,Completed
+ORD10024,CUST1147,Sara Rao,Female,50,Aurangabad,Electronics,Headphones,7,1889.56,08-07-2025,UPI,Completed
+ORD11126,CUST1170,Rahul Jadhav,Female,20,Kolhapur,Home & Kitchen,Bedsheet,5,813.06,21-04-2025,Debit Card,Completed
+ORD10345,CUST1191,Meera More,Female,37,Aurangabad,Beauty,Shampoo,6,328.34,29-12-2025,Debit Card,Completed
+ORD10233,CUST1060,Rahul Rao,Female,25,Pune,Beauty,Shampoo,6,330.05,01-08-2025,Debit Card,Shipped
+ORD10319,CUST1126,Arjun Shah,Other,28,Aurangabad,Electronics,Smartphone,4,15839.01,14-06-2025,Net Banking,Completed
+ORD10576,CUST1152,Vikram Desai,Male,44,Nashik,Home & Kitchen,Bedsheet,3,886.91,01-10-2025,Cash,Completed
+ORD10536,CUST1049,Anaya Patil,Male,58,Mumbai,Grocery,Rice,2,90.27,27-07-2025,Cash,Cancelled
+ORD10867,CUST1187,Neha Kulkarni,Female,49,Kolhapur,Fashion,Shoes,1,,09-04-2025,Credit Card,Completed
+ORD10816,CUST1200,Kabir Patil,Male,24,,Electronics,Headphones,4,1775.86,14-02-2025,Cash,Completed
+ORD10862,CUST1217,Maya Jadhav,Male,41,Aurangabad,Beauty,Shampoo,6,275.16,04-10-2025,Net Banking,Completed
+ORD10751,CUST1220,Sneha Sharma,Female,59,Aurangabad,Home & Kitchen,Bedsheet,2,791.73,17-04-2025,Credit Card,Completed
+ORD11396,CUST1167,Rahul Rao,Female,38,Chhatrapati Sambhajinagar,Home & Kitchen,Bedsheet,6,903.32,06-05-2025,UPI,Completed
+ORD10713,CUST1017,Arjun Joshi,,55,Thane,Beauty,Sunscreen,4,658.51,09-07-2025,Cash,Completed
+ORD11299,CUST1241,Sara Jadhav,Female,20,Chhatrapati Sambhajinagar,Beauty,Face Wash,4,259.14,08-10-2025,Cash,Completed
+ORD11291,CUST1175,Sneha Joshi,Male,54,Mumbai,Grocery,Rice,6,70.36,28-04-2025,Debit Card,Shipped
+ORD11486,CUST1241,Priya Khan,Male,45,Kolhapur,Beauty,Moisturizer,3,426.63,22-04-2025,Net Banking,Completed
+ORD11371,CUST1058,Dev More,,150,Aurangabad,Fashion,Shoes,6,2088.68,15-02-2025,Debit Card,Completed
+ORD11027,CUST1086,Neha Kulkarni,Male,18,Pune,Home & Kitchen,Mixer,5,2803.29,20-12-2025,UPI,Completed
+ORD10408,CUST1044,Rohan More,Male,34,Mumbai,Electronics,Laptop,6,48781.13,17-05-2025,Debit Card,Completed
+ORD11391,CUST1118,Pooja More,Male,34,Nashik,Electronics,Headphones,6,1656.64,09-02-2025,Cash,Completed
+ORD11058,CUST1181,Arjun Patil,Male,57,Kolhapur,Grocery,Tea,2,284.09,05-08-2025,UPI,Returned
+ORD10958,CUST1227,Rahul Kulkarni,Male,33,Thane,Grocery,Tea,3,,24-10-2025,UPI,Completed
+ORD11132,CUST1199,Meera Desai,,44,Thane,Beauty,Sunscreen,4,588.16,07-07-2025,Net Banking,Completed
+ORD10324,CUST1194,Neha Patil,Female,59,Aurangabad,Grocery,Tea,7,271.31,01-12-2025,Cash,Completed
+ORD10231,CUST1107,Dev Jadhav,Male,37,,Beauty,Sunscreen,7,552.07,21-07-2025,Net Banking,Completed
+ORD10902,CUST1206,Aditya Kulkarni,Female,,Pune,Home & Kitchen,Lamp,5,736.84,25-03-2025,Cash,Pending
+ORD10440,CUST1025,Vikram Kulkarni,Male,25,Nagpur,Fashion,Jacket,3,2964.31,24-02-2025,,Cancelled
+ORD10904,CUST1025,Maya Joshi,Male,30,Aurangabad,Home & Kitchen,Mixer,4,2692.61,28-09-2025,Cash,Completed
+ORD11006,CUST1190,Tara Shah,Female,48,Aurangabad,Electronics,Smartwatch,6,4115.02,07-10-2025,Net Banking,Completed
+ORD10710,CUST1138,Meera Patil,Male,50,Nagpur,Electronics,Smartwatch,1,4981.36,01-02-2025,Cash,Completed
+ORD11255,CUST1110,Kunal Kulkarni,Female,18,Thane,Grocery,Cooking Oil,2,183.39,15-02-2025,Credit Card,Pending
+ORD11404,CUST1114,Tara Kulkarni,Female,23,Nashik,Beauty,Sunscreen,6,520.08,04-03-2025,Net Banking,Completed
+ORD10910,CUST1135,Kunal Joshi,Male,43,Pune,Electronics,Smartwatch,5,5116.32,25-03-2025,Cash,Completed
+ORD10073,CUST1045,Meera Sharma,Female,44,Nagpur,Beauty,Face Wash,4,283.88,08-01-2025,Debit Card,Completed
+ORD11192,CUST1223,Dev More,Female,41,Nashik,Beauty,Moisturizer,5,496.48,22-07-2025,Net Banking,Shipped
+ORD11095,CUST1152,Pooja Desai,Female,61,Nashik,Fashion,Jacket,6,2594.89,23-10-2025,Net Banking,Completed
+ORD10696,CUST1104,Aarav More,Male,58,Nashik,Grocery,Tea,3,239.58,28-08-2025,Net Banking,Pending
+ORD10137,CUST1009,Neha Jadhav,Male,52,Chhatrapati Sambhajinagar,Electronics,Laptop,6,59543.66,20-08-2025,Debit Card,Returned
+ORD10582,CUST1241,Pooja Desai,Male,37,Kolhapur,Electronics,Smartwatch,4,5072.44,29-06-2025,UPI,Shipped
+ORD10890,CUST1188,Meera Desai,Male,52,Nashik,Grocery,Biscuits,7,37.57,13-07-2025,UPI,Completed
+ORD10325,CUST1172,Sara Kulkarni,Other,18,Aurangabad,Beauty,Moisturizer,4,477.68,29-05-2025,Net Banking,Completed
+ORD10724,CUST1178,Priya Patil,Male,39,Pune,Home & Kitchen,Lamp,6,650.63,20-11-2025,Credit Card,Completed
+ORD10499,CUST1139,Sneha Joshi,Female,26,Aurangabad,Fashion,T-Shirt,5,691.05,02-12-2025,Credit Card,Pending
+ORD11203,CUST1212,Arjun Sharma,Female,54,Aurangabad,Fashion,Jeans,2,1241.85,26-10-2025,Credit Card,Completed
+ORD11150,CUST1092,Isha Desai,Male,20,Kolhapur,Fashion,Jeans,7,1393.68,26-12-2025,Credit Card,Shipped
+ORD11076,CUST1204,Kabir Shah,Male,29,Mumbai,Fashion,T-Shirt,4,694.62,11-03-2025,Net Banking,Completed
+ORD10529,CUST1090,Aarav Kulkarni,Male,36,Aurangabad,Home & Kitchen,Mixer,5,2972.23,28-02-2025,Credit Card,Completed
+ORD10293,CUST1078,Arjun Jadhav,Female,40,Aurangabad,Fashion,T-Shirt,7,736.86,10-09-2025,Debit Card,Pending
+ORD10803,CUST1033,Neha Shah,Female,48,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,2,623.57,19-08-2025,Cash,Returned
+ORD11450,CUST1243,Isha Shah,Female,47,Pune,Home & Kitchen,Lamp,4,557.11,25-06-2025,Credit Card,Completed
+ORD11437,CUST1088,Rahul Sharma,Female,47,Nagpur,Beauty,Shampoo,2,364.82,03-05-2025,Credit Card,Cancelled
+ORD10509,CUST1086,Kunal Kulkarni,Male,33,Nashik,Beauty,Face Wash,6,272.12,25-10-2025,Cash,Completed
+ORD11407,CUST1209,Aarav Jadhav,Female,18,Nashik,Beauty,Moisturizer,4,527.28,19-04-2025,Credit Card,Pending
+ORD10524,CUST1135,Pooja More,Female,23,Kolhapur,Home & Kitchen,Mixer,3,2556.66,03-07-2025,Debit Card,Shipped
+ORD10046,CUST1207,Dev Joshi,Female,61,Aurangabad,Home & Kitchen,Lamp,6,774.4,10-10-2025,Cash,Shipped
+ORD10199,CUST1191,Rahul Shah,Female,30,Nashik,Fashion,Jacket,3,2531.22,05-01-2025,UPI,Cancelled
+ORD11022,CUST1021,Anaya Jadhav,Female,46,Pune,Electronics,Headphones,5,1651.83,27-03-2025,Net Banking,Completed
+ORD10074,CUST1197,Aarav Patil,Female,61,Mumbai,Grocery,Biscuits,7,44.13,01-09-2025,Credit Card,Completed
+ORD10467,CUST1234,Kabir More,Male,54,Mumbai,Fashion,Shoes,2,2347.18, ,Credit Card,Completed
+ORD11352,CUST1043,Sara Patil,Female,23,Nagpur,Fashion,Shoes,5,1922.63,18-01-2025,Debit Card,Completed
+ORD10371,CUST1067,Dev Rao,Female,24,Nashik,Electronics,Smartwatch,2,5231.01,01-05-2025,UPI,Completed
+ORD10100,CUST1024,Kabir Patil,Male,36,Mumbai,Beauty,Moisturizer,6,409.27,14-04-2025,Debit Card,Cancelled
+ORD10677,CUST1144,Isha Shah,Male,18,Chhatrapati Sambhajinagar,Electronics,Smartphone,2,17328.81,26-10-2025,Cash,Completed
+ORD10460,CUST1250,Priya Khan,Male,36,Pune,Electronics,Smartphone,7,20288.64,30-05-2025,UPI,Returned
+ORD10276,CUST1048,Kabir Khan,Female,48,Nagpur,Electronics,Smartwatch,1,5116.2,09-09-2025,Cash,Completed
+ORD10506,CUST1029,Sneha Sharma,Male,51,Nagpur,Electronics,Smartwatch,7,,13-05-2025,Credit Card,Completed
+ORD10130,CUST1087,Aarav Patil,Male,27,Thane,Electronics,Smartwatch,3,5311.72,28-02-2025,Net Banking,Pending
+ORD10780,CUST1141,Anaya Khan,Female,18,Kolhapur,Beauty,Moisturizer,2,533.99,31-12-2025,UPI,Completed
+ORD11133,CUST1063,Pooja Patil,Female,39,Kolhapur,Grocery,Tea,4,239.9,25-12-2025,Credit Card,Completed
+ORD10980,CUST1096,Aarav Khan,Male,61,Chhatrapati Sambhajinagar,Electronics,Headphones,5,1940.64,07-02-2025,Debit Card,Shipped
+ORD10863,CUST1131,Kabir Sharma,Male,52,Pune,Grocery,Rice,5,86.93,12-11-2025,Credit Card,Cancelled
+ORD10577,CUST1120,Sneha Shah,Female,64,Aurangabad,Home & Kitchen,Bedsheet,3,1023.33,08-05-2025,Cash,Completed
+ORD10175,CUST1181,Aditya Shah,Female,46,Thane,Beauty,Sunscreen,6,598.02,05-06-2025,Debit Card,Cancelled
+ORD10588,CUST1150,Aarav Jadhav,Female,21,Pune,Beauty,Shampoo,2,326.23,15-12-2025,Cash,Pending
+ORD10772,CUST1168,Priya Kulkarni,Female,42,Aurangabad,Fashion,Jeans,4,1661.02,05-11-2025,Credit Card,Completed
+ORD10516,CUST1101,Aarav Shah,Female,61,Pune,Fashion,Jacket,7,3120.26,28-12-2025,Net Banking,Pending
+ORD10846,CUST1091,Aditya Sharma,Male,45,Pune,Fashion,Jeans,3,1439.09,11-04-2025,Net Banking,Completed
+ORD10141,CUST1124,Kunal Patil,Female,49,Aurangabad,Beauty,Moisturizer,6,430.28,02-07-2025,Cash,Shipped
+ORD11386,CUST1037,Vikram Khan,Female,53,,Electronics,Laptop,6,60858.05,14-02-2025,Net Banking,Completed
+ORD10297,CUST1094,Isha Rao,Female,20,Kolhapur,Grocery,Rice,4,89.18,02-10-2025,Debit Card,Completed
+ORD11464,CUST1135,Omkar Jadhav,Male,36,Pune,Electronics,Laptop,2,61842.24,01-12-2025,UPI,Completed
+ORD10571,CUST1095,Neha Desai,Female,27,Aurangabad,Electronics,Smartwatch,7,5025.07,13-12-2025,Debit Card,Returned
+ORD11480,CUST1121,Kabir Jadhav,Male,49,Nagpur,Home & Kitchen,Bedsheet,5,1070.59,26-07-2025,Cash,Cancelled
+ORD10253,CUST1075,Dev Shah,Male,51,Mumbai,Beauty,Face Wash,6,236.21,12-04-2025,UPI,Shipped
+ORD10376,CUST1052,Sara More,Female,47,Pune,Electronics,Laptop,5,51922.92,15-06-2025,Credit Card,Pending
+ORD10829,CUST1012,Tara Desai,Male,41,Kolhapur,Electronics,Laptop,2,61228.04,15-11-2025,UPI,Shipped
+ORD11148,CUST1044,Isha Khan,Female,52,Kolhapur,Beauty,Sunscreen,7,600.4,04-07-2025,Debit Card,completed
+ORD10728,CUST1163,Neha More,Female,42,Pune,Grocery,Tea,6,224.91,10-10-2025,Net Banking,Shipped
+ORD10022,CUST1163,Anaya Rao,Female,39,Nashik,Beauty,Face Wash,5,277.45,03-08-2025,Net Banking,Shipped
+ORD10501,CUST1213,Kunal Jadhav,Male,29,Pune,Grocery,Rice,2,79.59,02-12-2025,UPI,Shipped
+ORD11459,CUST1004,Arjun Patil,Female,53,Nashik,Home & Kitchen,Mixer,5,2250.9,03-02-2025,Net Banking,Shipped
+ORD11264,CUST1056,Vikram Sharma,Male,64,Kolhapur,Electronics,Smartwatch,1,5111.69,05-03-2025,Cash,Completed
+ORD11409,CUST1132,Pooja Kulkarni,Female,42,Pune,Electronics,Smartphone,6,20812.65,16-05-2025,UPI,Completed
+ORD10361,CUST1007,Omkar Joshi,Male,39,Kolhapur,Beauty,Sunscreen,1,528.73,19-09-2025,Cash,Completed
+ORD11183,CUST1235,Kabir Desai,Male,39,Thane,Fashion,T-Shirt,3,766.36,07-01-2025,Debit Card,Cancelled
+ORD10292,CUST1103,Pooja Jadhav,Male,52,Nashik,Grocery,Cooking Oil,7,176.35,30-12-2025,Net Banking,Shipped
+ORD10868,CUST1147,Kunal Sharma,Male,,Kolhapur,Electronics,Smartwatch,5,4230.39,02-04-2025,UPI,Shipped
+ORD10019,CUST1130,Anaya Khan,Female,49,Kolhapur,Home & Kitchen,Bedsheet,5,867.74,15-02-2025,Cash,Pending
+ORD11378,CUST1164,Rahul Jadhav,Male,22,Kolhapur,Grocery,Cooking Oil,2,146.93,23-11-2025,Net Banking,Completed
+ORD10892,CUST1073,Dev Joshi,Female,31,Thane,Electronics,Smartwatch,2,4869.72,20-10-2025,Net Banking,Completed
+ORD10517,CUST1218,Sara Khan,Male,30,Aurangabad,Home & Kitchen,Mixer,1,2764.58,28-05-2025,Credit Card,Completed
+ORD10881,CUST1063,Rahul Sharma,Male,26,Pune,Electronics,Smartwatch,2,4955.03,26-05-2025,UPI,Pending
+ORD11390,CUST1010,Dev More,Female,44,Aurangabad,Electronics,Laptop,2,54792.38,18-11-2025,Debit Card,Completed
+ORD10842,CUST1154,Anaya Jadhav,,20,Thane,Fashion,Jeans,5,1504.94,23-05-2025,Debit Card,Completed
+ORD10055,CUST1233,Neha Sharma,Male,19,Nagpur,Home & Kitchen,Lamp,5,692.32,19-12-2025,,Shipped
+ORD11014,CUST1036,Kabir Khan,Male,45,Nashik,Beauty,Moisturizer,7,389.27,10-10-2025,Net Banking,Completed
+ORD11240,CUST1049,Kabir Rao,Male,52,Pune,Fashion,T-Shirt,1,755.55,04-07-2025,Net Banking,Shipped
+ORD10045,CUST1149,Aditya Kulkarni,Male,47,Pune,Fashion,T-Shirt,4,778.63,16-12-2025,UPI,Completed
+ORD10933,CUST1129,Rahul Kulkarni,Male,65,Nashik,Electronics,Laptop,3,53485.03,05-01-2025,UPI,Shipped
+ORD10617,CUST1087,Isha Shah,Male,44,Mumbai,Grocery,Rice,2,78.23,17-06-2025,Cash,Completed
+ORD11144,CUST1212,Meera Sharma,Female,49,Kolhapur,Home & Kitchen,Cookware Set,5,1869.69,06-05-2025,Debit Card,Pending
+ORD11385,CUST1200,Anaya Patil,Male,38,Nagpur,Fashion,Jeans,1,1602.59,29-09-2025,UPI,Completed
+ORD10664,CUST1097,Maya Rao,Female,20,Mumbai,Grocery,Biscuits,6,43.51,20-04-2025,,Cancelled
+ORD10624,CUST1091,Aarav Shah,Female,44,Nagpur,Beauty,Moisturizer,5,514.09,06-09-2025,Debit Card,Completed
+ORD10039,CUST1036,Tara More,Female,59,Nashik,Beauty,Moisturizer,6,411.53,24-12-2025,Debit Card,Completed
+ORD10495,CUST1078,Isha Rao,Female,63,Nashik,Beauty,Sunscreen,5,492.36,01-08-2025,Cash,Shipped
+ORD10461,CUST1190,Pooja More,Female,62,Thane,Grocery,Cooking Oil,3,161.26,28-02-2025,Debit Card,Completed
+ORD10638,CUST1049,Pooja Khan,Female,55,Nashik,Electronics,Smartphone,5,16664.87,17-07-2025,Credit Card,Cancelled
+ORD11451,CUST1171,Anaya More,Female,61,Nashik,Electronics,Smartwatch,3,5151.53,19-10-2025,Net Banking,Cancelled
+ORD10243,CUST1123,Meera Sharma,Male,29,Pune,Home & Kitchen,Lamp,3,761.61,25-08-2025,,Completed
+ORD10602,CUST1072,Maya Patil,Female,55,Kolhapur,Beauty,Shampoo,4,286.56,09-06-2025,UPI,Completed
+ORD10686,CUST1147,Isha Joshi,Male,58,Kolhapur,Fashion,T-Shirt,5,618.17,11-04-2025,UPI,Completed
+ORD10310,CUST1139,Aarav Khan,Female,40,Pune,Grocery,Biscuits,6,35,02-06-2025,Debit Card,Cancelled
+ORD11426,CUST1125,Dev Patil,Female,59,Kolhapur,Electronics,Smartwatch,1,4422.34,18-12-2025,UPI,Completed
+ORD10729,CUST1110,Rohan Khan,Male,19,Nagpur,Fashion,Jeans,1,1537.71,10-11-2025,Debit Card,Shipped
+ORD10926,CUST1246,Vikram Patil,Male,31,Aurangabad,Home & Kitchen,Bedsheet,2,941.42,27-06-2025,UPI,Shipped
+ORD11220,CUST1064,Sneha Patil,Female,35,,Electronics,Headphones,4,1961.25,02-11-2025,Cash,Returned
+ORD10541,CUST1159,Neha Rao,Female,30,Thane,Fashion,Shoes,3,2554.37,17-01-2025,Cash,Returned
+ORD11238,CUST1033,Anaya Desai,Female,46,Pune,Electronics,Headphones,7,2076.94,20-01-2025,Debit Card,Shipped
+ORD10455,CUST1025,Neha Desai,Male,18,Chhatrapati Sambhajinagar,Grocery,Biscuits,3,47.87,02-04-2025,Credit Card,Cancelled
+ORD10284,CUST1097,Dev Sharma,Female,63,Nagpur,Grocery,Rice,6,70.64,01-01-2025,Debit Card,Completed
+ORD10375,CUST1120,Maya More,Male,55,Aurangabad,Home & Kitchen,Bedsheet,2,924.78,13-04-2025,UPI,Returned
+ORD11077,CUST1197,Maya More,Female,29,Thane,Fashion,Jacket,5,3016.22,25-07-2025,Credit Card,Completed
+ORD10472,CUST1229,Priya Desai,Female,32,Kolhapur,Grocery,Tea,3,241.56,30-09-2025,Net Banking,Cancelled
+ORD10880,CUST1224,Rahul Patil,Female,26,Thane,Beauty,Face Wash,4,249.13,10-03-2025,Credit Card,Completed
+ORD10072,CUST1029,Priya Sharma,Male,31,Mumbai,Fashion,Jeans,1,1662.37,02-02-2025,Cash,Completed
+ORD10567,CUST1210,Tara Kulkarni,Female,20,Mumbai,Beauty,Moisturizer,4,518.07,22-03-2025,Net Banking,Cancelled
+ORD10551,CUST1214,Neha Rao,Female,18,Kolhapur,Electronics,Smartphone,4,20741.2,15-10-2025,UPI,Completed
+ORD10996,CUST1239,Sneha Rao,Male,23,Thane,Fashion,Jeans,2,1196.92,21-06-2025,Credit Card,Completed
+ORD11036,CUST1155,Anaya Desai,Female,35,Thane,Grocery,Rice,5,79,27-06-2025,Credit Card,Completed
+ORD11443,CUST1098,Arjun Khan,Female,58,Aurangabad,Beauty,Shampoo,2,370.33,06-05-2025,Credit Card,Completed
+ORD11469,CUST1157,Pooja Khan,Male,18,Kolhapur,Beauty,Sunscreen,2,658.44,05-10-2025,Net Banking,Completed
+ORD11092,CUST1157,Tara Kulkarni,Female,31,Nagpur,Fashion,T-Shirt,5,782.38,31-12-2025,Cash,Completed
+ORD10540,CUST1143,Pooja Khan,Male,59,Pune,Home & Kitchen,Lamp,2,621.57,16-09-2025,Cash,Shipped
+ORD11114,CUST1177,Priya Kulkarni,Female,35,Nashik,Home & Kitchen,Lamp,3,666.32,20-07-2025,Debit Card,Shipped
+ORD10669,CUST1185,Priya Patil,Female,36,Aurangabad,Grocery,Cooking Oil,3,157.28,06-03-2025,UPI,Shipped
+ORD10351,CUST1034,Pooja Khan,Male,64,Chhatrapati Sambhajinagar,Electronics,Headphones,7,1550.71,05-09-2025,UPI,Completed
+ORD11164,CUST1075,Meera Khan,Male,21,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,4,2570.69,01-08-2025,Net Banking,Completed
+ORD10905,CUST1209,Priya Shah,Male,47,Nagpur,Fashion,Jacket,1,2746.88,14-08-2025,Credit Card,Pending
+ORD10125,CUST1244,Rahul Sharma,Female,41,Kolhapur,Home & Kitchen,Cookware Set,3,,04-01-2025,Cash,Completed
+ORD10224,CUST1020,Aarav Patil,Female,35,Mumbai,Beauty,Sunscreen,1,601.39,21-04-2025,Debit Card,Completed
+ORD11432,CUST1061,Omkar Desai,Female,41,Mumbai,Beauty,Face Wash,4,291.42,13-06-2025,Net Banking,Pending
+ORD10439,CUST1168,Arjun Rao,Female,52,Pune,Grocery,Biscuits,3,34.1,07-05-2025,UPI,Completed
+ORD11318,CUST1074,Aarav Jadhav,Male,62,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,7,180.12,16-06-2025,,Completed
+ORD10129,CUST1174,Pooja Kulkarni,Female,33,Chhatrapati Sambhajinagar,Fashion,Shoes,6,2400.45,06-02-2025,Credit Card,Cancelled
+ORD10966,CUST1171,Pooja Kulkarni,Male,65,Chhatrapati Sambhajinagar,Electronics,Smartwatch,4,3967.32,24-04-2025,Credit Card,Shipped
+ORD10454,CUST1053,Meera More,Female,65,Pune,Home & Kitchen,Cookware Set,2,1638.34,21-10-2025,Cash,Shipped
+ORD11156,CUST1063,Rohan Khan,Female,50,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,2,2215.76,24-02-2025,UPI,Pending
+ORD11103,CUST1200,Maya Kulkarni,Female,29,Aurangabad,Beauty,Face Wash,1,261.48,22-11-2025,Credit Card,Completed
+ORD10812,CUST1051,Sara More,Female,47,Aurangabad,Electronics,Smartphone,7,16166.6,28-07-2025,Credit Card,Pending
+ORD10957,CUST1104,Neha More,Male,48,Nagpur,Grocery,Tea,2,287.08,08-10-2025,Debit Card,Completed
+ORD10575,CUST1055,Kabir Shah,Other,21,Pune,Beauty,Sunscreen,2,529.55,17-09-2025,Net Banking,Returned
+ORD11085,CUST1085,Pooja Desai,Male,31,Mumbai,Fashion,Shoes,4,2285.91,05-03-2025,Debit Card,Cancelled
+ORD11118,CUST1016,Meera Desai,,43,Chhatrapati Sambhajinagar,Electronics,Headphones,2,2075.07,08-08-2025,Cash,Completed
+ORD10489,CUST1116,Dev Sharma,Male,64,Kolhapur,Fashion,Jeans,7,1292.24,21-07-2025,Credit Card,Completed
+ORD10131,CUST1034,Rohan More,Male,35,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,2,1898.82,25-07-2025,Credit Card,Completed
+ORD10891,CUST1002,Neha Desai,Male,37,Pune,Home & Kitchen,Bedsheet,2,809.87,22-07-2025,Credit Card,Completed
+ORD10785,CUST1158,Omkar Desai,Female,30,Nagpur,Beauty,Sunscreen,7,568.53,22-06-2025,Cash,Cancelled
+ORD10427,CUST1188,Neha Patil,Female,38,Kolhapur,Fashion,Jeans,3,1232.32,09-06-2025,UPI,Pending
+ORD10384,CUST1203,Meera Khan,Male,32,Mumbai,Grocery,Biscuits,2,41.8,31-03-2025,Credit Card,Cancelled
+ORD10165,CUST1071,Neha Rao,Female,58,,Home & Kitchen,Mixer,3,2756.73,12-12-2025,Cash,Completed
+ORD10634,CUST1166,Sara Kulkarni,Male,60,Nagpur,Fashion,Jacket,1,2787.37,28-03-2025,Credit Card,Returned
+ORD10301,CUST1130,Maya More,Female,24,Nashik,Electronics,Laptop,5,61353.67,15-03-2025,UPI,Completed
+ORD11482,CUST1028,Neha Jadhav,Male,42,Pune,Electronics,Smartphone,6,,20-02-2025,Credit Card,Completed
+ORD11424,CUST1039,Kunal Shah,Female,37,,Home & Kitchen,Cookware Set,7,1766.91,31-03-2025,Cash,Shipped
+ORD10649,CUST1213,Pooja Jadhav,Male,64,Aurangabad,Grocery,Biscuits,3,37.46,24-12-2025,Debit Card,Completed
+ORD11465,CUST1063,Omkar Jadhav,Female,56,Kolhapur,Beauty,Moisturizer,6,410.05,16-03-2025,Credit Card,Completed
+ORD10150,CUST1037,Maya Khan,Male,53,Pune,Grocery,Rice,2,73.15,06-11-2025,Credit Card,Completed
+ORD11387,CUST1094,Meera Kulkarni,Female,50,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,7,152.98,02-03-2025,Credit Card,Returned
+ORD11297,CUST1112,Sara Desai,Female,29,Nashik,Grocery,Cooking Oil,7,160.91,01-08-2025,Cash,Completed
+ORD10183,CUST1175,Kabir Rao,Female,19,Nagpur,Electronics,Laptop,5,53145.54,15-11-2025,Net Banking,Shipped
+ORD10858,CUST1189,Sneha Joshi,Female,51,Pune,Fashion,T-Shirt,6,702.2,19-09-2025,Credit Card,Cancelled
+ORD10519,CUST1040,Aditya More,,47,Nagpur,Beauty,Shampoo,6,332.86,01-12-2025,Debit Card,Completed
+ORD11472,CUST1092,Rahul Rao,Female,46,Thane,Electronics,Smartwatch,2,4263.82,17-08-2025,Cash,Completed
+ORD10675,CUST1018,Sara Desai,,56,Chhatrapati Sambhajinagar,Fashion,Shoes,2,2478.82,27-05-2025,Net Banking,Pending
+ORD10170,CUST1090,Aarav Desai,Male,19,Pune,Beauty,Shampoo,3,339.66,03-09-2025,Net Banking,Completed
+ORD10072,CUST1029,Priya Sharma,Male,31,Mumbai,Fashion,Jeans,1,1662.37,02-02-2025,Cash,Completed
+ORD10667,CUST1239,Aditya Rao,Male,19,Chhatrapati Sambhajinagar,Fashion,Shoes,6,2032.64,10-08-2025,UPI,Completed
+ORD11009,CUST1049,Neha Sharma,Male,62,Thane,Home & Kitchen,Mixer,4,2357.04,09-12-2025,Debit Card,Cancelled
+ORD10470,CUST1221,Aditya Rao,Female,23,Aurangabad,Electronics,Smartwatch,6,5347.65,28-11-2025,Cash,Completed
+ORD10452,CUST1033,Priya More,Male,57,Aurangabad,Beauty,Face Wash,1,261.43,03-05-2025,UPI,Cancelled
+ORD10964,CUST1222,Meera Joshi,Male,35,Mumbai,Home & Kitchen,Cookware Set,3,1797.11,23-03-2025,Cash,Completed
+ORD10283,CUST1110,Aditya Joshi,Male,19,Thane,Electronics,Smartwatch,3,4259.13,15-02-2025,Cash,Completed
+ORD10665,CUST1149,Pooja More,Female,64,Chhatrapati Sambhajinagar,Grocery,Tea,3,224.2,15-01-2025,Cash,Shipped
+ORD10037,CUST1033,Dev Jadhav,Male,47,Kolhapur,Electronics,Smartwatch,1,4798.01,14-08-2025,Credit Card,Shipped
+ORD10702,CUST1133,Neha Desai,Other,55,Chhatrapati Sambhajinagar,Electronics,Headphones,3,1683.76,15-03-2025,Net Banking,Completed
+ORD10670,CUST1180,Arjun Rao,Female,49,Mumbai,Grocery,Rice,1,84.12,02-05-2025,Cash,Shipped
+ORD10678,CUST1123,Rahul Rao,Male,45,Pune,Home & Kitchen,Lamp,4,682.52,14-02-2025,UPI,Shipped
+ORD10076,CUST1139,Rohan Kulkarni,Other,44,Nagpur,Fashion,Shoes,6,2568.24,12-11-2025,Credit Card,Shipped
+ORD10850,CUST1129,Kabir Jadhav,Female,47,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,5,2467.81,23-06-2025,Credit Card,Returned
+ORD10396,CUST1089,Priya Khan,Male,29,Kolhapur,Grocery,Biscuits,3,46.98,24-06-2025,Credit Card,Returned
+ORD10219,CUST1072,Kabir Patil,Male,61,Nagpur,Home & Kitchen,Lamp,3,616.33,08-02-2025,UPI,Completed
+ORD10952,CUST1221,Tara Jadhav,Female,64,Nashik,Grocery,Rice,6,94.85,31-05-2025,Cash,Returned
+ORD10916,CUST1210,Maya Rao,Male,26,Nagpur,Home & Kitchen,Mixer,2,2487.47,30-03-2025,Credit Card,Shipped
+ORD10633,CUST1155,Sara Rao,Male,38,Nagpur,Home & Kitchen,Mixer,4,2754.96,22-03-2025,UPI,Completed
+ORD10619,CUST1074,Pooja More,Female,62,Pune,Home & Kitchen,Cookware Set,7,1828.19,29-05-2025,Debit Card,Completed
+ORD11050,CUST1056,Dev More,Male,thirty,Pune,Electronics,Smartphone,6,19820.37,2025/15/40,UPI,Pending
+ORD11104,CUST1152,Arjun Sharma,Other,23,Mumbai,Home & Kitchen,Mixer,4,2488.31,03-06-2025,Debit Card,Returned
+ORD10468,CUST1092,Arjun Khan,Male,N/A,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,3,1815.34,28-03-2025,Debit Card,Cancelled
+ORD11138,CUST1088,Dev More,Female,21,Nashik,Beauty,Moisturizer,4,517.32,11-04-2025,Net Banking,Shipped
+ORD10903,CUST1012,Tara Desai,Male,33,Mumbai,Beauty,Shampoo,5,350.95,14-04-2025,Net Banking,Completed
+ORD10591,CUST1145,Kunal More,,43,Kolhapur,Grocery,Rice,7,90.51,27-03-2025,Cash,Pending
+ORD10802,CUST1221,Isha Desai,Female,49,Nashik,Electronics,Laptop,7,47960.66,02-07-2025,Debit Card,Returned
+ORD10690,CUST1143,Dev Shah,Male,48,Kolhapur,Home & Kitchen,Mixer,3,2557.08,25-05-2025,Net Banking,Completed
+ORD10598,CUST1168,Arjun More,Male,49,Kolhapur,Grocery,Tea,3,278.16,04-11-2025,Net Banking,Shipped
+ORD10534,CUST1045,Aditya Sharma,Female,40,Nashik,Beauty,Sunscreen,2,499.14,29-08-2025,Cash,Pending
+ORD11416,CUST1019,Kabir Rao,Female,62,Kolhapur,Home & Kitchen,Cookware Set,1,2130.53,06-12-2025,UPI,Shipped
+ORD11341,CUST1134,Rohan Kulkarni,Female,44,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,6,2325.96,22-08-2025,Net Banking,Cancelled
+ORD10814,CUST1228,Rohan Patil,Female,41,Nashik,Electronics,Smartphone,3,15688.05,17-11-2025,Debit Card,Completed
+ORD10093,CUST1071,Priya Desai,Male,40,Kolhapur,Fashion,Shoes,1,2524.7,15-09-2025,Net Banking,Pending
+ORD10338,CUST1037,Omkar Joshi,Male,25,Nashik,Fashion,T-Shirt,1,811.37,16-11-2025,UPI,Shipped
+ORD10311,CUST1099,Arjun Patil,Female,20,Thane,Fashion,Shoes,2,2588.71,16-10-2025,UPI,Completed
+ORD11343,CUST1176,Sara Rao,,28,Pune,Beauty,Moisturizer,4,472.05,02-11-2025,Cash,Pending
+ORD10918,CUST1015,Aarav Desai,Male,46,Kolhapur,Fashion,Jacket,2,2913.95,not available,Credit Card,Completed
+ORD10189,CUST1213,Tara Desai,Female,22,Mumbai,Grocery,Rice,1,72.01,28-05-2025,Debit Card,Completed
+ORD10091,CUST1248,Kunal Sharma,,18,Nagpur,Beauty,Moisturizer,5,520.28,11-07-2025,Credit Card,Completed
+ORD10085,CUST1136,Pooja Sharma,Male,51,Thane,Beauty,Moisturizer,5,502.35,31-05-2025,Credit Card,Completed
+ORD11286,CUST1130,Sneha Jadhav,Female,60,Pune,Electronics,Smartwatch,5,4071.13,27-04-2025,Debit Card,Completed
+ORD11226,CUST1162,Tara Patil,Male,48,Aurangabad,Beauty,Face Wash,3,288.87,02-10-2025,UPI,Completed
+ORD10580,CUST1001,Aarav Jadhav,Other,21,,Electronics,Headphones,4,1576.44,07-09-2025,Debit Card,Shipped
+ORD10508,CUST1157,Neha Sharma,Male,55,Mumbai,Electronics,Smartwatch,6,5100.65,26-06-2025,UPI,Pending
+ORD10777,CUST1123,Maya Joshi,,29,Nagpur,Fashion,Shoes,2,2412.43,04-11-2025,Cash,Completed
+ORD10043,CUST1165,Aditya Khan,Male,30,Thane,Electronics,Smartphone,7,20117.76,18-07-2025,Debit Card,Completed
+ORD10848,CUST1138,Priya Shah,Female,27,Pune,Beauty,Moisturizer,4,493.61,18-11-2025,UPI,Completed
+ORD10940,CUST1026,Arjun More,Female,28,Chhatrapati Sambhajinagar, ELECTRONICS ,Laptop,4,45896.57,15-08-2025,Cash,Shipped
+ORD10612,CUST1220,Meera More,Female,40,Nagpur,Beauty,Shampoo,5,308.68,24-09-2025,UPI,Completed
+ORD10749,CUST1232,Aditya Shah,Female,43,Nashik,Electronics,Smartwatch,7,4312.58,16-09-2025,Credit Card,Completed
+ORD10600,CUST1114,Priya Joshi,Male,22,Thane,Fashion,Shoes,3,2207.5,04-10-2025,Cash,Completed
+ORD11375,CUST1142,Neha Kulkarni,Female,52,Aurangabad,Fashion,Jeans,5,1479.36,24-09-2025,Credit Card,Completed
+ORD11380,CUST1210,Meera Joshi,Male,25,Chhatrapati Sambhajinagar,Grocery,Biscuits,1,34.37,28-07-2025,Debit Card,Pending
+ORD10653,CUST1027,Sara Desai,Male,40,Mumbai,Grocery,Cooking Oil,2,153.32,02-11-2025,Credit Card,Completed
+ORD11113,CUST1220,Tara Desai,Male,51,Mumbai,Electronics,Headphones,5,2015.61,21-01-2025,UPI,Completed
+ORD10017,CUST1207,Rahul Patil,Male,59,Chhatrapati Sambhajinagar,Home & Kitchen,Bedsheet,3,1063.67,21-05-2025,Net Banking,Completed
+ORD11332,CUST1149,Priya Rao,Male,53,Thane,Beauty,Moisturizer,2,530.51,25-09-2025,Net Banking,Completed
+ORD10080,CUST1153,Rohan Rao,Female,,Thane,Beauty,Moisturizer,3,424.6,14-05-2025,Net Banking,Completed
+ORD10004,CUST1016,Omkar Patil,Female,29,Nagpur,Fashion,Jacket,6,3110.76,16-06-2025,Net Banking,Pending
+ORD10427,CUST1188,Neha Patil,Female,38,Kolhapur,Fashion,Jeans,3,1232.32,09-06-2025,UPI,Pending
+ORD10426,CUST1027,Pooja Sharma,Female,24,Mumbai,Electronics,Smartwatch,1,4657.64,12-08-2025,UPI,Completed
+ORD11031,CUST1172,Maya Sharma,Male,43,Nagpur,Grocery,Tea,5,246.91,24-01-2025,Cash,Pending
+ORD10623,CUST1065,Vikram Sharma,Male,50,Mumbai,Home & Kitchen,Cookware Set,5,1914.86,17-03-2025,UPI,Shipped
+ORD10223,CUST1008,Neha Kulkarni,Female,18,Thane,Beauty,Sunscreen,7,613.79,07-06-2025,Debit Card,Completed
+ORD11290,CUST1007,Arjun Patil,Male,59,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,7,169.87,01-05-2025,Cash,Completed
+ORD10656,CUST1170,Pooja Joshi,Other,20,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,7,1670.15,01-06-2025,UPI,Completed
+ORD10776,CUST1178,Anaya Joshi,,57,Aurangabad,Home & Kitchen,Mixer,2,2657.09,11-09-2025,Cash,Completed
+ORD10245,CUST1206,Rohan Patil,Male,55,,Fashion,Shoes,5,1958.42,02-10-2025,Credit Card,Shipped
+ORD10959,CUST1078,Rohan Joshi,Male,65,Aurangabad,Home & Kitchen,Mixer,4,2306.46,21-04-2025,UPI,Cancelled
+ORD11071,CUST1023,Priya Desai,Male,58,Thane,Grocery,Rice,6,79,28-03-2025,Credit Card,Shipped
+ORD11474,CUST1011,Maya Shah,Female,19,Mumbai,Grocery,Rice,1,69.13,09-03-2025,UPI,Completed
+ORD10488,CUST1081,Aarav Desai,Male,30,Chhatrapati Sambhajinagar,Fashion,Jacket,7,3111.21,15-04-2025,UPI,Returned
+ORD10010,CUST1188,Priya Rao,Male,18,Pune,Beauty,Sunscreen,7,612.04,17-02-2025,Cash,Shipped
+ORD10805,CUST1184,Aarav Rao,Male,38,Thane,Grocery,Rice,2,68.56,22-11-2025,Credit Card,Shipped
+ORD11090,CUST1193,Rahul Joshi,Male,46,Mumbai,Fashion,Jacket,6,2554.57,31-03-2025,UPI,Completed
+ORD10699,CUST1126,Dev Khan,Female,53,Pune,Home & Kitchen,Cookware Set,4,1631.48,30-09-2025,Credit Card,Completed
+ORD11177,CUST1222,Kabir Patil,Male,60,Nashik,Grocery,Cooking Oil,4,170.26,31-31-2025,UPI,Completed
+ORD10481,CUST1126,Kunal Khan,Female,18,Nashik,Beauty,Sunscreen,7,552.61,03-08-2025,Credit Card,Completed
+ORD10267,CUST1239,Sneha Sharma,Male,23,Nagpur,Home & Kitchen,Bedsheet,4,824.47,14-07-2025,Debit Card,Completed
+ORD11136,CUST1051,Dev Desai,Female,56,Pune,Electronics,Smartwatch,5,3857.08,11-05-2025,Debit Card,Completed
+ORD10071,CUST1196,Isha Jadhav,Male,22,Kolhapur,Electronics,Smartphone,5,15402.42,11-02-2025,UPI,Pending
+ORD10052,CUST1190,Sneha Kulkarni,Male,43,Mumbai,Grocery,Rice,1,70.73,23-07-2025,UPI,Completed
+ORD10555,CUST1035,Maya Patil,Male,26,Aurangabad,Beauty,Moisturizer,1,428.56,20-06-2025,UPI,Completed
+ORD10998,CUST1243,Anaya Joshi,Male,64,Nashik,Grocery,Biscuits,4,40.34,09-05-2025,UPI,Returned
+ORD10479,CUST1158,Dev More,Male,49,Thane,Electronics,Smartphone,7,21172.29,17-04-2025,Debit Card,Pending
+ORD11219,CUST1234,Pooja More,Male,27,Kolhapur,Home & Kitchen,Bedsheet,1,1072.41,08-09-2025,Net Banking,Pending
+ORD11458,CUST1041,Sara Rao,,47,,Home & Kitchen,Mixer,6,2741.5,12-03-2025,UPI,Completed
+ORD10989,CUST1091,Priya Sharma,Male,50,Mumbai,Home & Kitchen,Cookware Set,7,2273.64,30-08-2025,Credit Card,Completed
+ORD11455,CUST1091,Tara Jadhav,Female,31,Chhatrapati Sambhajinagar,Fashion,Shoes,5,2276.54,20-01-2025,Debit Card,Shipped
+ORD10843,CUST1146,Priya Khan,Male,40,Aurangabad,Home & Kitchen,Bedsheet,4,970.58,29-08-2025,Net Banking,Completed
+ORD10228,CUST1226,Sneha Joshi,Female,40,,Home & Kitchen,Cookware Set,7,1744.57,20-06-2025,Net Banking,Pending
+ORD11206,CUST1006,Rahul Shah,Female,51,Aurangabad,Fashion,Jacket,6,3116.06,09-01-2025,Debit Card,Completed
+ORD11157,CUST1087,Kabir Rao,Female,39,Pune,Electronics,Laptop,6,60720.07,08-02-2025,Debit Card,Completed
+ORD11333,CUST1162,Meera Joshi,Female,30,Nagpur,Fashion,Jacket,6,2446.27,02-07-2025,Net Banking,Pending
+ORD10596,CUST1156,Aditya Joshi,Male,62,Kolhapur,Beauty,Moisturizer,2,539.63,24-06-2025,Debit Card,Shipped
+ORD10700,CUST1119,Omkar Kulkarni,Female,19,Pune,Electronics,Smartwatch,7,4502.29,11-10-2025,Credit Card,Completed
+ORD10735,CUST1021,Dev Sharma,Male,37,Mumbai,Home & Kitchen,Cookware Set,3,1726.25,26-05-2025,UPI,Shipped
+ORD10672,CUST1238,Vikram Joshi,Male,57,Chhatrapati Sambhajinagar,Beauty,Face Wash,4,265.95,29-10-2025,Net Banking,Shipped
+ORD11169,CUST1156,Dev Kulkarni,Male,65,Aurangabad,Electronics,Laptop,6,53964.05,09-11-2025,Debit Card,Completed
+ORD10907,CUST1240,Neha Khan,Female,40,Nagpur,Fashion,Shoes,6,2495.94,17-11-2025,Debit Card,Shipped
+ORD11149,CUST1114,Kabir Khan,Female,53,Thane,Grocery,Biscuits,7,40.09,07-08-2025,Credit Card,Completed
+ORD10641,CUST1016,Kunal Sharma,Female,24,Thane,Beauty,Shampoo,3,302.98,11-05-2025,Cash,Completed
+ORD10822,CUST1105,Rahul Jadhav,Male,34,Thane,Electronics,Headphones,6,1925.48,14-02-2025,UPI,Completed
+ORD10322,CUST1067,Vikram Joshi,Male,33,Pune,Beauty,Face Wash,5,250.48,08-09-2025,UPI,Completed
+ORD10566,CUST1130,Pooja Desai,Female,40,Mumbai,Home & Kitchen,Cookware Set,5,2155.11,01-12-2025,Cash,Completed
+ORD11342,CUST1117,Dev More,Female,31,Mumbai,Beauty,Moisturizer,7,402.13,19-09-2025,UPI,Cancelled
+ORD11165,CUST1206,Aarav Jadhav,Female,64,Chhatrapati Sambhajinagar,Fashion,Shoes,4,2361.84,08-06-2025,Cash,Shipped
+ORD11259,CUST1246,Arjun Khan,Female,39,Chhatrapati Sambhajinagar,Fashion,Shoes,4,2606.26,05-07-2025,Debit Card,Completed
+ORD11131,CUST1151,Rahul Shah,Male,65,Nagpur,Grocery,Rice,4,88.47,14-04-2025,UPI,Shipped
+ORD11434,CUST1194,Sara Patil,Male,30,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,3,2548.52,17-05-2025,Credit Card,Pending
+ORD11234,CUST1207,Sara Joshi,Male,18,Thane,Fashion,Jeans,3,1568.77,08-08-2025,Cash,Completed
+ORD10988,CUST1225,Maya Sharma,Female,46,Nashik,Electronics,Headphones,6,1824.05,10-05-2025,Credit Card,Cancelled
+ORD11372,CUST1139,Aarav Rao,Male,18,Nashik,Grocery,Rice,4,71.33,13-11-2025,Net Banking,Pending
+ORD11389,CUST1224,Dev Sharma,Male,61,Aurangabad,Electronics,Smartphone,5,19836.88,13-02-2025,Net Banking,Shipped
+ORD10216,CUST1105,Neha Patil,Female,39,Nashik,Grocery,Cooking Oil,4,177.88,21-03-2025,Cash,Completed
+ORD11363,CUST1161,Tara Rao,Male,30,Nashik,Grocery,Cooking Oil,5,172.93,21-07-2025,Net Banking,Shipped
+ORD10287,CUST1002,Aditya Kulkarni,Male,20,Mumbai,Electronics,Headphones,4,1925.94,08-06-2025,Cash,Shipped
+ORD10154,CUST1151,Pooja More,Female,57,Nashik,Home & Kitchen,Lamp,2,580.66,27-10-2025,Net Banking,Completed
+ORD10143,CUST1199,Aditya Sharma,Female,21,Nashik,Home & Kitchen,Cookware Set,-1,2277.35,01-02-2025,Net Banking,Shipped
+ORD10562,CUST1086,Dev Joshi,Female,63,Pune,Home & Kitchen,Mixer,5,2668.58,23-04-2025,Debit Card,Pending
+ORD11236,CUST1179,Omkar Khan,Female,21,Nashik,Electronics,Headphones,4,1638.28,07-10-2025,Debit Card,Cancelled
+ORD10466,CUST1088,Meera Rao,Male,46,Aurangabad,Beauty,Shampoo,1,360.82,06-05-2025,Net Banking,Completed
+ORD10320,CUST1205,Sara Desai,Female,37,Kolhapur,Fashion,T-Shirt,7,671.25,26-02-2025,Net Banking,Completed
+ORD11249,CUST1020,Maya Khan,Male,53,Nashik,Home & Kitchen,Lamp,7,597.04,18-10-2025,Credit Card,Completed
+ORD10642,CUST1038,Tara Rao,Female,53,Aurangabad,Grocery,Biscuits,1,34.42,18-09-2025,Debit Card,Completed
+ORD10666,CUST1082,Tara Khan,Male,36,Thane,Grocery,Cooking Oil,1,159.51,07-09-2025,UPI,Pending
+ORD11305,CUST1176,Isha Kulkarni,Male,32,Chhatrapati Sambhajinagar,Electronics,Laptop,3,44422.32,25-12-2025,Cash,Shipped
+ORD10813,CUST1177,Priya Joshi,Female,54,Thane,Home & Kitchen,Bedsheet,2,942.68,05-05-2025,Credit Card,Pending
+ORD10586,CUST1150,Tara More,Male,51,Aurangabad,Beauty,Face Wash,3,282.56,11-04-2025,Cash,Returned
+ORD10232,CUST1238,Rahul Shah,Female,58,Kolhapur,Grocery,Rice,5,71.14,15-04-2025,Debit Card,Completed
+ORD10548,CUST1169,Priya Kulkarni,Other,47,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,5,779.46,13-06-2025,Net Banking,Completed
+ORD11068,CUST1217,Anaya Jadhav,Female,41,Thane,Beauty,Moisturizer,3,492,11-07-2025,,Shipped
+ORD10895,CUST1147,Vikram Patil,Female,50,Thane,Home & Kitchen,Bedsheet,4,1056.26,23-06-2025,Debit Card,Cancelled
+ORD10659,CUST1181,Anaya Khan,Female,60,Pune,Grocery,Cooking Oil,1,,14-10-2025,Cash,Completed
+ORD10015,CUST1089,Anaya Patil,Male,59,Thane,Fashion,Jeans,7,1326.52,10-11-2025,UPI,Cancelled
+ORD11303,CUST1136,Rohan Rao,Female,60,Thane,Grocery,Rice,4,-500,23-02-2025,Net Banking,Shipped
+ORD11015,CUST1188,Tara More,Female,51,Chhatrapati Sambhajinagar,Electronics,Smartphone,4,18860.43,08-09-2025,Credit Card,Completed
+ORD10235,CUST1098,Meera Joshi,Male,24,Nagpur,Grocery,Tea,6,217.8,23-06-2025,Credit Card,Completed
+ORD11326,CUST1133,Anaya Joshi,Male,30,Mumbai,Grocery,Cooking Oil,4,166.85,15-02-2025,UPI,Completed
+ORD10985,CUST1217,Rahul Joshi,Male,25,Chhatrapati Sambhajinagar,Fashion,Jacket,4,2744.64,08-04-2025,Credit Card,Completed
+ORD10210,CUST1227,Rohan Rao,Male,53,Kolhapur,Fashion,T-Shirt,3,618.36,13-09-2025,UPI,Shipped
+ORD10632,CUST1062,Sara Sharma,Male,63,,Grocery,Tea,3,285.07,06-01-2025,Net Banking,Completed
+ORD11038,CUST1088,Maya Khan,Male,32,Pune,Home & Kitchen,Bedsheet,6,1031.75,08-08-2025,Cash,Completed
+ORD11493,CUST1192,Neha Khan,Female,29,Pune,Electronics,Laptop,6,62329.52,17-01-2025,Credit Card,Cancelled
+ORD11315,CUST1035,Isha Joshi,Male,39,Aurangabad,Electronics,Smartwatch,5,3829.82,12-07-2025,Debit Card,Completed
+ORD10453,CUST1231,Pooja Shah,Male,61,Nagpur,Electronics,Smartphone,6,15306.25,17-09-2025,Debit Card,Completed
+ORD10124,CUST1063,Sneha Joshi,Female,62,Nagpur,Electronics,Laptop,1,52466.06,30-03-2025,Credit Card,Pending
+ORD10929,CUST1161,Rohan Joshi,Male,36,Nagpur,Beauty,Shampoo,1,287.55,19-03-2025,UPI,Completed
+ORD10849,CUST1058,Omkar More,Female,31,Kolhapur,Fashion,Shoes,3,2051.93,30-08-2025,Credit Card,Completed
+ORD11034,CUST1090,Dev Patil,Male,60,Nashik,Electronics,Smartphone,4,18740.68,TBD,Debit Card,Shipped
+ORD10543,CUST1072,Sneha Jadhav,Male,52,Mumbai,Beauty,Face Wash,3,290.02,05-04-2025,Net Banking,Shipped
+ORD11041,CUST1204,Rohan Desai,Female,58,Thane,Fashion,Jeans,2,1406.77,06-08-2025,Cash,Shipped
+ORD10911,CUST1023,Meera Khan,Male,21,Kolhapur,Home & Kitchen,Mixer,1,2675.29,09-12-2025,UPI,Completed
+ORD10069,CUST1238,Aarav More,,33,Pune,Grocery,Rice,3,88.49,03-07-2025,UPI,Completed
+ORD10716,CUST1150,Kabir Rao,Female,49,Kolhapur,Fashion,Jeans,2,1597.86,19-08-2025,Net Banking,Completed
+ORD10200,CUST1051,Rahul Jadhav,Male,64,Aurangabad,Grocery,Cooking Oil,1,188.18,26-05-2025,UPI,Shipped
+ORD10885,CUST1061,Tara Jadhav,Female,43,Kolhapur,Electronics,Headphones,1,2143.9,31-03-2025,Cash,Completed
+ORD11337,CUST1199,Sneha Desai,Male,36,Thane,Grocery,Biscuits,7,34.26,02-04-2025,Net Banking,Pending
+ORD10214,CUST1149,Sara Kulkarni,Female,27,Nagpur,Beauty,Sunscreen,4,581.12,09-11-2025,Cash,Completed
+ORD11276,CUST1040,Vikram Khan,Female,56,Thane,Fashion,Jacket,7,2421.23,15-01-2025,Cash,Completed
+ORD10713,CUST1017,Arjun Joshi,,55,Thane,Beauty,Sunscreen,4,658.51,09-07-2025,Cash,Completed
+ORD10792,CUST1057,Aditya Joshi,Male,50,Nagpur,Fashion,T-Shirt,7,674.57,25-06-2025,Net Banking,Completed
+ORD10127,CUST1072,Anaya More,Male,26,Pune,Home & Kitchen,Lamp,1,-1,16-11-2025,Cash,Completed
+ORD10963,CUST1149,Aditya Kulkarni,Male,44,Kolhapur,Home & Kitchen,Bedsheet,5,983.86,08-10-2025,Net Banking,Pending
+ORD10197,CUST1032,Dev Khan,Female,27,Nashik,Home & Kitchen,Mixer,1,2715.06,01-12-2025,Credit Card,Completed
+ORD10377,CUST1012,Kabir More,,36,Thane,Fashion,Shoes,3,1877.8,03-06-2025,Cash,Completed
+ORD10962,CUST1069,Isha Patil,Male,64,Nagpur,Fashion,Jacket,1,2507.13,29-11-2025,Debit Card,Completed
+ORD10997,CUST1103,Arjun Khan,Female,54,Chhatrapati Sambhajinagar,Grocery,Rice,6,70.67,30-12-2025,Net Banking,Completed
+ORD10271,CUST1014,Maya Shah,Female,37,Nashik,Fashion,T-Shirt,3,830.12,17-12-2025,Debit Card,Completed
+ORD11064,CUST1249,Rohan Sharma,Female,48,Thane,Home & Kitchen,Bedsheet,1,949.63,07-11-2025,Net Banking,Completed
+ORD11070,CUST1061,Aarav Khan,Male,62,Pune,Grocery,Rice,2,73.07,13-08-2025,UPI,Pending
+ORD10618,CUST1168,Sneha Rao,Female,34,Nashik,Home & Kitchen,Cookware Set,4,1721.23,09-06-2025,Cash,Completed
+ORD11275,CUST1120,Maya Khan,Male,50,,Home & Kitchen,Mixer,4,2402.56,27-03-2025,Net Banking,Completed
+ORD10110,CUST1004,Pooja Desai,Male,58,,Electronics,Headphones,4,2120.75,02-04-2025,Credit Card,Shipped
+ORD10434,CUST1200,Omkar Jadhav,Female,,Mumbai,Grocery,Cooking Oil,6,149.88,06-05-2025,Credit Card,Completed
+ORD11258,CUST1179,Kabir Jadhav,Female,63,Chhatrapati Sambhajinagar,Beauty,Face Wash,4,253.2,01-12-2025,Debit Card,Completed
+ORD10718,CUST1108,Meera Rao,Male,47,Nagpur,Grocery,Cooking Oil,5,180.9,09-01-2025,Net Banking,Completed
+ORD10274,CUST1022,Maya Sharma,Male,41,Aurangabad,Fashion,Jeans,7,1537.86,05-05-2025,Cash,Pending
+ORD11099,CUST1143,Priya More,Female,42,Pune,Grocery,Biscuits,6,43.61,22-08-2025,Net Banking,Shipped
+ORD11200,CUST1197,Aditya Desai,Female,43,Chhatrapati Sambhajinagar,Electronics,Headphones,3,1594.49,11-11-2025,Net Banking,Shipped
+ORD10374,CUST1208,Isha Khan,Female,53,Nashik,Grocery,Tea,5,217.71,15-04-2025,Credit Card,Completed
+ORD10156,CUST1231,Vikram Sharma,Male,51,Thane,Fashion,Jacket,2,2705.11,29-01-2025,Debit Card,Completed
+ORD11417,CUST1106,Meera More,Male,51,Thane,Beauty,Moisturizer,3,466.72,26-02-2025,Net Banking,Shipped
+ORD10302,CUST1171,Pooja Shah,Male,34,Kolhapur,Home & Kitchen,Cookware Set,5,1827.25,05-11-2025,Credit Card,Completed
+ORD10146,CUST1216,Kunal Desai,Female,49,Kolhapur,Fashion,Shoes,3,2362.41,01-03-2025,Debit Card,Completed
+ORD11215,CUST1166,Anaya Rao,Female,25,Pune,Home & Kitchen,Bedsheet,7,943.78,28-10-2025,Credit Card,Shipped
+ORD10413,CUST1045,Anaya Shah,Female,64,Nashik,Electronics,Headphones,1,1852.04,24-10-2025,UPI,Pending
+ORD10875,CUST1161,Rohan More,Male,43,Thane,Beauty,Shampoo,6,383.89,17-11-2025,Net Banking,Completed
+ORD10768,CUST1018,Kabir Shah,Female,62,Nagpur,Beauty,Shampoo,5,309.74,05-05-2025,Net Banking,Shipped
+ORD10086,CUST1216,Kunal Rao,Female,35,Thane,Fashion,Jeans,5,1344.97,28-12-2025,UPI,Shipped
+ORD10530,CUST1028,Vikram Sharma,Male,25,Aurangabad,Fashion,T-Shirt,2,713.67,10-06-2025,Net Banking,Cancelled
+ORD11048,CUST1132,Isha Joshi,Male,42,,Home & Kitchen,Mixer,1,2451.22,18-08-2025,Credit Card,Completed
+ORD10836,CUST1223,Pooja Patil,Male,53,Kolhapur,Home & Kitchen,Bedsheet,1,903.55,01-09-2025,Net Banking,Completed
+ORD11446,CUST1134,Tara Desai,Male,41,Pune,Electronics,Smartphone,1,18185.77,06-02-2025,Cash,Pending
+ORD10756,CUST1193,Maya Sharma,Female,26,Nagpur,Beauty,Moisturizer,3,436.65,06-09-2025,Net Banking,Completed
+ORD10103,CUST1019,Anaya Rao,Male,,Kolhapur,Grocery,Rice,3,94.86,23-06-2025,Debit Card,Cancelled
+ORD11335,CUST1221,Omkar Joshi,Female,63,Chhatrapati Sambhajinagar,Fashion,Jacket,2,3203.45,19-04-2025,Cash,Completed
+ORD10636,CUST1040,Dev More,Female,34,Thane,Beauty,Moisturizer,1,392.24,02-07-2025,Net Banking,Cancelled
+ORD10358,CUST1232,Meera Jadhav,Female,55,,Home & Kitchen,Lamp,5,661.84,29-01-2025,Cash,Shipped
+ORD10181,CUST1219,Aarav Sharma,Other,,Aurangabad,Grocery,Rice,3,94.24,07-11-2025,Debit Card,Completed
+ORD10423,CUST1158,Kunal Desai,Male,55,Kolhapur,Grocery,Tea,4,259.36,18-06-2025,Cash,Shipped
+ORD10020,CUST1049,Tara Jadhav,Female,19,Nagpur,Home & Kitchen,Bedsheet,4,838.92,28-04-2025,Credit Card,Returned
+ORD11135,CUST1105,Aarav Joshi,Female,50,Chhatrapati Sambhajinagar,Electronics,Smartwatch,6,4627.15,16-01-2025,UPI,Completed
+ORD10184,CUST1011,Sara Desai,Male,43,Thane,Beauty,Face Wash,1,227.71,01-07-2025,,Shipped
+ORD10067,CUST1045,Isha Shah,Female,22,Aurangabad,Grocery,Biscuits,5,39.74,09-11-2025,Cash,Completed
+ORD10752,CUST1152,Meera More,Female,28,Mumbai,Home & Kitchen,Lamp,3,668.87,22-07-2025,Credit Card,Shipped
+ORD10711,CUST1108,Sneha Patil,Female,26,Thane,Beauty,Moisturizer,1,519.15,17-02-2025,UPI,Pending
+ORD10363,CUST1003,Pooja Kulkarni,Female,47,Mumbai,Grocery,Rice,7,84.38,09-12-2025,Cash,Completed
+ORD10194,CUST1181,Anaya Shah,Female,40,Nashik,Fashion,T-Shirt,7,766.48,08-06-2025,Net Banking,Completed
+ORD11235,CUST1118,Aditya Desai,Male,51,Thane,Home & Kitchen,Cookware Set,5,1659.66,24-10-2025,Credit Card,Shipped
+ORD11047,CUST1246,Sneha Joshi,Male,57,,Beauty,Moisturizer,2,,20-06-2025,Credit Card,Pending
+ORD11210,CUST1011,Kabir Desai,Female,26,Aurangabad,Grocery,Tea,6,221.01,29-10-2025,Debit Card,Pending
+ORD10504,CUST1127,Anaya Rao,Female,34,Kolhapur,Home & Kitchen,Mixer,5,2796.83,13-07-2025,Cash,Returned
+ORD11030,CUST1118,Rahul Rao,Female,26,Nashik,Home & Kitchen,Cookware Set,1,2216.95,13-03-2025,Credit Card,Pending
+ORD11272,CUST1011,Omkar Jadhav,Male,19,Pune,electronics,Laptop,2,52908.93,02-07-2025,Credit Card,Completed
+ORD11216,CUST1129,Arjun Sharma,Female,43,Pune,Home & Kitchen,Lamp,4,594.71,16-04-2025,,Cancelled
+ORD10644,CUST1005,Tara Joshi,Female,31,Nagpur,Beauty,Moisturizer,4,410.29,11-04-2025,Net Banking,Completed
+ORD10014,CUST1151,Sneha Desai,Male,23,Kolhapur,Fashion,Shoes,7,2407.61,31-05-2025,Cash,Completed
+ORD10334,CUST1008,Dev Shah,Male,47,Kolhapur,Electronics,Smartwatch,2,4207.21,23-10-2025,Debit Card,Shipped
+ORD10114,CUST1250,Vikram Jadhav,Female,48,Nagpur,Beauty,Sunscreen,4,593.87,08-10-2025,Cash,Completed
+ORD10464,CUST1001,Tara More,Male,56,Nagpur,Grocery,Rice,2,76.07,01-12-2025,UPI,Shipped
+ORD10314,CUST1089,Arjun Patil,Female,40,,Home & Kitchen,Mixer,4,2771.14,18-11-2025,Debit Card,Shipped
+ORD10946,CUST1018,Aditya Khan,Female,18,Pune,Grocery,Tea,3,278.06,26-04-2025,Cash,Completed
+ORD11016,CUST1124,Maya Jadhav,Male,26,Kolhapur,Grocery,Rice,5,83.35,26-08-2025,Debit Card,Completed
+ORD10056,CUST1180,Kabir Sharma,Male,57,Pune,Electronics,Smartphone,2,18421.87,06-09-2025,Cash,Cancelled
+ORD11298,CUST1133,Aarav Sharma,Male,27,,Home & Kitchen,Lamp,5,,23-11-2025,Net Banking,Completed
+ORD10291,CUST1155,Anaya Khan,Male,65,Kolhapur,Home & Kitchen,Cookware Set,2,1849.58,28-07-2025,,Cancelled
+ORD10603,CUST1244,Rahul More,Male,59,Thane,Electronics,Headphones,2,1845.76,27-02-2025,Cash,Pending
+ORD10982,CUST1180,Aarav Jadhav,Female,37,Thane,Grocery,Rice,1,80.35,03-01-2025,Credit Card,Pending
+ORD10718,CUST1108,Meera Rao,Male,47,Nagpur,Grocery,Cooking Oil,5,180.9,09-01-2025,Net Banking,Completed
+ORD11044,CUST1219,Dev More,Other,48,Nashik,Fashion,T-Shirt,6,821.54,03-11-2025,Net Banking,Shipped
+ORD11094,CUST1130,Dev Khan,Female,50,Nagpur,Electronics,Smartphone,5,16474.67,25-03-2025,Cash,Shipped
+ORD10323,CUST1028,Tara Rao,Female,59,Chhatrapati Sambhajinagar,Fashion,Jacket,7,3073.53,27-10-2025,Debit Card,Completed
+ORD10847,CUST1158,Sara More,Male,37,Mumbai,Fashion,Jacket,4,3097.67,28-07-2025,Net Banking,Shipped
+ORD10972,CUST1239,Arjun Joshi,Male,30,Nagpur,Electronics,Smartwatch,4,4053.35,02-05-2025,Credit Card,Completed
+ORD10510,CUST1219,Arjun Kulkarni,Male,57,Mumbai,Beauty,Moisturizer,2,426.3,04-12-2025,Credit Card,Cancelled
+ORD11080,CUST1116,Neha Jadhav,Female,22,Kolhapur,Home & Kitchen,Lamp,3,655.03,06-10-2025,UPI,Pending
+ORD10040,CUST1123,Maya Shah,Female,57,Thane,Beauty,Face Wash,7,268.11,31-03-2025,UPI,Returned
+ORD10205,CUST1133,Neha Patil,Female,26,Nagpur,Grocery,Cooking Oil,6,187.98,23-08-2025,Cash,Completed
+ORD10831,CUST1249,Aditya Shah,Female,55,Mumbai,Electronics,Smartwatch,4,4574.56,24-01-2025,Cash,Pending
+ORD11497,CUST1016,Pooja Joshi,Male,37,Chhatrapati Sambhajinagar,Fashion,Jeans,6,1424.67,20-07-2025,Net Banking,Completed
+ORD11078,CUST1203,Dev Jadhav,Female,51,Mumbai,Home & Kitchen,Bedsheet,7,945.81,19-11-2025,Debit Card,Completed
+ORD11267,CUST1179,Rahul Joshi,Male,52,Pune,Fashion,Jeans,3,1397.23,01-05-2025,Net Banking,Pending
+ORD10985,CUST1217,Rahul Joshi,Male,25,Chhatrapati Sambhajinagar,Fashion,Jacket,4,2744.64,08-04-2025,Credit Card,Completed
+ORD10608,CUST1045,Rohan More,Male,45,Chhatrapati Sambhajinagar,Electronics,Laptop,7,48685.86,18-06-2025,Debit Card,Completed
+ORD10491,CUST1089,Kabir More,Male,27,Aurangabad,Home & Kitchen,Mixer,5,2745.32,24-03-2025,Net Banking,Pending
+ORD10737,CUST1243,Rohan Sharma,Male,62,Thane,Fashion,Jeans,4,1314.96,16-03-2025,Credit Card,Completed
+ORD10939,CUST1244,Sara Sharma,Male,46,Nagpur,Grocery,Tea,3,245.81,14-08-2025,UPI,Shipped
+ORD11354,CUST1205,Kunal Kulkarni,Male,46,Aurangabad,Electronics,Smartphone,5,15627.3,12-03-2025,UPI,Cancelled
+ORD10463,CUST1023,Isha Khan,Male,48,Thane,Electronics,Smartwatch,7,3835.58,28-05-2025,Cash,Returned
+ORD10088,CUST1168,Rohan More,Other,47,Nashik,Electronics,Headphones,3,1815.78,30-06-2025,UPI,Returned
+ORD10625,CUST1158,Sara Sharma,Male,23,Chhatrapati Sambhajinagar,Beauty,Sunscreen,1,N/A,12-11-2025,Net Banking,Returned
+ORD10177,CUST1068,Anaya Khan,Female,19,Thane,Electronics,Laptop,4,59979.5,27-01-2025,UPI,Completed
+ORD10148,CUST1011,Tara Joshi,Female,50,Mumbai,Beauty,Sunscreen,1,604.51,13-05-2025,Debit Card,Shipped
+ORD10149,CUST1087,Tara Jadhav,Female,27,Kolhapur,Grocery,Biscuits,3,46.02,09-06-2025,UPI,Completed
+ORD11107,CUST1184,Rahul Desai,Female,19,Mumbai,Home & Kitchen,Mixer,4,2857.92,09-10-2025,Net Banking,Pending
+ORD10370,CUST1183,Rohan Khan,Male,54,Kolhapur,Beauty,Face Wash,5,251.09,30-12-2025,Net Banking,Returned
+ORD11102,CUST1104,Maya More,Female,62,Nagpur,Fashion,Jacket,7,3025.58,24-03-2025,Credit Card,Completed
+ORD11403,CUST1060,Sneha Joshi,Male,47,Nashik,Grocery,Cooking Oil,1,137.09,11-09-2025,Cash,Completed
+ORD11002,CUST1010,Priya Jadhav,Male,51,Thane,Electronics,Smartwatch,2,4387.46,21-03-2025,Cash,Completed
+ORD10117,CUST1241,Dev Joshi,Female,27,Pune,Beauty,Shampoo,3,289.86,25-05-2025,UPI,Completed
+ORD10347,CUST1008,Rahul Jadhav,Male,30,Aurangabad,Home & Kitchen,Bedsheet,6,1015.59,09-11-2025,Cash,Shipped
+ORD10809,CUST1093,Kunal Shah,Female,55,Nagpur,Fashion,Shoes,1,2590.48,21-02-2025,Debit Card,Completed
+ORD11139,CUST1079,Neha Khan,Male,18,Thane,Electronics,Smartwatch,1, ,30-03-2025,UPI,Cancelled
+ORD10790,CUST1156,Vikram Rao,Female,53,Pune,Home & Kitchen,Cookware Set,3,2079.27,10-09-2025,Debit Card,Completed
+ORD11244,CUST1073,Kunal Rao,Male,53,Nagpur,Grocery,Rice,4,82.25,22-04-2025,UPI,Completed
+ORD10883,CUST1022,Dev Joshi,Female,26,Nagpur,Grocery,Tea,3,263.88,20-05-2025,Cash,Completed
+ORD10264,CUST1175,Dev Khan,Female,53,Aurangabad,Beauty,Sunscreen,2,559.34,13-06-2025,UPI,Shipped
+ORD10725,CUST1197,Isha Shah,Female,19,Kolhapur,Home & Kitchen,Mixer,4,2955.95,14-04-2025,Net Banking,Completed
+ORD10359,CUST1037,Rohan Kulkarni,Male,34,Pune,Home & Kitchen,Mixer,2,2826.93,15-10-2025,Debit Card,Shipped
+ORD10486,CUST1060,Tara Rao,Female,19,Mumbai,Beauty,Face Wash,1,278.1,12-10-2025,Credit Card,Completed
+ORD11313,CUST1140,Rohan Shah,Male,21,Kolhapur,Electronics,Smartphone,3,16929.12,03-06-2025,UPI,Cancelled
+ORD11108,CUST1142,Rahul Kulkarni,Male,22,Aurangabad,Fashion,Jacket,5,3093.32,13-02-2025,Debit Card,Completed
+ORD11423,CUST1020,Rohan More,Female,42,Chhatrapati Sambhajinagar,Electronics,Smartwatch,5,4791.41,14-11-2025,Cash,Shipped
+ORD10949,CUST1250,Rahul Khan,Female,61,Aurangabad,Beauty,Sunscreen,3,636.08,02-12-2025,Cash,Shipped
+ORD10583,CUST1166,Sara Khan,Female,23,Pune,Fashion,T-Shirt,1,693.42,25-10-2025,Credit Card,Completed
+ORD10787,CUST1014,Priya Shah,Female,24,Pune,Grocery,Rice,3,94.89,10-07-2025,Net Banking,Returned
+ORD11184,CUST1084,Kabir Joshi,Male,22,Nagpur,Grocery,Biscuits,4,40.78,04-10-2025,Net Banking,Returned
+ORD10419,CUST1034,Rohan Rao,Male,29,Nashik,Home & Kitchen,Mixer,6,2262.15,27-01-2025,UPI,Shipped
+ORD10987,CUST1077,Sneha Kulkarni,Male,38,Chhatrapati Sambhajinagar,Fashion,Jeans,2,1297.86,28-06-2025,Cash,Returned
+ORD10767,CUST1038,Aarav Rao,Male,40,Chhatrapati Sambhajinagar,Beauty,Shampoo,4,329.41,10-05-2025,Cash,Pending
+ORD11159,CUST1130,Dev Patil,Male,47,Nagpur,Beauty,Face Wash,4,251.96,30-11-2025,UPI,Completed
+ORD10683,CUST1153,Dev Kulkarni,Male,58,Aurangabad,Beauty,Face Wash,5,249.75,10-06-2025,Cash,Pending
+ORD11253,CUST1137,Neha Rao,Male,63,Pune,Home & Kitchen,Lamp,1,594.99,24-08-2025,Cash,Pending
+ORD10860,CUST1093,Vikram Patil,Female,58,Kolhapur,Fashion,Jeans,3,1229.91,15-04-2025,Cash,Completed
+ORD10730,CUST1157,Priya Kulkarni,Male,54,Thane,Grocery,Tea,2,,30-08-2025,UPI,Shipped
+ORD11381,CUST1058,Anaya Joshi,Male,20,Aurangabad,Electronics,Smartwatch,2,4647.15,29-09-2025,UPI,Pending
+ORD10804,CUST1112,Maya Joshi,Female,49,Aurangabad,Grocery,Rice,3,72.99,16-04-2025,Net Banking,Shipped
+ORD11155,CUST1183,Pooja Rao,Female,25,Nashik,Grocery,Rice,2,84.26,23-06-2025,Credit Card,Completed
+ORD10590,CUST1138,Isha Kulkarni,Female,25,Kolhapur,Electronics,Smartwatch,4,4285.84,26-04-2025,Credit Card,Pending
+ORD10928,CUST1172,Anaya Jadhav,Female,25,Nashik,Fashion,T-Shirt,1,798.02,30-03-2025,Debit Card,Completed
+ORD10574,CUST1075,Neha Desai,Female,59,Pune,Fashion,Jeans,6,1408.41,27-04-2025,Net Banking,Completed
+ORD10986,CUST1197,Rahul Desai,Male,60,Thane,Fashion,Jeans,2,1225.2,14-09-2025,Credit Card,Completed
+ORD11233,CUST1093,Aditya Patil,Female,24,Aurangabad,Grocery,Tea,6,265.51,07-03-2025,Net Banking,Returned
+ORD10379,CUST1191,Neha More,Other,40,Nagpur,Beauty,Sunscreen,5,555.07,10-10-2025,Credit Card,Completed
+ORD11485,CUST1171,Kabir More,Male,24,Nagpur,Beauty,Moisturizer,1,518.65,09-02-2025,Credit Card,Completed
+ORD10167,CUST1112,Sara Desai,Male,61,Nashik,Beauty,Shampoo,3,282.77,29-09-2025,Net Banking,Completed
+ORD10965,CUST1035,Kunal Sharma,Male,63,Aurangabad,Home & Kitchen,Mixer,2,2523.83,26-08-2025,Debit Card,Cancelled
+ORD11273,CUST1098,Isha Sharma,Male,65,Aurangabad,Fashion,Jacket,3,3170.78,11-07-2025,UPI,Completed
+ORD11463,CUST1034,Tara Sharma,Male,26,Pune,Grocery,Tea,6,231.48,07-01-2025,Credit Card,Shipped
+ORD10456,CUST1113,Rahul Khan,Male,55,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,2,730.47,05-04-2025,Net Banking,Returned
+ORD11017,CUST1108,Anaya Joshi,Male,40,Nagpur,Beauty,Moisturizer,4,421.97,03-11-2025,Debit Card,Returned
+ORD11123,CUST1195,Neha Jadhav,Female,28,Nashik,Electronics,Smartwatch,2,5222.09,22-09-2025,Debit Card,Completed
+ORD10430,CUST1014,Pooja Patil,Male,18,Thane,Grocery,Cooking Oil,2,182.01,26-07-2025,UPI,Completed
+ORD10023,CUST1083,Tara Patil,Female,58,Mumbai,Electronics,Smartphone,4,18287.73,11-10-2025,Debit Card,Completed
+ORD11325,CUST1139,Maya Khan,Male,46,Kolhapur,Beauty,Sunscreen,4,506.3,02-07-2025,UPI,Shipped
+ORD11023,CUST1062,Maya Joshi,Male,29,Kolhapur,Fashion,Shoes,6,2112.46,12-08-2025,UPI,Cancelled
+ORD10726,CUST1072,Aarav Joshi,Female,48,Pune,Beauty,Sunscreen,4,621.38,10-04-2025,Credit Card,Completed
+ORD11499,CUST1090,Anaya Desai,Other,47,Nagpur,Home & Kitchen,Mixer,6,2989.14,12-09-2025,Debit Card,Shipped
+ORD11060,CUST1022,Isha Shah,Male,30,Nashik,Home & Kitchen,Bedsheet,1,1017.02,10-01-2025,Net Banking,Pending
+ORD10341,CUST1246,Anaya Rao,Male,31,Thane,Home & Kitchen,Bedsheet,6,872.14,08-09-2025,Debit Card,Shipped
+ORD10350,CUST1234,Tara Desai,Male,61,Mumbai,Electronics,Smartwatch,7,4443.52,29-08-2025,UPI,Completed
+ORD11447,CUST1119,Aditya Desai,Female,20,Aurangabad,Home & Kitchen,Cookware Set,2,1868.6,08-06-2025,Cash,Completed
+ORD11405,CUST1127,Vikram Kulkarni,Male,28,Mumbai,Beauty,Moisturizer,2,456.26,01-11-2025,Credit Card,Completed
+ORD10429,CUST1074,Rohan Shah,Female,23,Pune,Electronics,Smartwatch,2,5280.76,10-06-2025,Cash,Cancelled
+ORD11239,CUST1054,Maya Shah,Male,62,Nashik,Home & Kitchen,Lamp,2,674.67,29-05-2025,UPI,Completed
+ORD10680,CUST1154,Rohan Shah,Female,32,Aurangabad,Home & Kitchen,Bedsheet,3,781.8,26-02-2025,Debit Card,Pending
+ORD10960,CUST1075,Vikram Jadhav,Male,52,Nagpur,Electronics,Headphones,7,1779.46,30-11-2025,Credit Card,Completed
+ORD10321,CUST1225,Rahul More,Male,20,Nashik,Fashion,T-Shirt,4,598.05,16-04-2025,Credit Card,Returned
+ORD10381,CUST1019,Anaya Khan,Female,47,Pune,Fashion,Jacket,3,2661.01,02-01-2025,Cash,Completed
+ORD10829,CUST1012,Tara Desai,Male,41,Kolhapur,Electronics,Laptop,2,61228.04,15-11-2025,UPI,Shipped
+ORD11344,CUST1003,Vikram Sharma,Male,64,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,1,1770.81,17-08-2025,UPI,Pending
+ORD10367,CUST1080,Sara Shah,Female,53,Nagpur,Electronics,Laptop,4,56831.62,04-05-2025,UPI,Completed
+ORD11324,CUST1027,Rahul Jadhav,Male,54,Aurangabad,Grocery,Cooking Oil,2,139.3,09-12-2025,UPI,Pending
+ORD11146,CUST1181,Omkar Khan,Female,38,Nagpur,Electronics,Smartphone,1,16907.82,15-06-2025,Credit Card,Completed
+ORD10689,CUST1229,Kabir Kulkarni,Male,52,Nagpur,Home & Kitchen,Lamp,6,692.44,10-04-2025,UPI,Completed
+ORD11413,CUST1201,Tara Sharma,Male,38,Nashik,Home & Kitchen,Cookware Set,5,2108.76,25-12-2025,Net Banking,Cancelled
+ORD10523,CUST1167,Kabir Sharma,Male,38,Mumbai,Beauty,Sunscreen,5,488.61,11-11-2025,UPI,Returned
+ORD10537,CUST1111,Dev Patil,Female,41,Nagpur,Home & Kitchen,Mixer,7,2417.75,27-09-2025,Debit Card,Completed
+ORD10166,CUST1062,Maya Desai,Female,23,Kolhapur,Fashion,Jeans,6,1528.42,07-11-2025,Cash,Pending
+ORD10140,CUST1083,Sneha Shah,Female,34,Nagpur,Fashion,Jeans,7,1374.5,30-07-2025,Net Banking,Completed
+ORD10769,CUST1215,Dev Rao,Male,19,Mumbai,Electronics,Smartwatch,5,4867.73,13-09-2025,Credit Card,Completed
+ORD10712,CUST1140,Sara Rao,Other,32,Chhatrapati Sambhajinagar,Beauty,Sunscreen,2,613.49,13-12-2025,Credit Card,Shipped
+ORD11366,CUST1078,Rohan Sharma,Female,63,Pune,Electronics,Smartwatch,4,4011.06,02-01-2025,Credit Card,Pending
+ORD11395,CUST1135,Arjun Rao,Female,29,Mumbai,Fashion,Shoes,4,2146.69,08-04-2025,Net Banking,Completed
+ORD11468,CUST1085,Aarav Patil,Female,26,Nagpur,Fashion,Jacket,5,3025.36,28-05-2025,,Completed
+ORD10757,CUST1021,Kabir Khan,Male,,Thane,Beauty,Shampoo,1,301.31,28-04-2025,Cash,Completed
+ORD10393,CUST1061,Rahul Joshi,Female,36,Nashik,Grocery,Biscuits,1,47.64,03-06-2025,Cash,Cancelled
+ORD10741,CUST1159,Neha Kulkarni,Female,27,Kolhapur,Fashion,T-Shirt,3,646.74,08-05-2025,UPI,Shipped
+ORD11345,CUST1035,Kabir Joshi,Male,42,Mumbai,Home & Kitchen,Cookware Set,7,2100.59,16-09-2025,UPI,Completed
+ORD10188,CUST1146,Rohan More,Male,28,Nagpur,Home & Kitchen,Cookware Set,3,-250,15-03-2025,Cash,Cancelled
+ORD10747,CUST1042,Kabir Desai,Female,24,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,5,1781.36,30-03-2025,UPI,Completed
+ORD10944,CUST1017,Neha Kulkarni,Female,22,Nagpur,Fashion,Jacket,6,2976.13,26-01-2025,Cash,Completed
+ORD10313,CUST1127,Aarav Jadhav,Male,53,Pune,Beauty,Sunscreen,4,572.62,29-05-2025,UPI,Completed
+ORD10955,CUST1250,Meera Khan,Female,60,Kolhapur,Grocery,Tea,3,209.79,07-07-2025,Cash,Shipped
+ORD10388,CUST1185,Rohan Patil,Female,30,Kolhapur,Home & Kitchen,Bedsheet,4,1062.53,08-11-2025,Debit Card,Shipped
+ORD10250,CUST1163,Vikram Joshi,Male,59,,Beauty,Moisturizer,3,456.93,09-02-2025,Credit Card,Completed
+ORD11379,CUST1242,Meera Shah,Female,18,Chhatrapati Sambhajinagar,Grocery,Rice,5,93.1,25-04-2025,Net Banking,Completed
+ORD11143,CUST1076,Vikram Khan,Female,19,Aurangabad,Fashion,T-Shirt,5,603.2,TBD,Cash,Completed
+ORD10825,CUST1073,Aditya Kulkarni,Male,20,Chhatrapati Sambhajinagar,Beauty,Shampoo,7,352.97,15-01-2025,Credit Card,Completed
+ORD11096,CUST1227,Aarav More,Male,51,Pune,Electronics,Laptop,3,50082.37,31-10-2025,Debit Card,Completed
+ORD10866,CUST1044,Isha Joshi,Other,46,Thane,Electronics,Smartwatch,2,4335.5,15-10-2025,Credit Card,Cancelled
+ORD11353,CUST1126,Omkar Jadhav,Female,25,Nagpur,Electronics,Laptop,2,56138.35,01-04-2025,Debit Card,Completed
+ORD10255,CUST1184,Neha Jadhav,Female,35,Thane,Beauty,Face Wash,2,215.76,14-11-2025,Cash,Pending
+ORD11160,CUST1198,Rohan Patil,Female,21,Nashik,Electronics,Headphones,6,1660.64,19-09-2025,Net Banking,Returned
+ORD11152,CUST1040,Priya Khan,Male,44,Chhatrapati Sambhajinagar,Grocery,Tea,6,249.18,23-03-2025,UPI,Pending
+ORD10418,CUST1048,Isha More,Female,29,Pune,Home & Kitchen,Lamp,2,731.49,03-03-2025,Debit Card,Pending
+ORD11461,CUST1227,Anaya Shah,Female,51,,Grocery,Rice,2,79.79,22-12-2025,UPI,Completed
+ORD11256,CUST1045,Sara Sharma,Female,35,Pune,Grocery,Cooking Oil,3,139.96,20-03-2025,Credit Card,Shipped
+ORD11040,CUST1187,Vikram Jadhav,Female,24,Kolhapur,Home & Kitchen,Cookware Set,7,2161.33,09-06-2025,Credit Card,Shipped
+ORD11317,CUST1146,Maya Rao,Male,51,,Beauty,Sunscreen,3,647.44,23-04-2025,Net Banking,Pending
+ORD10094,CUST1248,Rohan Desai,Male,30,Nagpur,Electronics,Headphones,6,2137.69,24-12-2025,UPI,COMPLETED 
+ORD10722,CUST1012,Aarav Joshi,Male,31,Aurangabad,Electronics,Laptop,7,53571.9,04-07-2025,Credit Card,Pending
+ORD11073,CUST1203,Sara Joshi,Male,40,Kolhapur,Beauty,Sunscreen,2,548.28,15-05-2025,Credit Card,Completed
+ORD10810,CUST1073,Arjun Khan,Other,52,Aurangabad,Home & Kitchen,Bedsheet,4,1016.42,17-09-2025,Credit Card,Completed
+ORD11435,CUST1035,Arjun Sharma,Male,48,Nashik,Grocery,Tea,6,252.37,11-08-2025,Net Banking,Cancelled
+ORD10894,CUST1031,Aditya More,Male,44,Aurangabad,Fashion,T-Shirt,6,723.18,06-08-2025,UPI,Completed
+ORD10444,CUST1016,Maya Rao,Male,33,Nagpur,Electronics,Headphones,7,1759.55,18-07-2025,UPI,Completed
+ORD10196,CUST1188,Rohan Shah,Male,36,Pune,Beauty,Face Wash,6,246.45,08-03-2025,Credit Card,Completed
+ORD11042,CUST1201,Aarav Patil,Female,,Kolhapur,Grocery,Tea,2,267.29,02-12-2025,Cash,Completed
+ORD10053,CUST1230,Priya Rao,Female,28,Nashik,Home & Kitchen,Lamp,1,700.02,18-01-2025,Debit Card,Cancelled
+ORD11224,CUST1008,Aditya Patil,Male,51,Thane,Fashion,Shoes,4,1987.67,12-08-2025,Debit Card,Completed
+ORD11431,CUST1056,Pooja Rao,Male,,Nagpur,Electronics,Smartwatch,7,4310.3,30-07-2025,Debit Card,Shipped
+ORD10432,CUST1203,Omkar Shah,Male,53,Thane,Home & Kitchen,Lamp,6,679.35,12-03-2025,UPI,Shipped
+ORD11261,CUST1052,Aditya Rao,Male,65,Nashik,Electronics,Headphones,1,2134.28,07-03-2025,Debit Card,Completed
+ORD10835,CUST1150,Neha Shah,Female,39,Kolhapur,Home & Kitchen,Mixer,5,2474.18,13-02-2025,Debit Card,Completed
+ORD10048,CUST1215,Omkar Sharma,Female,41,Aurangabad,Grocery,Biscuits,6,,07-11-2025,Debit Card,Completed
+ORD10639,CUST1143,Isha Khan,Male,24,Kolhapur,Home & Kitchen,Mixer,1,2942.14,26-11-2025,Credit Card,Completed
+ORD10027,CUST1219,Aditya Patil,Male,21,,Fashion,T-Shirt,1,660.4,22-12-2025,Net Banking,Returned
+ORD10755,CUST1155,Dev Shah,Male,19,Chhatrapati Sambhajinagar,Fashion,T-Shirt,3,708.83,29-07-2025,UPI,Completed
+ORD10698,CUST1144,Dev Patil,Female,51,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,7,138.65,19-02-2025,UPI,Completed
+ORD11397,CUST1133,Dev Joshi,Female,21,Chhatrapati Sambhajinagar,Beauty,Moisturizer,1,410.9,01-10-2025,Credit Card,Completed
+ORD10262,CUST1055,Meera Patil,Male,22,Mumbai,Home & Kitchen,Cookware Set,6,2077.92,10-04-2025,Credit Card,Shipped
+ORD11197,CUST1177,Sara Patil,Female,50,Thane,Electronics,Laptop,1,46338.13,10-08-2025,Cash,Shipped
+ORD10032,CUST1013,Aarav Shah,Female,58,Mumbai,Electronics,Smartphone,1,15706.08,20-04-2025,Debit Card,Completed
+ORD11415,CUST1022,Sara Desai,Female,46,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,4,1785.92,02-05-2025,Debit Card,Returned
+ORD11438,CUST1156,Dev Joshi,Female,58,Thane,Beauty,Sunscreen,5,512.99,17-04-2025,Debit Card,Returned
+ORD10339,CUST1012,Dev Patil,Male,52,Mumbai,Fashion,Jacket,6,2666.49,11-09-2025,Cash,Completed
+ORD10449,CUST1229,Aarav Desai,Female,36,Chhatrapati Sambhajinagar,Electronics,Laptop,2,50171.43,10-10-2025,Cash,Completed
+ORD10553,CUST1233,Priya Rao,Male,50,Kolhapur,Fashion,Jacket,7,2717.16,28-06-2025,UPI,Cancelled
+ORD10136,CUST1230,Maya More,Female,46,Nashik,Home & Kitchen,Mixer,6,2902.53,14-01-2025,UPI,Completed
+ORD10995,CUST1234,Aditya Khan,Male,47,Chhatrapati Sambhajinagar,Home & Kitchen,Bedsheet,6,839.88,17-12-2025,Net Banking,Shipped
+ORD10738,CUST1152,Pooja Kulkarni,Male,54,Nashik,Fashion,Shoes,6,2428.05,11-06-2025,Debit Card,Shipped
+ORD10599,CUST1034,Meera Sharma,Female,42,Thane,Beauty,Moisturizer,7,532.33,23-07-2025,UPI,Completed
+ORD11294,CUST1030,Aditya Patil,Male,38,Pune,Home & Kitchen,Mixer,7,2746.8,24-11-2025,UPI,Completed
+ORD11500,CUST1205,Dev Sharma,Male,24,Kolhapur,Beauty,Moisturizer,1,503.86,27-10-2025,Cash,Pending
+ORD11082,CUST1205,Neha Rao,Female,65,Aurangabad,Home & Kitchen,Cookware Set,6,1797.34,29-03-2025,Credit Card,Shipped
+ORD11271,CUST1096,Neha Rao,Female,33,Nashik,Beauty,Sunscreen,3,659.66,22-12-2025,UPI,Completed
+ORD11494,CUST1146,Priya Patil,Female,49,Nashik,Grocery,Cooking Oil,5,142,05-07-2025,Credit Card,Completed
+ORD10873,CUST1190,Isha Shah,Female,61,Pune,Electronics,Smartwatch,3,4000.65,12-10-2025,Cash,Completed
+ORD11021,CUST1171,Anaya Jadhav,Male,25,Pune,Home & Kitchen,Mixer,4,2411.74,16-03-2025,Debit Card,Completed
+ORD10808,CUST1091,Priya Jadhav,Male,40,Pune,Electronics,Headphones,6,1926.64,17-11-2025,,Cancelled
+ORD10007,CUST1010,Sara Desai,Male,41,,Grocery,Tea,3,253.56,2025/15/40,Net Banking,Pending
+ORD10078,CUST1077,Kunal Joshi,Female,35,Mumbai,Beauty,Sunscreen,2,585.11,21-02-2025,Credit Card,Completed
+ORD10984,CUST1161,Kabir Khan,Male,63,Thane,Fashion,Shoes,6,2050.35,09-11-2025,UPI,Shipped
+ORD10406,CUST1187,Rohan Khan,Female,39,Chhatrapati Sambhajinagar,Fashion,Jeans,5,1588.13,05-05-2025,Net Banking,Completed
+ORD10827,CUST1032,Tara Sharma,Male,47,Thane,Fashion,Jeans,4,1322.66,29-11-2025,Debit Card,Shipped
+ORD10912,CUST1104,Vikram Desai,Male,24,Mumbai,Electronics,Smartwatch,4,4572.38,28-03-2025,Debit Card,Completed
+ORD11260,CUST1071,Kabir Sharma,Female,49,Kolhapur,Home & Kitchen,Mixer,1,2463.9,23-12-2025,,Pending
+ORD11067,CUST1033,Arjun Khan,Male,32,Aurangabad,Grocery,Biscuits,2,37.94,13-10-2025,Cash,Completed
+ORD10395,CUST1101,Kabir Desai,Female,31,Thane,Electronics,Smartphone,4,19964.81,03-03-2025,Cash,Shipped
+ORD10317,CUST1189,Priya Kulkarni,Male,31,Thane,Fashion,Shoes,7,2437.84,29-12-2025,Debit Card,Shipped
+ORD10266,CUST1196,Kabir Rao,Female,38,Chhatrapati Sambhajinagar,Grocery,Tea,2,223.16,29-04-2025,Cash,Completed
+ORD11237,CUST1032,Rahul Joshi,Male,24,Pune,Home & Kitchen,Lamp,3,639.93,13-12-2025,UPI,Shipped
+ORD10190,CUST1075,Aditya Desai,Female,28,Nashik,Electronics,Smartwatch,6,4279.1,19-03-2025,Credit Card,Returned
+ORD10309,CUST1031,Priya Joshi,Male,53,Nashik,Electronics,Headphones,3,1907.76,31-08-2025,Cash,Completed
+ORD10416,CUST1162,Pooja Patil,Other,37,Thane,Home & Kitchen,Cookware Set,1,1769.33,06-06-2025,UPI,Returned
+ORD11473,CUST1143,Kabir Joshi,Male,48,Nagpur,Home & Kitchen,Cookware Set,4,2045.85,23-09-2025,UPI,Cancelled
+ORD11065,CUST1046,Kabir Joshi,Female,41,Kolhapur,Home & Kitchen,Lamp,1,579.52,25-01-2025,Cash,Completed
+ORD10451,CUST1015,Rohan More,Male,65,Aurangabad,Grocery,Cooking Oil,3,174.75,08-10-2025,Net Banking,Completed
+ORD10261,CUST1051,Priya Rao,Female,19,Kolhapur,Fashion,Jeans,7,1228.87,14-05-2025,Net Banking,Completed
+ORD10021,CUST1248,Dev Jadhav,Female,51,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,7,158.02,02-10-2025,Debit Card,Cancelled
+ORD10128,CUST1160,Rahul Sharma,Male,55,Kolhapur,Home & Kitchen,Lamp,2,581.82,24-10-2025,UPI,Completed
+ORD10417,CUST1109,Priya Shah,Male,30,Aurangabad,Fashion,Shoes,1,2347.42,10-06-2025,UPI,Completed
+ORD10994,CUST1046,Neha Kulkarni,Male,21,Nagpur,Beauty,Moisturizer,2,433.46,03-03-2025,UPI,Completed
+ORD10627,CUST1068,Rahul Desai,Female,61,Nashik,Fashion,Jacket,2,3247.46,22-05-2025,Debit Card,Completed
+ORD10796,CUST1021,Sneha Kulkarni,Female,59,Nashik,Grocery,Cooking Oil,6,172.57,04-07-2025,UPI,Cancelled
+ORD10329,CUST1176,Neha Shah,Male,36,Mumbai,Beauty,Moisturizer,7,462.27,09-06-2025,Net Banking,Pending
+ORD11374,CUST1060,Priya Rao,Male,59,Nagpur,Fashion,Jacket,3,2542.32,09-01-2025,Credit Card,Completed
+ORD10256,CUST1181,Omkar Jadhav,Male,47,Mumbai,Fashion,T-Shirt,5,791.98,01-05-2025,Net Banking,Completed
+ORD10844,CUST1218,Rohan Joshi,Female,19,Pune,Beauty,Moisturizer,4,478.28,28-02-2025,Credit Card,Completed
+ORD11198,CUST1026,Meera Rao,Female,52,Aurangabad,Home & Kitchen,Mixer,6,3015,30-10-2025,Credit Card,Pending
+ORD10109,CUST1041,Aarav Joshi,Female,31,Nagpur,Fashion,Jacket,7,2562.96,06-05-2025,Credit Card,Cancelled
+ORD10135,CUST1020,Neha Joshi,Female,33,Kolhapur,Home & Kitchen,Bedsheet,1,992.23,19-03-2025,Cash,Pending
+ORD10943,CUST1083,Anaya Kulkarni,Female,65,Aurangabad,Electronics,Smartwatch,7,4125.64,23-10-2025,,Completed
+ORD10299,CUST1025,Aditya More,Female,28,Nashik,Home & Kitchen,Bedsheet,3,915.96,06-11-2025,Credit Card,Cancelled
+ORD10191,CUST1095,Aarav Rao,Female,57,Thane,Beauty,Face Wash,1,229.57,18-02-2025,Debit Card,Cancelled
+ORD11029,CUST1206,Kunal Desai,Male,40,,Electronics,Laptop,1,52936.56,03-10-2025,Net Banking,Shipped
+ORD11074,CUST1220,Kabir Kulkarni,Female,59,Chhatrapati Sambhajinagar,Fashion,Jacket,5,2551.32,23-11-2025,Net Banking,Cancelled
+ORD11398,CUST1093,Sara Joshi,Female,25,Thane,Beauty,Moisturizer,7,501.65,02-10-2025,UPI,Completed
+ORD10805,CUST1184,Aarav Rao,Male,38,Thane,Grocery,Rice,2,68.56,22-11-2025,Credit Card,Shipped
+ORD10063,CUST1082,Neha Patil,Female,42,,Fashion,Jeans,1,1309.79,22-08-2025,Cash,Shipped
+ORD10422,CUST1172,Sara Kulkarni,Female,63,Thane,Home & Kitchen,Lamp,7,630.37,17-10-2025,Debit Card,Pending
+ORD10077,CUST1215,Tara Desai,Male,60,Nashik,Home & Kitchen,Mixer,1,2517.12,14-09-2025,Credit Card,Shipped
+ORD10983,CUST1008,Omkar More,Male,38,Chhatrapati Sambhajinagar,Electronics,Laptop,3,54778.7,06-05-2025,Credit Card,Completed
+ORD11351,CUST1120,Priya Sharma,Female,unknown,Pune,Electronics,Laptop,2,47528.84,22-11-2025,Debit Card,Completed
+ORD10153,CUST1231,Sneha Joshi,Male,34,Aurangabad,Electronics,Headphones,3,1752.93,23-04-2025,Net Banking,Shipped
+ORD11081,CUST1190,Aditya Rao,Male,25,Aurangabad,Fashion,Jacket,4,2742.08,17-02-2025,UPI,Completed
+ORD10411,CUST1154,Meera Sharma,Other,55,Mumbai,Electronics,Headphones,-2,1945.07,04-11-2025,Cash,Shipped
+ORD11001,CUST1058,Kabir Khan,Female,39,Kolhapur,Beauty,Moisturizer,7,495.29,04-05-2025,UPI,Completed
+ORD11399,CUST1193,Sara Jadhav,Female,33,Pune,Beauty,Face Wash,5,226.24,18-03-2025,Net Banking,Completed
+ORD10348,CUST1002,Meera Khan,Female,25,Aurangabad,Home & Kitchen,Mixer,1,2746.56,13-04-2025,UPI,Completed
+ORD10218,CUST1091,Isha Desai,Male,56,Pune,Fashion,Jeans,7,1196.37,08-02-2025,Debit Card,Shipped
+ORD11470,CUST1167,Neha Kulkarni,Male,21,Pune,Beauty,Shampoo,1,298.37,18-09-2025,Credit Card,Completed
+ORD10353,CUST1231,Rohan Khan,Male,23,Nashik,Home & Kitchen,Mixer,1,2245.24,14-01-2025,Cash,Pending
+ORD11433,CUST1019,Tara Khan,Female,29,Mumbai,Electronics,Smartwatch,3,5134.4,30-03-2025,UPI,Completed
+ORD10372,CUST1023,Neha Sharma,,65,Thane,Fashion,T-Shirt,7,603.89,07-05-2025,Credit Card,Completed
+ORD10364,CUST1111,Meera Patil,Male,22,Aurangabad,Fashion,Jacket,6,2964.5,17-01-2025,Cash,Completed
+ORD10740,CUST1018,Kabir Joshi,Female,55,Aurangabad,Grocery,Biscuits,7,40.18,20-08-2025,Credit Card,Completed
+ORD11217,CUST1112,Pooja Desai,Female,46,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,2,2066.53,30-07-2025,UPI,Completed
+ORD11359,CUST1063,Aarav More,Female,23,Pune,Beauty,Shampoo,3,326.45,21-12-2025,Net Banking,Pending
+ORD10628,CUST1044,Anaya Kulkarni,Male,45,Nashik,Beauty,Face Wash,4,271.34,10-12-2025,UPI,Completed
+ORD11010,CUST1022,Omkar Kulkarni,Male,45,Chhatrapati Sambhajinagar,Electronics,Headphones,7,1915.7,17-01-2025,Cash,Completed
+ORD11478,CUST1238,Meera More,Male,47,Nagpur,Grocery,Cooking Oil,2,149.32,09-06-2025,Net Banking,Completed
+ORD10503,CUST1159,Neha Kulkarni,Female,,Aurangabad,Fashion,Jeans,5,1190.31,01-04-2025,Credit Card,Cancelled
+ORD10945,CUST1078,Rahul Joshi,Male,25,,Home & Kitchen,Mixer,2,2371.81,03-03-2025,Cash,Completed
+ORD10172,CUST1194,Kabir Shah,Female,22,Pune,Home & Kitchen,Lamp,5,705.38,08-10-2025,UPI,Shipped
+ORD11101,CUST1223,Maya Joshi,Male,63,Nagpur,Grocery,Rice,3,76.26,22-10-2025,Net Banking,Shipped
+ORD10089,CUST1236,Arjun Joshi,Male,18,Kolhapur,Grocery,Rice,5,83.31,22-02-2025,Debit Card,Completed
+ORD11007,CUST1084,Maya Rao,Male,28,Kolhapur,Home & Kitchen,Cookware Set,1,1944.37,22-08-2025,Net Banking,COMPLETED 
+ORD10185,CUST1154,Kunal Patil,Female,36,Nagpur,Fashion,Shoes,4,1914.42,21-12-2025,Net Banking,Shipped
+ORD10788,CUST1094,Sara Khan,Male,28,Thane,Grocery,Rice,7,71.58,09-04-2025,UPI,Cancelled
+ORD11211,CUST1156,Omkar Kulkarni,Male,45,Chhatrapati Sambhajinagar,Electronics,Headphones,2,1970.54,21-03-2025,Debit Card,Pending
+ORD10654,CUST1246,Anaya Kulkarni,Male,42,Kolhapur,Home & Kitchen,Bedsheet,5,828.99,07-03-2025,Debit Card,Shipped
+ORD10105,CUST1189,Tara Shah,Male,19,Kolhapur,Electronics,Laptop,2,55865.21,27-03-2025,UPI,Completed
+ORD11279,CUST1241,Anaya Desai,Male,56,Pune,Fashion,Shoes,5,2092.61,05-05-2025,Net Banking,Completed
+ORD11179,CUST1019,Rahul Jadhav,Male,65,Nashik,Home & Kitchen,Cookware Set,5,2049.9,31-10-2025,Credit Card,Completed
+ORD10811,CUST1241,Aditya Patil,Male,32,Pune,Fashion,T-Shirt,7,734.1,28-12-2025,UPI,Completed
+ORD10801,CUST1247,Dev Shah,Male,26,Pune,Fashion,Jacket,1,2395.27,17-09-2025,UPI,Completed
+ORD10507,CUST1117,Arjun Jadhav,Male,61,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,4,665.47,13-03-2025,Debit Card,Shipped
+ORD11229,CUST1248,Arjun Patil,Female,31,Mumbai,Home & Kitchen,Cookware Set,3,1985.18,31-01-2025,Debit Card,Shipped
+ORD11368,CUST1063,Maya Khan,Female,31,Nagpur,Electronics,Headphones,7,1900.93,03-09-2025,Debit Card,Shipped
+ORD11495,CUST1235,Aarav Rao,Female,65,Nagpur,Beauty,Moisturizer,1,425.24,02-06-2025,Credit Card,Completed
+ORD10967,CUST1192,Vikram Kulkarni,Female,23,Chhatrapati Sambhajinagar,Fashion,Jacket,1,2868.01,19-10-2025,Cash,Completed
+ORD10746,CUST1161,Kabir Sharma,Female,51,Nashik,Grocery,Biscuits,2,44.04,11-09-2025,UPI,Completed
+ORD10445,CUST1152,Arjun More,Male,21,Chhatrapati Sambhajinagar,Fashion,Jacket,1,3241.39,30-09-2025,Net Banking,Cancelled
+ORD11032,CUST1104,Sara More,Female,62,Mumbai,Grocery,Tea,7,233.83,17-04-2025,Debit Card,Completed
+ORD11205,CUST1026,Arjun Desai,Female,29,Thane,Electronics,Smartphone,3,20000.94,04-09-2025,Credit Card,Completed
+ORD11202,CUST1249,Isha Joshi,Male,43,Nagpur,Beauty,Shampoo,3,362.3,25-07-2025,Credit Card,Shipped
+ORD11491,CUST1023,Sneha Jadhav,Male,19,Nashik,Home & Kitchen,Mixer,1,2687.68,11-11-2025,Cash,Cancelled
+ORD10838,CUST1165,Vikram Desai,Female,43,Mumbai,Grocery,Tea,5,207.36,02-12-2025,Net Banking,Completed
+ORD11400,CUST1164,Sneha Khan,Female,28,Nashik,Fashion,Shoes,7,2469.29,18-07-2025,Credit Card,Returned
+ORD11321,CUST1180,Vikram Sharma,Female,48,Pune,Home & Kitchen,Bedsheet,5,1024.64,24-12-2025,Cash,Shipped
+ORD11181,CUST1069,Meera More,Female,54,Chhatrapati Sambhajinagar,Electronics,Laptop,2,57408.65,26-10-2025,Debit Card,Completed
+ORD10833,CUST1238,Rohan More,Female,56,Nagpur,Fashion,Jacket,3,2785.47,17-05-2025,Net Banking,Completed
+ORD10913,CUST1202,Omkar Desai,Male,,Nagpur,Grocery,Rice,4,92.23,07-06-2025,UPI,Shipped
+ORD10668,CUST1180,Rahul Shah,Other,47,Kolhapur,Grocery,Rice,2,71.6,28-09-2025,Net Banking,Cancelled
+ORD11163,CUST1221,Sneha Kulkarni,Other,28,Kolhapur,Electronics,Laptop,7,59852.12,01-06-2025,UPI,Completed
+ORD10626,CUST1026,Vikram Jadhav,Female,30,Mumbai,Fashion,Shoes,6,2301.7, ,Net Banking,Completed
+ORD10195,CUST1188,Aditya Sharma,Female,23,Aurangabad,Electronics,Laptop,5,55991.37,20-03-2025,Debit Card,Shipped
+ORD11084,CUST1173,Arjun More,Female,63,Chhatrapati Sambhajinagar,Beauty,Sunscreen,1,527.11,25-02-2025,Cash,Completed
+ORD10005,CUST1098,Anaya Sharma,Male,19,Nagpur,Home & Kitchen,Bedsheet,1,791.61,09-10-2025,Credit Card,Shipped
+ORD10179,CUST1060,Rahul Joshi,Male,53,,Grocery,Rice,5,68.12,09-03-2025,Debit Card,Completed
+ORD10062,CUST1240,Arjun Shah,Female,34,Thane,Fashion,Jeans,3,1406.53,09-10-2025,UPI,Completed
+ORD10679,CUST1236,Sara Sharma,,49,Chhatrapati Sambhajinagar,Beauty,Shampoo,1,303.15,28-10-2025,UPI,Cancelled
+ORD10240,CUST1079,Dev Kulkarni,Female,58,Thane,Fashion,T-Shirt,4,673.91,06-07-2025,Net Banking,Completed
+ORD10978,CUST1229,Arjun Patil,Female,63,Chhatrapati Sambhajinagar,Electronics,Smartwatch,5,4044.55,02-12-2025,Credit Card,Cancelled
+ORD11367,CUST1150,Rahul Patil,Female,61,Nashik,Fashion,T-Shirt,6,711.46,31-03-2025,UPI,Completed
+ORD10280,CUST1233,Meera Sharma,Male,24,Pune,Beauty,Shampoo,1,283.79,22-03-2025,Net Banking,Completed
+ORD10098,CUST1066,Priya Kulkarni,Male,65,Thane,Beauty,Moisturizer,1,443.97,22-09-2025,UPI,Completed
+ORD10522,CUST1026,Vikram Shah,Female,65,Mumbai,Beauty,Moisturizer,4,519.25,03-07-2025,Cash,Cancelled
+ORD10158,CUST1110,Anaya Sharma,Male,19,Chhatrapati Sambhajinagar,Grocery,Biscuits,5,34.8,28-06-2025,Debit Card,Shipped
+ORD11383,CUST1157,Sara Jadhav,Male,20,Nashik,Home & Kitchen,Cookware Set,6,1764.68,17-03-2025,Debit Card,Pending
+ORD11427,CUST1040,Kunal Jadhav,Male,38,Thane,Beauty,Moisturizer,6,411.91,06-10-2025,Debit Card,Completed
+ORD10485,CUST1222,Aarav Jadhav,Male,44,Nagpur,Beauty,Moisturizer,2,492.75,16-06-2025,Cash,Shipped
+ORD11166,CUST1084,Priya Shah,Male,28,Pune,Home & Kitchen,Bedsheet,4,843.4,02-06-2025,Debit Card,Pending
+ORD10459,CUST1165,Maya Kulkarni,Female,30,Kolhapur,Beauty,Sunscreen,7,471.44,10-10-2025,Cash,Completed
+ORD10401,CUST1017,Arjun Patil,Female,40,Aurangabad,Home & Kitchen,Lamp,3,568.16,24-06-2025,Net Banking,Completed
+ORD10651,CUST1002,Tara Desai,Male,53,Nagpur,Fashion,T-Shirt,2,667.85,18-04-2025,Cash,Completed
+ORD11369,CUST1024,Meera Jadhav,Female,,Aurangabad,Grocery,Biscuits,7,36.05,05-05-2025,Cash,Completed
+ORD10281,CUST1054,Kabir Khan,Male,47,Nashik,Electronics,Headphones,6,1948.72,19-07-2025,UPI,Completed
+ORD10248,CUST1150,Sara Jadhav,Male,34,Nagpur,Fashion,T-Shirt,2,791.47,25-11-2025,Credit Card,Shipped
+ORD10914,CUST1226,Meera Khan,Female,27,Aurangabad,Beauty,Shampoo,7,315.27,10-11-2025,Debit Card,Pending
+ORD11476,CUST1095,Meera Kulkarni,Female,26,Nashik,Home & Kitchen,Cookware Set,4,2050.29,09-02-2025,UPI,Completed
+ORD10458,CUST1144,Priya Khan,Female,55,Thane,Home & Kitchen,Mixer,3,3031.1,09-08-2025,UPI,Pending
+ORD10832,CUST1175,Omkar Desai,Male,44,Mumbai,Grocery,Rice,6,85.39,25-10-2025,Net Banking,Returned
+ORD11055,CUST1167,Aarav Patil,Male,19,Pune,Grocery,Rice,4,,06-06-2025,UPI,Shipped
+ORD10433,CUST1036,Isha Patil,Female,60,Kolhapur,Grocery,Rice,7,95.57,07-11-2025,UPI,Shipped
+ORD10447,CUST1197,Vikram Desai,Male,18,Nashik,Electronics,Smartphone,3,,19-12-2025,Debit Card,Returned
+ORD10921,CUST1136,Sara Khan,Female,36,Kolhapur,Fashion,Jacket,6,2593.48,23-03-2025,Cash,Shipped
+ORD11394,CUST1015,Vikram Khan,Female,40,Thane,Grocery,Rice,3,86.3,11-06-2025,Net Banking,Shipped
+ORD11322,CUST1241,Tara Sharma,Female,35,Nashik,Grocery,Cooking Oil,5,166.85,28-12-2025,Debit Card,Completed
+ORD10259,CUST1147,Pooja Shah,Female,28,Mumbai,Home & Kitchen,Bedsheet,4,943.07,07-03-2025,Credit Card,Cancelled
+ORD10874,CUST1018,Rohan Joshi,Female,31,Pune,Fashion,Jeans,2,1248.74,13-05-2025,Debit Card,Returned
+ORD11182,CUST1095,Maya Shah,Male,52,Aurangabad,Electronics,Smartphone,6,16102.53,31-05-2025,Cash,Completed
+ORD10157,CUST1193,Anaya Shah,Male,53,Mumbai,Grocery,Biscuits,1,34.98,01-11-2025,Net Banking,Shipped
+ORD11384,CUST1149,Vikram Sharma,Female,26,Aurangabad,Electronics,Laptop,2,52783.17,06-09-2025,Credit Card,Cancelled
+ORD10469,CUST1008,Sara Jadhav,Female,54,Mumbai,Grocery,Tea,1,230.07,19-11-2025,Net Banking,Pending
+ORD11492,CUST1095,Meera Jadhav,Female,56,Nagpur,Beauty,Face Wash,4,286.91,27-08-2025,Net Banking,Completed
+ORD10244,CUST1250,Sneha Khan,Male,64,Thane,Electronics,Laptop,3,49658.63,09-12-2025,Net Banking,Shipped
+ORD11093,CUST1166,Anaya Rao,Male,32,Kolhapur,Home & Kitchen,Cookware Set,4,2170.89,07-08-2025,Debit Card,Cancelled
+ORD11270,CUST1124,Kunal Joshi,Female,48,Pune,Grocery,Tea,4,267.58,16-11-2025,Cash,Completed
+ORD10745,CUST1137,Rahul Sharma,Male,22,Kolhapur,Beauty,Face Wash,3,220.39,10-07-2025,Credit Card,Shipped
+ORD10500,CUST1064,Vikram Kulkarni,Male,57,Nagpur,Fashion,Jeans,4,1608.56,10-02-2025,Debit Card,Cancelled
+ORD10029,CUST1209,Omkar Jadhav,Female,28,Chhatrapati Sambhajinagar,Electronics,Headphones,4,1909.52,04-08-2025,Net Banking,Completed
+ORD10265,CUST1226,Tara Shah,Male,19,Aurangabad,Home & Kitchen,Bedsheet,4,,16-08-2025,Net Banking,Pending
+ORD11247,CUST1119,Rohan Rao,Male,60,Kolhapur,Fashion,Jeans,4,1608.7,05-04-2025,UPI,Completed
+ORD10139,CUST1191,Arjun Patil,Male,24,Nashik,Electronics,Smartphone,5,20194.51,03-12-2025,UPI,Pending
+ORD10990,CUST1171,Omkar Sharma,Male,21,Kolhapur,Fashion,Jeans,3,,06-08-2025,Credit Card,Shipped
+ORD11338,CUST1218,Rahul Shah,Male,62,Nashik,Grocery,Cooking Oil,1,137.4,15-02-2025,UPI,Cancelled
+ORD10207,CUST1157,Kabir Joshi,Female,30,Kolhapur,Grocery,Biscuits,4,34.05,14-05-2025,Cash,Returned
+ORD10931,CUST1101,Tara More,Female,27,Chhatrapati Sambhajinagar,Electronics,Laptop,7,53871.99,06-05-2025,Credit Card,Completed
+ORD10482,CUST1079,Priya Shah,Male,32,Kolhapur,Beauty,Face Wash,7,274.21,18-03-2025,Credit Card,Completed
+ORD11277,CUST1186,Priya Joshi,Female,48,Thane,Home & Kitchen,Mixer,3,2578.32,09-11-2025,Cash,Completed
+ORD10717,CUST1138,Sara Khan,Male,45,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,6,2100.63,12-08-2025,Debit Card,Cancelled
+ORD11052,CUST1010,Isha More,Male,45,Nashik,Fashion,Jeans,3,1517.83,11-08-2025,UPI,Cancelled
+ORD10548,CUST1169,Priya Kulkarni,Other,47,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,5,779.46,13-06-2025,Net Banking,Completed
+ORD10101,CUST1185,Anaya Kulkarni,Other,40,Kolhapur,Fashion,Jeans,7,1657.07,22-03-2025,Credit Card,Shipped
+ORD10969,CUST1188,Anaya Kulkarni,Male,46,Aurangabad,Electronics,Laptop,4,52064.05,31-03-2025,Net Banking,Shipped
+ORD10102,CUST1139,Tara Patil,Other,22,Mumbai,Beauty,Face Wash,7,229.6,26-01-2025,UPI,Shipped
+ORD10152,CUST1037,Neha Khan,Female,24,Nashik,Electronics,Headphones,7,1907.07,11-03-2025,UPI,Completed
+ORD10570,CUST1210,Aditya Rao,Other,,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,7,2489.16,19-12-2025,Net Banking,Completed
+ORD11449,CUST1045,Omkar Shah,Female,32,Thane,Home & Kitchen,Bedsheet,7,939.74,06-06-2025,Credit Card,Pending
+ORD11421,CUST1216,Sneha Patil,Female,45,Aurangabad,Fashion,Shoes,2,2104.82,25-11-2025,Net Banking,Shipped
+ORD11246,CUST1030,Tara Jadhav,Female,63,Aurangabad,Home & Kitchen,Cookware Set,1,1790.12,07-06-2025,UPI,Cancelled
+ORD11037,CUST1161,Sneha Patil,Female,33,Aurangabad,Fashion,Shoes,1,2111.26,28-06-2025,Debit Card,Completed
+ORD10572,CUST1189,Aarav Kulkarni,Male,,Nagpur,Beauty,Sunscreen,5,494.54,13-11-2025,Net Banking,Completed
+ORD11097,CUST1130,Sara Shah,Male,38,Kolhapur,Home & Kitchen,Bedsheet,4,951.19,19-12-2025,Credit Card,Completed
+ORD10387,CUST1001,Anaya More,Female,48,Pune,Beauty,Sunscreen,5,573.18,18-10-2025,Credit Card,Pending
+ORD10011,CUST1147,Kabir Khan,Male,56,Chhatrapati Sambhajinagar,Fashion,Jeans,3,1333.54,17-06-2025,Cash,Pending
+ORD10924,CUST1138,Dev Kulkarni,Male,19,Mumbai,Grocery,Cooking Oil,2,187.68,28-02-2025,Debit Card,Completed
+ORD11039,CUST1209,Neha Rao,Female,62,Nagpur,Home & Kitchen,Cookware Set,6,1866.93,17-12-2025,Debit Card,Shipped
+ORD10855,CUST1247,Isha Patil,Male,29,Nashik,Fashion,Jeans,6,1485.89,28-08-2025,Debit Card,Completed
+ORD10412,CUST1133,Kabir Khan,Female,58,Mumbai,Grocery,Biscuits,4,35.88,19-04-2025,Debit Card,Pending
+ORD10807,CUST1048,Aditya Kulkarni,Male,,Chhatrapati Sambhajinagar,Fashion,T-Shirt,3,758.19,19-11-2025,UPI,Completed
+ORD10896,CUST1226,Rohan Patil,Male,43,Chhatrapati Sambhajinagar,Beauty,Sunscreen,1,586.87,13-10-2025,Cash,Shipped
+ORD10405,CUST1129,Sneha Patil,Male,53,Nagpur,Fashion,Jeans,2,1620.22,06-10-2025,Credit Card,Completed
+ORD10595,CUST1178,Rahul Jadhav,Female,52,Nashik,Electronics,Headphones,4,1557.97,12-06-2025,Credit Card,Completed
+ORD11462,CUST1126,Sneha Kulkarni,Female,32,Nashik,Home & Kitchen,Cookware Set,5,1890.81,20-10-2025,Net Banking,Completed
+ORD10977,CUST1017,Tara Rao,Male,24,Pune,Home & Kitchen,Bedsheet,2,782.25,15-03-2025,Debit Card,Completed
+ORD10565,CUST1204,Omkar Shah,Male,39,Aurangabad,Home & Kitchen,Lamp,4,773.94,03-12-2025,Net Banking,Completed
+ORD10993,CUST1001,Aditya Jadhav,Female,55,Mumbai,Grocery,Rice,2,70.26,01-12-2025,Net Banking,Completed
+ORD10853,CUST1146,Omkar Khan,Male,44,Aurangabad,Beauty,Face Wash,1,244.59,06-11-2025,Debit Card,Completed
+ORD10442,CUST1159,Kunal Jadhav,Female,64,Nashik,Fashion,T-Shirt,4,641.03,13-06-2025,Cash,Cancelled
+ORD11475,CUST1101,Kabir Joshi,Female,38,Aurangabad,Electronics,Smartwatch,7,4605.66,25-05-2025,Credit Card,Completed
+ORD10113,CUST1010,Dev More,Male,43,Chhatrapati Sambhajinagar,Beauty,Face Wash,6,274.73,11-11-2025,Debit Card,Cancelled
+ORD11134,CUST1076,Rahul Shah,Male,29,Kolhapur,Home & Kitchen,Bedsheet,2,925.75,16-08-2025,Credit Card,Completed
+ORD10174,CUST1174,Aditya Shah,Female,30,Thane,Beauty,Moisturizer,7,537.57,04-07-2025,UPI,Shipped
+ORD10655,CUST1150,Neha Kulkarni,Male,64,Chhatrapati Sambhajinagar,Beauty,Shampoo,6,307.58,22-12-2025,Debit Card,Completed
+ORD10201,CUST1120,Priya Kulkarni,Female,36,Nashik,Fashion,Jacket,7,3126.28,15-06-2025,Cash,Shipped
+ORD10013,CUST1250,Pooja Sharma,Female,57,Thane,Beauty,Face Wash,1,279.18,17-10-2025,Net Banking,Completed
+ORD11382,CUST1174,Sara Joshi,Male,39,Nashik,Fashion,T-Shirt,7,673.43,11-08-2025,Credit Card,Shipped
+ORD10171,CUST1071,Kunal Jadhav,Other,18,Pune,Beauty,Shampoo,1,382.5,17-07-2025,Debit Card,Completed
+ORD10446,CUST1237,Aarav Patil,Female,34,Thane,Electronics,Laptop,6,50327.41,08-04-2025,Net Banking,Returned
+ORD10897,CUST1167,Maya Jadhav,Male,30,Chhatrapati Sambhajinagar,Grocery,Tea,7,230.13,20-10-2025,Net Banking,Shipped
+ORD10119,CUST1240,Anaya Rao,Male,39,Mumbai,Electronics,Headphones,5,1700.48,15-05-2025,Credit Card,Returned
+ORD11471,CUST1170,Isha Patil,Male,48,Aurangabad,Beauty,Moisturizer,6,,05-08-2025,Net Banking,Shipped
+ORD10097,CUST1080,Meera Sharma,Female,39,Mumbai,Beauty,Face Wash,7,219.81,16-02-2025,Net Banking,Completed
+ORD11167,CUST1084,Isha Khan,Female,42,Pune,Fashion,Jeans,2,1199.51,12-05-2025,Cash,Shipped
+ORD10691,CUST1061,Omkar Shah,Male,18,Aurangabad,Fashion,Jeans,6,1209.07,03-01-2025,Credit Card,Completed
+ORD10226,CUST1036,Kunal Patil,Female,41,Nashik,Beauty,Sunscreen,4,623.01,04-09-2025,UPI,Returned
+ORD10727,CUST1232,Isha Sharma,Male,45,Thane,Grocery,Rice,3,94.93,08-12-2025,Debit Card,Completed
+ORD10920,CUST1155,Tara Kulkarni,Female,64,,Home & Kitchen,Bedsheet,5,900.61,18-09-2025,Credit Card,Cancelled
+ORD10521,CUST1114,Priya Jadhav,Female,37,Nashik,Fashion,Jacket,7,2890.44,28-04-2025,Debit Card,Completed
+ORD10003,CUST1164,Omkar Kulkarni,Female,24,Thane,Fashion,Jacket,7,2619.96,03-09-2025,Net Banking,Completed
+ORD10526,CUST1118,Rohan Jadhav,Male,51,Nashik,Home & Kitchen,Mixer,1,2603.42,03-12-2025,UPI,Shipped
+ORD10391,CUST1119,Meera Patil,Male,28,Thane,Electronics,Smartphone,6,16171.21,20-05-2025,UPI,Completed
+ORD10318,CUST1057,Kabir Khan,Male,29,Thane,Fashion,Jeans,3,1239.88,29-07-2025,Credit Card,Shipped
+ORD10382,CUST1033,Rohan Rao,Female,40,Aurangabad,Fashion,Jacket,7,3228.95,22-06-2025,Net Banking,Cancelled
+ORD10424,CUST1028,Meera Khan,Male,36,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,5,1882.74,31-03-2025,Debit Card,Completed
+ORD11091,CUST1026,Kabir Shah,Male,19,Chhatrapati Sambhajinagar,Electronics,Laptop,1,46037.31,25-02-2025,Debit Card,Completed
+ORD11268,CUST1240,Isha Desai,Other,33,Nashik,Grocery,Biscuits,3,45.42,24-06-2025,Net Banking,Shipped
+ORD10525,CUST1022,Rohan Joshi,Female,53,Nashik,Electronics,Smartphone,7,18487.58,25-06-2025,UPI,Completed
+ORD10604,CUST1017,Kabir Patil,Male,35,Mumbai,Electronics,Laptop,4,48204.88,18-03-2025,UPI,Pending
+ORD10242,CUST1037,Aarav Patil,Female,47,Chhatrapati Sambhajinagar,Beauty,Face Wash,4,261.76,20-03-2025,UPI,Shipped
+ORD10657,CUST1058,Rohan Kulkarni,Male,42,Kolhapur,Home & Kitchen,Bedsheet,7,814.94,04-11-2025,UPI,Cancelled
+ORD10784,CUST1200,Neha Sharma,Male,,Pune,Beauty,Sunscreen,6,0,13-04-2025,Net Banking,Completed
+ORD10176,CUST1167,Vikram Jadhav,Male,57,Nagpur,Grocery,Tea,3,207.38,30-11-2025,Debit Card,Pending
+ORD11172,CUST1025,Neha Kulkarni,Female,58,Thane,Grocery,Cooking Oil,5,175.58,31-05-2025,Net Banking,Pending
+ORD11364,CUST1062,Kabir Rao,Male,19,Mumbai,Beauty,Sunscreen,2,655.92,21-05-2025,Cash,Shipped
+ORD10398,CUST1135,Dev Patil,Female,32,Mumbai,Grocery,Biscuits,5,35.54,11-07-2025,Cash,Shipped
+ORD10397,CUST1184,Dev Khan,Male,30,Pune,Home & Kitchen,Cookware Set,6,1664.73,28-03-2025,UPI,Completed
+ORD11370,CUST1067,Pooja Jadhav,Male,24,Thane,Fashion,Shoes,5,2202.61,20-01-2025,Credit Card,Completed
+ORD10477,CUST1157,Pooja Khan,Male,23,Kolhapur,Grocery,Tea,5,273.44,07-05-2025,Cash,Completed
+ORD10733,CUST1038,Aditya Rao,Male,37,,Grocery,Cooking Oil,3,168.12,07-08-2025,Cash,Completed
+ORD10163,CUST1066,Pooja Joshi,Male,45,Nagpur,Electronics,Headphones,2,1619.82,30-08-2025,UPI,Returned
+ORD10559,CUST1221,Omkar Rao,Male,65,Kolhapur,Fashion,T-Shirt,2,747.56,09-10-2025,Credit Card,Cancelled
+ORD10288,CUST1116,Vikram Jadhav,Male,50,Chhatrapati Sambhajinagar,Electronics,Headphones,1,1795.26,15-01-2025,Net Banking,Completed
+ORD10435,CUST1116,Anaya Kulkarni,Male,64,Nagpur,Electronics,Headphones,3,,03-06-2025,Cash,Completed
+ORD10979,CUST1043,Aditya Khan,Female,54,Nashik,Electronics,Laptop,1,53181.41,02-04-2025,Cash,Shipped
+ORD11127,CUST1127,Arjun Joshi,Female,39,Kolhapur,Grocery,Rice,3,82.53,08-06-2025,Debit Card,Completed
+ORD10771,CUST1105,Aarav Joshi,Male,53,Thane,Fashion,Jeans,2,1650.54,16-02-2025,Credit Card,Completed
+ORD11069,CUST1130,Kabir Shah,Male,21,Nashik,Fashion,Shoes,3,2570.77,23-04-2025,Cash,Completed
+ORD10550,CUST1071,Pooja More,Male,46,Thane,Beauty,Shampoo,7,367.42,03-01-2025,Credit Card,Completed
+ORD11248,CUST1039,Aarav Patil,Male,53,Nagpur,Grocery,Rice,2,68.58,22-07-2025,Credit Card,Completed
+ORD10750,CUST1003,Rohan Desai,Female,45,,Home & Kitchen,Lamp,4,598.06,09-07-2025,UPI,Pending
+ORD11376,CUST1099,Kunal Patil,Female,59,Aurangabad,Home & Kitchen,Bedsheet,1,818.45,13-07-2025,Net Banking,Completed
+ORD10493,CUST1229,Isha Rao,Female,40,Kolhapur,Fashion,Jeans,7,1609.42,11-07-2025,UPI,Pending
+ORD11008,CUST1189,Rohan Sharma,Female,27,,Beauty,Shampoo,1,289.08,02-03-2025,Credit Card,Completed
+ORD10552,CUST1229,Kabir More,Male,20,Nagpur,Fashion,Shoes,2,2295.96,28-01-2025,UPI,Completed
+ORD10676,CUST1074,Aarav Patil,Male,44,Thane,Beauty,Moisturizer,2,520.83,04-01-2025,Net Banking,Completed
+ORD10246,CUST1008,Anaya Sharma,Male,59,Pune,Grocery,Biscuits,3,41.79,22-08-2025,Cash,Completed
+ORD10871,CUST1209,Anaya Desai,Female,27,Nagpur,Electronics,Headphones,6,1763.5,24-08-2025,Cash,Completed
+ORD10681,CUST1103,Omkar Desai,Female,26,Thane,Beauty,Shampoo,6,354.64,06-01-2025,Cash,Completed
+ORD10568,CUST1087,Aditya Kulkarni,Female,26,Mumbai,Grocery,Rice,1,81.52,02-08-2025,UPI,Completed
+ORD10277,CUST1101,Kunal More,Female,54,Nagpur,Fashion,T-Shirt,3,713.45,04-03-2025,Cash,Cancelled
+ORD11180,CUST1050,Omkar Joshi,Male,24,Pune,Fashion,Jeans,1,1630.42,17-04-2025,Cash,Completed
+ORD10084,CUST1113,Kunal Sharma,Male,24,Kolhapur,Home & Kitchen,Mixer,5,2920.64,11-01-2025,UPI,Completed
+ORD10133,CUST1136,Isha Khan,Male,30,Pune,Electronics,Smartwatch,2,3979.85,25-12-2025,UPI,Returned
+ORD10209,CUST1195,Pooja Sharma,Female,45,Nashik,Fashion,Jeans,6,1243.65,14-05-2025,Debit Card,Pending
+ORD11280,CUST1022,Dev Khan,Female,32,Kolhapur,Electronics,Smartwatch,1,4927.52,04-11-2025,UPI,Cancelled
+ORD10824,CUST1004,Dev Sharma,Male,35,Thane,Beauty,Face Wash,3,215.22,19-06-2025,Debit Card,Cancelled
+ORD11289,CUST1133,Isha Kulkarni,Female,60,Pune,Electronics,Smartwatch,4,5390.99,05-04-2025,Cash,Shipped
+ORD11292,CUST1195,Vikram More,Male,41,Kolhapur,Electronics,Smartwatch,1,3927.81,01-11-2025,Debit Card,Pending
+ORD10694,CUST1229,Arjun Rao,Male,37,Aurangabad,Fashion,Jeans,1,1455.85,20-02-2025,UPI,Pending
+ORD11281,CUST1030,Sneha Khan,Male,57,Thane,Fashion,Jeans,2,1193.6,18-09-2025,Debit Card,Completed
+ORD10342,CUST1097,Rahul Jadhav,Female,26,Nashik,Electronics,Smartphone,1,20477.17,27-02-2025,Credit Card,Pending
+ORD10169,CUST1102,Rahul Joshi,Male,60,Nashik,Home & Kitchen,Lamp,6,569.94,04-09-2025,UPI,Completed
+ORD11346,CUST1187,Tara Kulkarni,Male,62,Aurangabad,Home & Kitchen,Bedsheet,2,1064.14,02-11-2025,Debit Card,Completed
+ORD10961,CUST1039,Neha Joshi,Male,63,Mumbai,Fashion,Jacket,7,2689.23,09-02-2025,Debit Card,Completed
+ORD10192,CUST1018,Vikram Patil,Female,46,Thane,Grocery,Tea,1,206.26,23-12-2025,Debit Card,Completed
+ORD11204,CUST1216,Anaya Jadhav,Female,27,Kolhapur,Grocery,Rice,4,85.2,18-04-2025,Debit Card,Completed
+ORD11314,CUST1159,Tara Desai,Male,38,Kolhapur,Grocery,Rice,7,90.95,29-04-2025,Cash,Returned
+ORD10206,CUST1165,Maya Desai,Male,41,Nashik,Grocery,Tea,2,239,27-12-2025,Credit Card,Pending
+ORD11022,CUST1021,Anaya Jadhav,Female,46,Pune,Electronics,Headphones,5,1651.83,27-03-2025,Net Banking,Completed
+ORD10386,CUST1205,Sneha Rao,Female,42,Pune,Electronics,Headphones,2,1961.71,23-09-2025,Cash,Completed
+ORD10312,CUST1183,Isha Rao,Male,61,Thane,Beauty,Moisturizer,2,530.06,14-11-2025,Cash,Pending
+ORD11194,CUST1236,Priya Shah,Female,26,Thane,Home & Kitchen,Mixer,2,2970.66,09-09-2025,Debit Card,Completed
+ORD10556,CUST1050,Rohan Joshi,Male,20,Chhatrapati Sambhajinagar,Fashion,Jeans,7,1581.56,30-01-2025,UPI,Shipped
+ORD10932,CUST1050,Meera Khan,Female,29,Thane,Home & Kitchen,Mixer,2,2743.36,04-01-2025,Debit Card,Completed
+ORD11140,CUST1103,Maya Patil,Female,48,Chhatrapati Sambhajinagar,Grocery,Tea,7,270.84,03-07-2025,Debit Card,Returned
+ORD10425,CUST1011,Neha Sharma,Male,51,Nagpur,Fashion,Shoes,3,1988.73,06-04-2025,Debit Card,Completed
+ORD10663,CUST1137,Isha Patil,Female,38,Pune,Home & Kitchen,Lamp,3,754.98,06-02-2025,Net Banking,Completed
+ORD10134,CUST1011,Neha More,Male,35,Chhatrapati Sambhajinagar,Grocery,Rice,2,69.2,03-10-2025,UPI,Pending
+ORD10064,CUST1076,Pooja Shah,Female,62,,Grocery,Rice,2,92.72,26-04-2025,Debit Card,Completed
+ORD10187,CUST1178,Aarav Khan,Male,63,,Home & Kitchen,Lamp,7,717.89,13-01-2025,Net Banking,Shipped
+ORD10270,CUST1060,Sneha Sharma,Male,19,,Electronics,Smartwatch,1,4045.78,25-08-2025,Credit Card,Shipped
+ORD11121,CUST1204,Aditya Joshi,Male,47,Pune,Grocery,Tea,1,283.89,23-07-2025,UPI,Shipped
+ORD11086,CUST1034,Tara Khan,Female,39,Kolhapur,Home & Kitchen,Bedsheet,6,1055.82,26-04-2025,Net Banking,Returned
+ORD10307,CUST1185,Priya Desai,Male,27,Nashik,Electronics,Smartphone,4,15689.88,06-09-2025,Net Banking,Completed
+ORD10090,CUST1191,Aarav Khan,Female,32,Kolhapur,Electronics,Smartphone,3,21090.25,10-05-2025,UPI,Pending
+ORD10948,CUST1223,Pooja Khan,Male,21,Mumbai,Beauty,Moisturizer,3,396.85,15-11-2025,,Completed
+ORD11336,CUST1195,Pooja Jadhav,Female,65,Aurangabad,Home & Kitchen,Cookware Set,6,1661.76,30-09-2025,UPI,Cancelled
+ORD11151,CUST1125,Vikram Kulkarni,Female,22,Nashik,Grocery,Cooking Oil,7,150,12-08-2025,Debit Card,Completed
+ORD11212,CUST1206,Rahul Khan,Female,63,Kolhapur,Electronics,Laptop,7,50691.81,14-06-2025,Cash,Completed
+ORD10083,CUST1159,Rohan Kulkarni,Female,28,Mumbai,Home & Kitchen,Cookware Set,2,2053.44,10-03-2025,Net Banking,completed
+ORD11188,CUST1142,Sara Joshi,Female,48,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,2,2331.86,13-05-2025,Net Banking,Completed
+ORD10160,CUST1086,Isha Jadhav,Male,34,Kolhapur,Fashion,Jacket,4,2685.86,28-01-2025,Debit Card,Completed
+ORD10938,CUST1025,Arjun Kulkarni,Male,44,Mumbai,Beauty,Moisturizer,1,484.73,12-01-2025,UPI,Completed
+ORD10652,CUST1033,Omkar Jadhav,Male,43,Thane,Fashion,T-Shirt,5,646.5,27-05-2025,Cash,Completed
+ORD11327,CUST1139,Sneha Jadhav,Male,37,Thane,Fashion,Jacket,2,2437.63,13-11-2025,Cash,Completed
+ORD10579,CUST1186,Meera Jadhav,Other,26,Aurangabad,Fashion,Jacket,6,3110.38,19-02-2025,Credit Card,Completed
+ORD10609,CUST1058,Anaya Patil,Male,38,Aurangabad,Fashion,Shoes,3,2023.2,22-06-2025,Net Banking,Completed
+ORD11153,CUST1119,Aarav Jadhav,Other,46,Nagpur,Grocery,Biscuits,1,40.13,26-05-2025,Cash,Pending
+ORD10520,CUST1148,Isha Joshi,Male,38,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,5,726.62,07-12-2025,Credit Card,Shipped
+ORD11195,CUST1219,Kabir Khan,Male,56,Chhatrapati Sambhajinagar,Grocery,Tea,5,227.5,25-11-2025,UPI,Completed
+ORD10629,CUST1232,Kabir More,Male,55,Chhatrapati Sambhajinagar,Electronics,Smartwatch,5,4837.3,29-08-2025,Credit Card,Completed
+ORD10220,CUST1205,Anaya Shah,Female,36,Aurangabad,Home & Kitchen,Cookware Set,2,1834.85,22-12-2025,Debit Card,Pending
+ORD10107,CUST1133,Vikram Jadhav,Male,42,Kolhapur,Electronics,Smartwatch,2,4347.07,22-06-2025,UPI,Completed
+ORD10394,CUST1207,Sneha Patil,Female,45,Chhatrapati Sambhajinagar,Beauty,Face Wash,1,214.98,27-05-2025,Net Banking,Completed
+ORD10349,CUST1231,Anaya Shah,,37,Mumbai,Home & Kitchen,Mixer,2,2914.2,14-01-2025,UPI,Shipped
+ORD10480,CUST1187,Meera Joshi,Female,64,,Beauty,Sunscreen,5,576.13,21-08-2025,Credit Card,Pending
+ORD10058,CUST1045,Kunal Kulkarni,Female,19,Mumbai,Beauty,Face Wash,7,225.77,27-03-2025,Cash,Completed
+ORD10622,CUST1233,Isha More,Male,28,Nagpur,Grocery,Rice,5,75.77,08-07-2025,Net Banking,Pending
+ORD10028,CUST1222,Tara Patil,Male,32,Kolhapur,Electronics,Laptop,1,59846.18,14-02-2025,Credit Card,Pending
+ORD11159,CUST1130,Dev Patil,Male,47,Nagpur,Beauty,Face Wash,4,251.96,30-11-2025,UPI,Completed
+ORD11196,CUST1055,Isha Jadhav,Male,34,Thane,Fashion,Jeans,1,1444.38,23-08-2025,Debit Card,Shipped
+ORD10033,CUST1183,Neha Patil,Female,28,Pune,Grocery,Tea,5,225.33,24-08-2025,Net Banking,Completed
+ORD10762,CUST1106,Neha Kulkarni,Female,40,Chhatrapati Sambhajinagar,Grocery,Tea,1,231.46,24-02-2025,Net Banking,Cancelled
+ORD10736,CUST1209,Sara Jadhav,Female,57,Thane,Beauty,Face Wash,7,297.81,28-03-2025,Debit Card,Pending
+ORD11319,CUST1192,Aarav Shah,Male,43,Nagpur,Electronics,Smartwatch,3,5169.47,29-01-2025,Debit Card,Completed
+ORD10036,CUST1218,Kabir Rao,Male,36,Pune,Electronics,Smartwatch,4,4937.11,19-04-2025,Cash,Completed
+ORD10646,CUST1126,Priya Sharma,Male,24,Nashik,Home & Kitchen,Bedsheet,6,1003.1,31-08-2025,Credit Card,Shipped
+ORD11133,CUST1063,Pooja Patil,Female,39,Kolhapur,Grocery,Tea,4,239.9,25-12-2025,Credit Card,Completed
+ORD10877,CUST1241,Pooja Sharma,Male,31,Chhatrapati Sambhajinagar,Grocery,Tea,2,204.16,25-12-2025,Credit Card,Cancelled
+ORD10331,CUST1075,Dev Shah,Male,28,Chhatrapati Sambhajinagar,Fashion,Shoes,3,2596.99,08-02-2025,Debit Card,Shipped
+ORD10845,CUST1172,Neha Desai,Male,34,Pune,Home & Kitchen,Lamp,2,770.7,23-09-2025,Net Banking,Shipped
+ORD10748,CUST1154,Priya Kulkarni,,64,,Electronics,Smartwatch,7,5205.32,02-08-2025,UPI,Completed
+ORD10828,CUST1033,Sara Rao,Male,64,Aurangabad,Electronics,Laptop,2,50166.73,10-12-2025,Debit Card,Completed
+ORD10527,CUST1183,Sneha Joshi,Female,28,Aurangabad,Beauty,Face Wash,2,222,30-10-2025,UPI,Completed
+ORD10496,CUST1077,Priya Sharma,Female,35,Nagpur,Electronics,Laptop,2,59057.7,14-08-2025,UPI,Shipped
+ORD10786,CUST1196,Priya Kulkarni,Female,44,Chhatrapati Sambhajinagar,Grocery,Tea,5,281.94,11-06-2025,Credit Card,Completed
+ORD10436,CUST1036,Sara Joshi,Female,65,Pune,Electronics,Laptop,5,54427.32,04-08-2025,Cash,Completed
+ORD11221,CUST1118,Neha More,Male,49,Thane,Beauty,Face Wash,7,228.4,08-05-2025,Debit Card,Completed
+ORD11412,CUST1161,Neha Khan,Male,24,Chhatrapati Sambhajinagar,Electronics,Laptop,3,45151.53,08-01-2025,Cash,Cancelled
+ORD11171,CUST1058,Sneha Kulkarni,Female,34,Thane,Beauty,Moisturizer,3,534.02,30-01-2025,Cash,Completed
+ORD10950,CUST1201,Maya Rao,Male,35,Nashik,Electronics,Headphones,2,1716.06,01-08-2025,Cash,Pending
+ORD10087,CUST1099,Anaya Shah,Female,51,Pune,Grocery,Rice,2,73.75,07-09-2025,Net Banking,Pending
+ORD10118,CUST1046,Kunal Patil,Male,19,Mumbai,Home & Kitchen,Bedsheet,5,977.1,09-01-2025,Debit Card,Shipped
+ORD11004,CUST1096,Sneha Kulkarni,Male,48,Aurangabad,Electronics,Smartphone,6,16818.16,30-08-2025,Net Banking,Pending
+ORD10806,CUST1148,Neha Khan,Female,43,Kolhapur,Electronics,Smartwatch,6,4072.98,07-03-2025,UPI,Pending
+ORD11440,CUST1200,Meera Jadhav,Male,18,Aurangabad,Electronics,Smartphone,2,17201.25,14-02-2025,Credit Card,Shipped
+ORD10854,CUST1042,Dev Shah,Female,,Mumbai,Home & Kitchen,Cookware Set,4,1874.99,20-03-2025,UPI,Completed
+ORD11129,CUST1123,Maya Rao,Female,57,Chhatrapati Sambhajinagar,Beauty,Shampoo,4,361.42,18-03-2025,Credit Card,Completed
+ORD11019,CUST1005,Anaya Sharma,Male,,Pune,Electronics,Headphones,4,1585.27,25-10-2025,Cash,Completed
+ORD10415,CUST1005,Anaya Kulkarni,Male,62,Pune,Fashion,Shoes,6,2100.62,02-07-2025,Credit Card,Cancelled
+ORD10906,CUST1016,Sara Rao,Male,56,Thane,Grocery,Biscuits,3,43.36,28-03-2025,Debit Card,Completed
+ORD11283,CUST1213,Tara Patil,Male,26,Nagpur,Beauty,Face Wash,7,266.36,15-01-2025,Net Banking,Pending
+ORD10354,CUST1238,Kabir Shah,Male,41,Nagpur,Electronics,Laptop,1,50186.77,10-02-2025,Cash,Shipped
+ORD10674,CUST1143,Dev Shah,Male,38,Pune,Beauty,Face Wash,3,242.76,27-01-2025,Cash,Returned
+ORD10934,CUST1207,Neha Desai,Male,27,Thane,Fashion,Shoes,4,1897.74,16-05-2025,Cash,Shipped
+ORD10615,CUST1140,Sneha Jadhav,Female,44,Thane,Beauty,Sunscreen,2,583.49,24-09-2025,Net Banking,Pending
+ORD11045,CUST1211,Priya Jadhav,Female,59,Thane,Grocery,Cooking Oil,2,162.91,15-07-2025,Net Banking,Completed
+ORD11419,CUST1079,Tara Shah,,38,Kolhapur,Grocery,Tea,5,204.19,29-09-2025,Cash,Returned
+ORD11056,CUST1138,Priya Joshi,Female,21,Aurangabad,Electronics,Smartphone,4,20652.84,28-04-2025,,Completed
+ORD10778,CUST1013,Priya Kulkarni,Male,29,Pune,Electronics,Smartwatch,6,3948.26,24-05-2025,,Completed
+ORD11117,CUST1092,Omkar Joshi,Male,26,Aurangabad,Grocery,Rice,6,84.51,24-12-2025,Credit Card,Completed
+ORD10821,CUST1186,Kabir Desai,Female,49,Pune,Electronics,Headphones,3,2014.17,19-10-2025,UPI,Completed
+ORD11033,CUST1237,Neha More,Female,57,Thane,Grocery,Cooking Oil,4,171.86,09-11-2025,UPI,Completed
+ORD10092,CUST1146,Priya Patil,Male,21,Kolhapur,Fashion,Jeans,1,1638.87,11-04-2025,Cash,Shipped
+ORD11309,CUST1207,Aditya Patil,Male,18,Nagpur,Beauty,Sunscreen,4,unknown,07-02-2025,UPI,Completed
+ORD10054,CUST1145,Aditya More,Female,54,Nagpur,Beauty,Moisturizer,4,505.8,22-09-2025,UPI,Completed
+ORD10688,CUST1003,Maya Rao,Female,27,Chhatrapati Sambhajinagar,Fashion,Jacket,1,3313.24,06-06-2025,Cash,Completed
+ORD10630,CUST1234,Kabir Desai,Female,26,Nashik,Fashion,Jacket,5,2565.97,06-06-2025,Debit Card,Shipped
+ORD11011,CUST1082,Anaya Sharma,Female,59,Nashik,Electronics,Smartphone,3,16961.85,27-08-2025,UPI,Completed
+ORD11329,CUST1157,Rohan More,Female,43,Thane,Beauty,Face Wash,1,286,12-08-2025,,Completed
+ORD10941,CUST1184,Neha Khan,Male,,Thane,Fashion,Shoes,4,1926.24,29-07-2025,Debit Card,Completed
+ORD11059,CUST1218,Pooja Kulkarni,Female,23,,Electronics,Headphones,4,,08-07-2025,Net Banking,Shipped
+ORD11189,CUST1038,Isha Patil,Female,63,Chhatrapati Sambhajinagar,Beauty,Face Wash,6,218.59,12-02-2025,UPI,Pending
+ORD11483,CUST1121,Aarav Kulkarni,Male,40,Nashik,Grocery,Biscuits,7,45.07,22-12-2025,Cash,Completed
+ORD10815,CUST1199,Tara Kulkarni,Female,52,,Fashion,Jeans,3,1401.13,07-07-2025,UPI,Completed
+ORD10070,CUST1050,Omkar Patil,Other,40,Nagpur,Grocery,Rice,2,80.56,03-07-2025,Debit Card,Cancelled
+ORD11054,CUST1177,Rahul Shah,Male,42,Aurangabad,Electronics,Smartwatch,5,4531.54,08-06-2025,Cash,Completed
+ORD11185,CUST1154,Vikram Sharma,Female,23,Nagpur,Home & Kitchen,Mixer,4,3046.11,01-11-2025,Cash,Shipped
+ORD10851,CUST1156,Isha Jadhav,Male,63,Aurangabad,Home & Kitchen,Bedsheet,2,898.57,11-03-2025,Cash,Completed
+ORD10601,CUST1223,Omkar Sharma,Female,32,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,4,152.06,26-07-2025,Debit Card,Cancelled
+ORD10230,CUST1222,Dev Shah,Female,38,Mumbai,Electronics,Smartwatch,5,4586.53,28-04-2025,UPI,Cancelled
+ORD10497,CUST1057,Kunal Shah,Female,37, pune,Home & Kitchen,Mixer,6,2862.52,25-05-2025,UPI,Completed
+ORD10282,CUST1141,Kunal More,Female,38,Nagpur,Fashion,Jacket,5,2412.94,15-03-2025,Debit Card,Pending
+ORD10327,CUST1149,Maya Rao,Male,65,Mumbai,Electronics,Headphones,2,1786.1,01-03-2025,Credit Card,Shipped
+ORD11116,CUST1208,Omkar Rao,Male,,Nagpur,Beauty,Moisturizer,6,424.69,20-07-2025,UPI,Completed
+ORD10968,CUST1224,Arjun Patil,Male,48,,Beauty,Face Wash,3,226.34,28-02-2025,Credit Card,Completed
+ORD10303,CUST1065,Maya Kulkarni,Female,36,Pune,Home & Kitchen,Bedsheet,2,845.62,20-07-2025,Credit Card,Pending
+ORD10304,CUST1051,Sara Patil,Male,34,Aurangabad,Fashion,Jeans,6,1679.71,20-10-2025,Credit Card,Completed
+ORD10332,CUST1118,Priya Jadhav,Male,37,Nashik,Grocery,Biscuits,0,37.85,30-05-2025,Credit Card,Completed
+ORD11257,CUST1006,Isha Shah,Female,30,Mumbai,Grocery,Cooking Oil,3,137.71,12-10-2025,Net Banking,Returned
+ORD11142,CUST1174,Isha Khan,Other,23,,Home & Kitchen,Lamp,3,672.84,18-04-2025,Net Banking,Completed
+ORD10159,CUST1037,Neha Sharma,Female,62,Chhatrapati Sambhajinagar,Grocery,Tea,3,280.95,04-08-2025,Cash,Completed
+ORD11018,CUST1060,Anaya Sharma,Female,52,Nagpur,Home & Kitchen,Mixer,5,2622.02,14-09-2025,Credit Card,Completed
+ORD10263,CUST1202,Kunal Sharma,Female,20,Nashik,Electronics,Laptop,1,45506.34,25-02-2025,Cash,Completed
+ORD10794,CUST1146,Kunal Kulkarni,Female,45,Kolhapur,Beauty,Shampoo,6,289.19,22-03-2025,UPI,Pending
+ORD10099,CUST1209,Aarav Desai,Female,49,Thane,Grocery,Rice,7,75.22,18-06-2025,UPI,Completed
+ORD10901,CUST1087,Meera Joshi,,27,Pune,Electronics,Laptop,6,46808.97,31-07-2025,Cash,Shipped
+ORD10779,CUST1046,Vikram Joshi,Male,64,Nashik,Fashion,Jacket,3,3122.86,22-08-2025,,Completed
+ORD10222,CUST1162,Pooja More,Male,65,Nagpur,Beauty,Moisturizer,6,510.37,12-11-2025,UPI,Completed
+ORD11175,CUST1222,Maya Joshi,Female,27,Pune,Grocery,Cooking Oil,4,180.19,27-12-2025,Cash,Completed
+ORD10774,CUST1066,Pooja Jadhav,Male,60,Thane,Home & Kitchen,Mixer,4,2954.21,09-02-2025,Cash,Completed
+ORD10059,CUST1142,Vikram Rao,Male,48,Thane,Grocery,Cooking Oil,6,148.07,29-12-2025,Credit Card,Shipped
+ORD10621,CUST1065,Omkar Rao,Female,54,Nagpur,Beauty,Sunscreen,6,587.2,07-03-2025,Cash,Cancelled
+ORD11243,CUST1140,Dev Khan,Female,53,Aurangabad,Home & Kitchen,Lamp,7,660.85,24-07-2025,Net Banking,Returned
+ORD11490,CUST1143,Rohan Sharma,Female,56,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,4,1969.86,18-06-2025,Net Banking,Pending
+ORD10732,CUST1057,Anaya Kulkarni,Female,30,Nagpur,Electronics,Smartwatch,4,5253.37,12-02-2025,Debit Card,Returned
+ORD11448,CUST1249,Kabir Joshi,Male,35,Aurangabad,Home & Kitchen,Mixer,7,2655.32,07-02-2025,Net Banking,Completed
+ORD10252,CUST1171,Sneha More,Female,64,Nagpur,Grocery,Tea,2,250.45,16-08-2025,Credit Card,Completed
+ORD10041,CUST1119,Meera Shah,Male,42,Mumbai,Home & Kitchen,Cookware Set,5,1867.51,25-09-2025,Net Banking,Cancelled
+ORD10116,CUST1074,Priya Khan,,65,Chhatrapati Sambhajinagar,Electronics,Smartphone,4,,22-09-2025,UPI,Completed
+ORD11406,CUST1115,Maya Sharma,Female,64,Mumbai,Grocery,Biscuits,2,,04-03-2025,Cash,Shipped
+ORD10640,CUST1220,Priya Joshi,Female,22,Aurangabad,Home & Kitchen,Bedsheet,7,933.33,21-07-2025,UPI,Completed
+ORD10016,CUST1106,Tara Sharma,Male,44,Kolhapur,Grocery,Cooking Oil,6,175.7,10-03-2025,Debit Card,Completed
+ORD11301,CUST1052,Vikram Shah,Female,20,Kolhapur,Beauty,Moisturizer,1,456.81,19-01-2025,Debit Card,Shipped
+ORD10558,CUST1239,Kunal Patil,Female,33,Aurangabad,Beauty,Moisturizer,6,528.32,11-04-2025,Net Banking,Completed
+ORD10554,CUST1077,Pooja Sharma,Male,59,Nashik,Grocery,Tea,7,247.61,07-06-2025,Net Banking,Completed
+ORD11300,CUST1016,Kabir Desai,Female,39,Pune,Fashion,T-Shirt,3,763.58,12-04-2025,Net Banking,Completed
+ORD11402,CUST1087,Kabir More,Male,21,Mumbai,Grocery,Rice,2,88.9,04-04-2025,Debit Card,Completed
+ORD10684,CUST1198,Aarav Rao,Female,18,Aurangabad,Beauty,Shampoo,7,326.55,05-06-2025,UPI,Cancelled
+ORD10564,CUST1211,Anaya Jadhav,Male,65,Mumbai,Beauty,Sunscreen,5,503.01,31-12-2025,Cash,Completed
+ORD10528,CUST1082,Neha Sharma,Male,0,Mumbai,Grocery,Rice,1,72.3,05-07-2025,UPI,Shipped
+ORD11109,CUST1154,Sneha Joshi,Female,49,Aurangabad,Home & Kitchen,Bedsheet,5,1053.33,16-07-2025,Credit Card,Completed
+ORD10719,CUST1074,Anaya Desai,Female,55,Mumbai,Fashion,Shoes,1,2589.71,21-07-2025,Credit Card,Pending
+ORD11225,CUST1072,Anaya Desai,Male,60,Nagpur,Beauty,Sunscreen,2,509.54,01-10-2025,Net Banking,Completed
+ORD10142,CUST1022,Aditya Patil,Male,28,Mumbai,Electronics,Smartphone,1,16390.05,21-04-2025,Net Banking,Shipped
+ORD10703,CUST1103,Dev Jadhav,Female,38,Mumbai,Electronics,Headphones,6,1891.65,16-05-2025,Cash,Pending
+ORD10647,CUST1087,Aarav Sharma,Female,33,Nagpur,Electronics,Laptop,4,50570.79,18-05-2025,Credit Card,Completed
+ORD10065,CUST1243,Maya Joshi,Female,40,Nagpur,Home & Kitchen,Bedsheet,7,882.79,12-08-2025,Credit Card,Pending
+ORD10180,CUST1070,Rahul Shah,Other,38,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,1,2671.58,19-11-2025,,Completed
+ORD10927,CUST1241,Isha More,Male,26,Chhatrapati Sambhajinagar,Electronics,Laptop,6,53966.39,28-07-2025,UPI,Shipped
+ORD11445,CUST1185,Tara Sharma,Male,19,Mumbai,Grocery,Tea,2,213.21,15-11-2025,UPI,Completed
+ORD10837,CUST1089,Neha Sharma,Male,48,Kolhapur,Home & Kitchen,Mixer,6,2833.89,03-08-2025,Net Banking,Completed
+ORD11049,CUST1081,Meera Kulkarni,Male,64,Thane,Home & Kitchen,Cookware Set,2,1858.87,28-04-2025,,Completed
+ORD11112,CUST1182,Omkar Kulkarni,Male,18,Mumbai,Grocery,Cooking Oil,2,182.35,11-04-2025,Cash,Pending
+ORD11174,CUST1219,Sneha Desai,Female,33,Mumbai,Electronics,Smartphone,5,17158.88,14-10-2025,Cash,Shipped
+ORD10919,CUST1156,Priya More,Female,36,Nashik,Fashion,T-Shirt,4,756.81,03-09-2025,UPI,Shipped
+ORD10450,CUST1171,Kabir Khan,Male,20,Nashik,Fashion,Jeans,3,1592.6,26-01-2025,Cash,Completed
+ORD10720,CUST1178,Kabir Shah,Male,21,Chhatrapati Sambhajinagar,Electronics,Smartphone,3,18293.81,12-04-2025,Credit Card,Shipped
+ORD10368,CUST1107,Vikram More,Female,65,Nashik,Beauty,Moisturizer,3,484.47,27-09-2025,Credit Card,Completed
+ORD10213,CUST1157,Isha Joshi,Female,34,Kolhapur,Grocery,Cooking Oil,7,180.28,09-12-2025,Net Banking,Completed
+ORD10981,CUST1060,Sara Jadhav,Female,46,Chhatrapati Sambhajinagar,Beauty,Moisturizer,7,396.26,15-06-2025,Net Banking,Pending
+ORD10290,CUST1109,Kabir Rao,Female,20,Nagpur,Beauty,Face Wash,5,250.42,10-04-2025,Debit Card,Completed
+ORD11307,CUST1196,Aarav Sharma,Female,42,Nashik,Fashion,Shoes,3,2296.21,26-08-2025,Net Banking,Pending
+ORD10545,CUST1054,Kunal More,Male,62,Kolhapur,Fashion,T-Shirt,6,675.86,25-08-2025,Net Banking,Pending
+ORD11356,CUST1205,Arjun Joshi,Female,51,Nagpur,Electronics,Smartwatch,5,4914.2,02-01-2025,Cash,Completed
+ORD11242,CUST1160,Rohan More,Male,26,Kolhapur,Electronics,Smartphone,5,20517.17,16-08-2025,Credit Card,Completed
+ORD11408,CUST1012,Tara Kulkarni,Male,31,Kolhapur,Grocery,Rice,7,78.52,17-06-2025,UPI,Shipped
+ORD10008,CUST1202,Rahul Rao,Male,19,Thane,Home & Kitchen,Cookware Set,5,1688.65,18-06-2025,UPI,Completed
+ORD10886,CUST1134,Tara Jadhav,Female,51,Thane,Grocery,Cooking Oil,7,138.2,06-08-2025,Credit Card,Completed
+ORD11274,CUST1066,Arjun More,Male,45,Thane,Beauty,Moisturizer,1,518.34,21-01-2025,Cash,Pending
+ORD10723,CUST1114,Kabir Shah,Female,25,Kolhapur,Electronics,Smartwatch,7,5165.38,15-02-2025,Debit Card,Completed
+ORD10518,CUST1197,Pooja Desai,Male,36,Pune,Beauty,Sunscreen,4,500.64,24-01-2025,UPI,Completed
+ORD10403,CUST1010,Rohan Sharma,Male,44,Nashik,Beauty,Face Wash,5,258.3,24-12-2025,Debit Card,Completed
+ORD10734,CUST1111,Vikram Khan,Male,51,Kolhapur,Electronics,Smartwatch,2,4737.17,18-04-2025,Net Banking,Shipped
+ORD10144,CUST1159,Dev Desai,Male,33,Nagpur,Home & Kitchen,Bedsheet,1,785.05,16-11-2025,Net Banking,Returned
+ORD10819,CUST1196,Rohan Patil,Female,,Thane,Grocery,Tea,6,261.61,16-06-2025,Net Banking,Shipped
+ORD10560,CUST1203,Kunal More,Male,62,Kolhapur,Home & Kitchen,Cookware Set,5,1957.02,28-08-2025,Cash,Completed
+ORD11193,CUST1177,Kunal Kulkarni,Female,29,,Grocery,Tea,7,250.4,06-01-2025,Debit Card,Completed
+ORD10360,CUST1151,Maya Shah,Male,19,Thane,Beauty,Shampoo,6,346.7,16-11-2025,Debit Card,Completed
+ORD11124,CUST1019,Omkar Rao,Male,24,Mumbai,Grocery,Cooking Oil,7,157.57,28-02-2025,Debit Card,Shipped
+ORD10704,CUST1017,Priya Patil,Male,42,Mumbai,Fashion,Jacket,5,3050.62,24-09-2025,Cash,Completed
+ORD10060,CUST1183,Rohan Rao,Male,21,Thane,Grocery,Cooking Oil,5,151.11,21-07-2025,,Shipped
+ORD10926,CUST1246,Vikram Patil,Male,31,Aurangabad,Home & Kitchen,Bedsheet,2,941.42,27-06-2025,UPI,Shipped
+ORD10879,CUST1027,Tara Desai,Female,44,Chhatrapati Sambhajinagar,Grocery,Rice,4,68.56,12-07-2025,Debit Card,Pending
+ORD10012,CUST1219,Rahul Khan,Male,51,Aurangabad,Fashion,Shoes,4,2554.76,26-05-2025,Debit Card,Shipped
+ORD10539,CUST1155,Aarav Kulkarni,Female,32,Chhatrapati Sambhajinagar,Grocery,Tea,7,216.97,20-07-2025,Debit Card,Pending
+ORD10414,CUST1045,Dev Jadhav,Male,48,Mumbai,Beauty,Face Wash,5,217.26,01-02-2025,Cash,Pending
+ORD11207,CUST1241,Sara Kulkarni,Female,65,Chhatrapati Sambhajinagar,Beauty,Sunscreen,3,504.09,17-11-2025,Net Banking,Pending
+ORD10075,CUST1152,Rohan Rao,Female,33,Thane,Electronics,Laptop,5,60017.47,02-06-2025,Debit Card,Shipped
+ORD10585,CUST1004,Isha Shah,Female,56,Nagpur,Electronics,Smartwatch,4,5266.34,03-10-2025,Credit Card,Completed
+ORD11111,CUST1085,Pooja Jadhav,Female,21,Thane,Grocery,Rice,2,77.01,20-07-2025,Debit Card,Completed
+ORD10178,CUST1208,Omkar Joshi,Male,43,Mumbai,Home & Kitchen,Cookware Set,4,1857.51,23-08-2025,Net Banking,Shipped
+ORD11147,CUST1029,Rohan Joshi,Male,30,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,7,1635.78,10-12-2025,Net Banking,Pending
+ORD11293,CUST1075,Rohan Rao,Female,42,Nagpur,Beauty,Moisturizer,3,394.3,29-01-2025,UPI,Pending
+ORD10605,CUST1083,Maya Khan,Male,23,Kolhapur,Grocery,Biscuits,1,47.1,07-06-2025,Credit Card,Cancelled
+ORD10490,CUST1216,Neha Jadhav,Male,35,Chhatrapati Sambhajinagar,Grocery,Tea,7,245.86,27-01-2025,Credit Card,Cancelled
+ORD10765,CUST1244,Kunal Joshi,Male,64,Nashik,Electronics,Smartphone,6,15668.01,05-10-2025,Debit Card,Completed
+ORD10956,CUST1081,Aarav Shah,Female,54,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,1,687.48,18-03-2025,UPI,Completed
+ORD10748,CUST1154,Priya Kulkarni,,64,,Electronics,Smartwatch,7,5205.32,02-08-2025,UPI,Completed
+ORD11124,CUST1019,Omkar Rao,Male,24,Mumbai,Grocery,Cooking Oil,7,157.57,28-02-2025,Debit Card,Shipped
+ORD10708,CUST1228,Meera Kulkarni,Female,52,Chhatrapati Sambhajinagar,Grocery,Biscuits,6,43.38,15-02-2025,Net Banking,Pending
+ORD10081,CUST1185,Priya Patil,,61,Aurangabad,Fashion,Jeans,2,1298.76,03-12-2025,Cash,Shipped
+ORD10474,CUST1221,Kunal Kulkarni,Female,35,Nagpur,Fashion,Jacket,6,2781.31,06-09-2025,Net Banking,Completed
+ORD10473,CUST1194,Aditya Jadhav,Male,34,Nagpur,Beauty,Shampoo,6,333.86,03-10-2025,Cash,Cancelled
+ORD10229,CUST1121,Vikram Shah,Male,21,Chhatrapati Sambhajinagar,Home & Kitchen,Bedsheet,1,969.15,23-10-2025,Cash,Shipped
+ORD11013,CUST1057,Omkar Sharma,Male,39,Mumbai,Grocery,Tea,7,282.1,27-08-2025,UPI,Pending
+ORD10942,CUST1191,Pooja Shah,Female,50,Nagpur,Electronics,Smartphone,4,16469.64,17-08-2025,Net Banking,Completed
+ORD10783,CUST1032,Omkar Desai,Female,37,Pune,Fashion,T-Shirt,6,823.58,28-12-2025,Credit Card,Completed
+ORD10884,CUST1027,Priya Rao,Female,63,Mumbai,Fashion,Jeans,3,1417.18,20-01-2025,UPI,Pending
+ORD11401,CUST1228,Pooja Kulkarni,Female,34,,Home & Kitchen,Cookware Set,7,2145.68,29-12-2025,Debit Card,Completed
+ORD10648,CUST1216,Neha Sharma,Female,,Chhatrapati Sambhajinagar,Grocery,Tea,6,236.7,14-09-2025,Net Banking,Completed
+ORD10254,CUST1064,Isha Joshi,Male,30,Nashik,Fashion,Jeans,7,1429.6,07-11-2025,Net Banking,Completed
+ORD11308,CUST1200,Maya Khan,,50,Mumbai,Fashion,Jacket,7,2717.37,21-03-2025,Debit Card,Completed
+ORD10764,CUST1045,Rahul Desai,Male,38,Aurangabad,Home & Kitchen,Bedsheet,4,843.34,06-08-2025,UPI,Completed
+ORD10766,CUST1106,Maya Desai,Male,41,Kolhapur,Electronics,Smartphone,7,20277.19,08-08-2025,Debit Card,Completed
+ORD10731,CUST1218,Kunal Rao,Female,19,Thane,Beauty,Shampoo,1,376.86,29-11-2025,UPI,Completed
+ORD10594,CUST1243,Isha Rao,Other,22,Aurangabad,Electronics,Laptop,7,45779.77,10-03-2025,Cash,Completed
+ORD11285,CUST1081,Rohan Jadhav,Male,60,Nagpur,Grocery,Rice,4,93.1,24-07-2025,Debit Card,Pending
+ORD10438,CUST1130,Arjun Joshi,Female,55,Aurangabad,Home & Kitchen,Bedsheet,5,866.54,04-07-2025,UPI,Pending
+ORD10106,CUST1182,Arjun Jadhav,Other,62,Kolhapur,Grocery,Cooking Oil,4,,01-01-2025,Cash,completed
+ORD10753,CUST1086,Aarav Khan,Male,44,Pune,Fashion,Jacket,5,2821.72,17-10-2025,Credit Card,Completed
+ORD10775,CUST1027,Priya Kulkarni,Female,34,Kolhapur,Electronics,Smartphone,5,20292.28,09-02-2025,Debit Card,Completed
+ORD10569,CUST1104,Sara Desai,Female,27,Thane,Fashion,Jacket,1,3200.46,26-05-2025,Cash,Completed
+ORD11460,CUST1167,Kabir Desai,Male,63,Chhatrapati Sambhajinagar,Home & Kitchen,Bedsheet,7,1024.72,28-03-2025,Net Banking,Completed
+ORD10025,CUST1101,Rohan Rao,Female,21,Kolhapur,Beauty,Moisturizer,6,431.98,10-11-2025,UPI,Cancelled
+ORD11406,CUST1115,Maya Sharma,Female,64,Mumbai,Grocery,Biscuits,2,,04-03-2025,Cash,Shipped
+ORD10164,CUST1186,Sneha Kulkarni,Male,35,Nagpur,Home & Kitchen,Cookware Set,3,2090.42,16-10-2025,Credit Card,Shipped
+ORD10635,CUST1218,Vikram Khan,Female,56,Mumbai,Home & Kitchen,Lamp,6,686.5,21-09-2025,Credit Card,Shipped
+ORD10365,CUST1203,Pooja Rao,Male,47,Pune,Grocery,Rice,7,76.81,05-05-2025,Debit Card,Pending
+ORD10695,CUST1009,Kabir Shah,Male,32,Pune,Beauty,Moisturizer,3,500.93,13-02-2025,Net Banking,Pending
+ORD11489,CUST1245,Dev Patil,Female,53,Pune,Grocery,Tea,7,228.22,27-12-2025,Net Banking,Cancelled
+ORD10400,CUST1112,Anaya Rao,Female,41,,Fashion,Shoes,5,2368.93,11-10-2025,Debit Card,Completed
+ORD11348,CUST1076,Tara Shah,Male,43,Thane,Fashion,T-Shirt,5,809.91,18-01-2025,Credit Card,Completed
+ORD11484,CUST1172,Sneha Khan,Male,36,Pune,Grocery,Rice,6,74.76,18-04-2025,Debit Card,Completed
+ORD11057,CUST1091,Isha Rao,Male,43,Nagpur,Beauty,Sunscreen,1,523.91,24-09-2025,Debit Card,Completed
+ORD11414,CUST1137,Sneha Kulkarni,Female,54,Kolhapur,Fashion,Shoes,2,1986,20-01-2025,Debit Card,Completed
+ORD10344,CUST1123,Isha Shah,Male,50,Chhatrapati Sambhajinagar,Grocery,Tea,2,212.69,22-04-2025,Debit Card,Shipped
+ORD11304,CUST1007,Pooja Shah,Female,56,Aurangabad,Electronics,Headphones,7,1750.69,02-02-2025,UPI,Shipped
+ORD10589,CUST1011,Arjun Rao,Female,28,Kolhapur,Fashion,Shoes,1,2470.11,03-07-2025,UPI,Cancelled
+ORD10532,CUST1246,Meera Jadhav,Female,52,Mumbai,Electronics,Headphones,6,1540.39,10-04-2025,UPI,Completed
+ORD10035,CUST1224,Pooja Jadhav,Female,22,Aurangabad,Grocery,Rice,1,95.59,12-11-2025,Net Banking,Completed
+ORD10760,CUST1076,Arjun More,Male,26,Thane,Grocery,Tea,2,217.87,13-05-2025,Credit Card,Completed
+ORD11361,CUST1029,Omkar Shah,Female,44,Pune,Electronics,Headphones,4,1682.95,12-06-2025,Credit Card,Returned
+ORD10315,CUST1040,Rohan Desai,Male,25,Mumbai,Grocery,Cooking Oil,6,152.35,10-02-2025,Net Banking,Completed
+ORD10237,CUST1011,Sara Shah,Male,65,Thane,Home & Kitchen,Cookware Set,1,2249.48,23-07-2025,Credit Card,Completed
+ORD11302,CUST1209,Aditya Desai,Female,58,Nagpur,Home & Kitchen,Bedsheet,3,989.87,29-08-2025,Net Banking,Completed
+ORD11287,CUST1134,Isha Khan,Male,65,Aurangabad,Fashion,Shoes,5,2570.54,29-09-2025,Debit Card,Pending
+ORD10096,CUST1061,Tara Joshi,Male,37,Nashik,Electronics,Smartwatch,1,3899.77,03-04-2025,Credit Card,Completed
+ORD10186,CUST1218,Priya Khan,Male,24,Nagpur,Home & Kitchen,Lamp,6,570.82,24-09-2025,UPI,Pending
+ORD10573,CUST1114,Arjun Desai,Female,47,Nashik,Home & Kitchen,Bedsheet,2,861.72,01-03-2025,Credit Card,Cancelled
+ORD10531,CUST1052,Neha More,Male,26,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,3,1647.4,04-09-2025,Net Banking,Completed
+ORD10818,CUST1034,Omkar Patil,Male,51,PUNE,Home & Kitchen,Lamp,1,616.16,07-09-2025,Credit Card,Completed
+ORD10610,CUST1166,Isha Sharma,,18,Kolhapur,Fashion,Shoes,2,2043.85,25-10-2025,Net Banking,Completed
+ORD10340,CUST1089,Omkar Khan,Female,32,Aurangabad,Home & Kitchen,Lamp,7,670.98,10-04-2025,Net Banking,Shipped
+ORD10295,CUST1075,Sara Patil,Male,31,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,3,2653.15,12-03-2025,Net Banking,Completed
+ORD10031,CUST1065,Meera Joshi,Female,25,Nagpur,Electronics,Laptop,1,58576.29,25-03-2025,UPI,Shipped
+ORD11339,CUST1061,Aarav Patil,Female,56,Kolhapur,Fashion,Shoes,2,2263.68,18-11-2025,Credit Card,Pending
+ORD10744,CUST1078,Aditya Sharma,Female,,Nashik,Electronics,Smartphone,7,18517.77,31-03-2025,Credit Card,Pending
+ORD10258,CUST1055,Maya Patil,,31,Pune,Beauty,Face Wash,1,239.52,13-03-2025,UPI,Completed
+ORD11223,CUST1143,Sneha Kulkarni,Male,29,Aurangabad,Electronics,Smartwatch,5,4351.78,04-06-2025,Debit Card,Pending
+ORD11170,CUST1138,Dev Sharma,Male,56,Aurangabad,Grocery,Tea,5,242.6,07-12-2025,UPI,Pending
+ORD11349,CUST1078,Omkar More,,21,Thane,Fashion,Jacket,5,2889.19,29-09-2025,Net Banking,Completed
+ORD10925,CUST1081,Omkar Joshi,Female,23,Mumbai,Fashion,Shoes,3,2029.66,24-01-2025,Net Banking,Completed
+ORD11454,CUST1189,Rohan Desai,Male,29,Mumbai,Home & Kitchen,Bedsheet,5,973.04,20-02-2025,Debit Card,Returned
+ORD10900,CUST1014,Anaya Jadhav,Male,34,Chhatrapati Sambhajinagar,Beauty,Sunscreen,7,504.52,10-09-2025,Net Banking,Returned
+ORD11079,CUST1250,Kabir Patil,Male,28,Nagpur,Grocery,Rice,4,72.37,14-12-2025,Debit Card,Pending
+ORD11265,CUST1124,Aditya Kulkarni,Female,51,Mumbai,Fashion,Shoes,3,2398.12,29-08-2025,Net Banking,Cancelled
+ORD10637,CUST1185,Dev Patil,Male,63,Mumbai,Home & Kitchen,Bedsheet,4,1023.97,31-12-2025,UPI,Cancelled
+ORD10836,CUST1223,Pooja Patil,Male,53,Kolhapur,Home & Kitchen,Bedsheet,1,903.55,01-09-2025,Net Banking,Completed
+ORD10705,CUST1073,Isha Shah,Female,51,Mumbai,Home & Kitchen,Lamp,4,566.34,28-01-2025,Debit Card,Completed
+ORD10937,CUST1033,Aarav Jadhav,Female,62,,Beauty,Shampoo,3,310.38,01-08-2025,Credit Card,Completed
+ORD10441,CUST1093,Tara Shah,Female,24,Aurangabad,Electronics,Smartwatch,6,4240.85,02-06-2025,Net Banking,Pending
+ORD11028,CUST1233,Priya More,Male,56,Nashik,Grocery,Cooking Oil,3,173.12,31-31-2025,Credit Card,Shipped
+ORD10221,CUST1104,Meera Shah,Female,50,Mumbai,Electronics,Laptop,5,,25-02-2025,UPI,Completed
+ORD10974,CUST1154,Maya Jadhav,Female,48,Nagpur,Fashion,Jeans,2,1286.52,20-08-2025,Net Banking,Completed
+ORD11000,CUST1242,Anaya Khan,Female,28,Chhatrapati Sambhajinagar,Grocery,Tea,1,219.15,13-08-2025,Net Banking,Completed
+ORD11251,CUST1028,Sara Kulkarni,Male,25,Mumbai,Fashion,Jeans,7,1356.73,01-08-2025,Net Banking,Cancelled
+ORD10328,CUST1048,Tara Kulkarni,Female,45,Pune,Grocery,Rice,4,91.77,31-01-2025,Credit Card,Pending
+ORD10697,CUST1046,Tara Joshi,Male,64,Thane,Fashion,Jeans,7,1336.71,06-06-2025,Net Banking,Completed
+ORD11154,CUST1172,Maya Kulkarni,Female,24,Aurangabad,Fashion,Jacket,4,2844.5,28-06-2025,Credit Card,Pending
+ORD10390,CUST1241,Kabir More,Male,41,Mumbai,Home & Kitchen,Bedsheet,4,849.58,26-05-2025,Credit Card,Completed
+ORD11100,CUST1100,Aditya Sharma,Female,25,Nagpur,Fashion,Jeans,6,1633.54,24-12-2025,Net Banking,Completed
+ORD11422,CUST1004,Anaya Patil,Male,57,Aurangabad,Beauty,Sunscreen,6,502.21,14-06-2025,Net Banking,Shipped
+ORD10761,CUST1060,Rahul Sharma,Female,58,Mumbai,Electronics,Headphones,7,2152.55,07-08-2025,Net Banking,Pending
+ORD11312,CUST1221,Omkar More,Other,57,Nashik,Fashion,Jacket,5,3162.08,02-01-2025,Credit Card,Completed
+ORD11110,CUST1128,Meera Patil,Female,25,Pune,Grocery,Cooking Oil,1,165.04,26-10-2025,Net Banking,Completed
+ORD10204,CUST1189,Dev Patil,Male,42,Thane,Electronics,Headphones,6,1939.12,03-12-2025,Cash,Pending
+ORD10857,CUST1072,Aditya More,Male,29,mumbai,Home & Kitchen,Cookware Set,5,2149.85,28-04-2025,Debit Card,Completed
+ORD10898,CUST1214,Omkar Sharma,Male,29,Pune,Fashion,T-Shirt,3,693.02,28-08-2025,Cash,Shipped
+ORD10923,CUST1223,Omkar Shah,Male,34,Nagpur,Electronics,Smartphone,1,17479.81,14-09-2025,Debit Card,Pending
+ORD10614,CUST1076,Sneha Patil,Male,58,Nagpur,Grocery,Rice,1,92.93,30-05-2025,UPI,Completed
+ORD11199,CUST1241,Neha Khan,Female,125,Kolhapur,Electronics,Smartwatch,6,4100.63,22-12-2025,Credit Card,Shipped
+ORD10057,CUST1186,Pooja Patil,Female,62,Chhatrapati Sambhajinagar,Grocery,Biscuits,2,42.64,03-11-2025,Net Banking,Completed
+ORD11087,CUST1043,Sneha Khan,Female,41,Kolhapur,Fashion,Jeans,2,1454.25,22-07-2025,Net Banking,Shipped
+ORD10915,CUST1112,Priya Khan,Female,19,Chhatrapati Sambhajinagar,Fashion,Jacket,3,2767.99,10-07-2025,Debit Card,Cancelled
+ORD10289,CUST1030,Neha Joshi,Male,44,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,3,2292.06,08-05-2025,Credit Card,Completed
+ORD10378,CUST1236,Kunal Rao,Male,54,Thane,Grocery,Tea,4,280.89,09-11-2025,Cash,Completed
+ORD11098,CUST1165,Neha Joshi,Male,43,Kolhapur,Beauty,Face Wash,5,266.91,28-02-2025,Debit Card,Completed
+ORD10296,CUST1082,Rohan Khan,Male,39,Chhatrapati Sambhajinagar,Fashion,Jacket,2,,20-03-2025,Cash,Pending
+ORD10492,CUST1063,Kunal Desai,Male,46,Kolhapur,Home & Kitchen,Bedsheet,4,765.78,14-01-2025,Debit Card,Shipped
+ORD11005,CUST1074,Aarav Rao,Male,45,Mumbai,Electronics,Smartwatch,4,4672.97,06-04-2025,Cash,Cancelled
+ORD10462,CUST1007,Sneha Khan,Female,21,Mumbai,Grocery,Biscuits,4,45.05,26-04-2025,Credit Card,Completed
+ORD10362,CUST1090,Rohan Desai,Female,38,Aurangabad,Fashion,Shoes,6,2136.59,11-12-2025,UPI,Shipped
+ORD10587,CUST1109,Omkar Sharma,Male,22,Thane,Beauty,Moisturizer,6,444,06-12-2025,Credit Card,Shipped
+ORD11046,CUST1061,Rahul Jadhav,Male,,Mumbai,Fashion,T-Shirt,7,658.65,17-11-2025,Cash,Shipped
+ORD10215,CUST1082,Pooja More,Female,43,Thane,Beauty,Shampoo,1,288.4,23-11-2025,Credit Card,Pending
+ORD10198,CUST1167,Sara Patil,Male,44,Pune,Electronics,Smartwatch,1,3973.21,01-05-2025,Credit Card,Pending
+ORD11282,CUST1242,Priya Sharma,Female,52,Thane,Grocery,Biscuits,2,38.98,15-08-2025,Cash,Pending
+ORD10018,CUST1107,Meera Rao,Male,51,Mumbai,Electronics,Headphones,1,1587.68,04-10-2025,UPI,Pending
+ORD10193,CUST1175,Arjun Patil,Female,57,Chhatrapati Sambhajinagar,Beauty,Shampoo,7,333.98,14-11-2025,Net Banking,Completed
+ORD10151,CUST1134,Aditya Rao,Male,45,Kolhapur,Electronics,Laptop,3,44215.01,04-11-2025,Debit Card,Shipped
+ORD10373,CUST1127,Isha Jadhav,Female,41,Nagpur,Beauty,Moisturizer,1,517.19,09-01-2025,UPI,Shipped
+ORD10544,CUST1063,Tara Kulkarni,Female,54,Mumbai,Beauty,Sunscreen,4,510.86,26-05-2025,Credit Card,Completed
+ORD11250,CUST1042,Rahul Desai,Male,55,Aurangabad,Grocery,Cooking Oil,1,180.81,21-07-2025,Cash,Shipped
+ORD10112,CUST1159,Anaya Joshi,Male,62,Kolhapur,Electronics,Smartwatch,3,4226.92,30-09-2025,Net Banking,Completed
+ORD10079,CUST1126,Arjun Sharma,,32,Chhatrapati Sambhajinagar,Electronics,Headphones,2,1913.55,06-02-2025,Cash,Completed
+ORD10502,CUST1043,Priya Joshi,Male,29,Thane,Electronics,Laptop,1,54583.27,13-03-2025,Cash,Completed
+ORD10593,CUST1014,Meera Shah,Female,54,Mumbai,Grocery,Biscuits,1,45.28,31-12-2025,Cash,Shipped
+ORD10475,CUST1205,Omkar Patil,,28,Thane,Home & Kitchen,Cookware Set,6,1982.53,10-03-2025,Debit Card,Pending
+ORD10856,CUST1145,Aarav Joshi,Male,39,Kolhapur,Fashion,Shoes,6,2039.32,27-06-2025,Cash,Completed
+ORD10366,CUST1165,Pooja Joshi,Female,37,Chhatrapati Sambhajinagar,Home & Kitchen,Bedsheet,5,869.05,05-10-2025,Debit Card,Completed
+ORD10797,CUST1248,Anaya Khan,Male,18,Aurangabad,Electronics,Laptop,1,56010.2,16-08-2025,Debit Card,Shipped
+ORD11020,CUST1014,Aarav Kulkarni,Female,21,Pune,Grocery,Tea,4,264.59,28-05-2025,Net Banking,Pending
+ORD10121,CUST1095,Vikram Sharma,Female,62,Nagpur,Fashion,Shoes,5,1994.88,25-08-2025,Cash,Completed
+ORD10515,CUST1120,Vikram Patil,Female,27,Aurangabad,Beauty,Moisturizer,5,527.23,19-08-2025,Credit Card,Returned
+ORD11323,CUST1142,Dev Joshi,Male,35,Chhatrapati Sambhajinagar,Electronics,Smartphone,7,19196.8,27-06-2025,Cash,Shipped
+ORD10592,CUST1073,Tara Desai,Female,36,Aurangabad,Fashion,Jeans,3,1350.75,08-03-2025,Debit Card,Completed
+ORD10782,CUST1098,Priya Joshi,Male,48,Thane,Fashion,T-Shirt,6,799.85,24-03-2025,UPI,Pending
+ORD10494,CUST1242,Omkar Patil,Male,40,Chhatrapati Sambhajinagar,Beauty,Shampoo,4,340.32,11-06-2025,Credit Card,Completed
+ORD11218,CUST1139,Arjun Khan,Female,65,Thane,Beauty,Moisturizer,6,,06-07-2025,Cash,Shipped
+ORD11360,CUST1012,Isha Desai,Female,37,Nashik,Home & Kitchen,Lamp,5,721.23,12-07-2025,Cash,Pending
+ORD10613,CUST1218,Meera Kulkarni,Male,44,Kolhapur,Grocery,Tea,7,255.66,30-01-2025,Cash,Completed
+ORD11222,CUST1151,Meera Patil,Male,63,Chhatrapati Sambhajinagar,Beauty,Shampoo,3,273.58,04-03-2025,Net Banking,Pending
+ORD10251,CUST1131,Sneha Rao,Male,40,Mumbai,Grocery,Cooking Oil,1,190.4,20-08-2025,Credit Card,Completed
+ORD10001,CUST1024,Anaya Shah,Male,52,Pune,Home & Kitchen,Lamp,5,741.15,12-06-2025,Credit Card,Completed
+ORD10168,CUST1041,Tara Shah,Female,27,Mumbai,Beauty,Moisturizer,1,412.2,25-12-2025,Cash,Completed
+ORD10355,CUST1075,Aditya More,Female,20,Aurangabad,Electronics,Smartwatch,1,4605.4,30-05-2025,Cash,Cancelled
+ORD10484,CUST1166,Aditya Khan,Other,41,Kolhapur,Beauty,Face Wash,3,261.76,24-03-2025,Credit Card,Completed
+ORD10908,CUST1190,Maya Rao,Male,50,Mumbai,Beauty,Sunscreen,6,,24-12-2025,Debit Card,Completed
+ORD10791,CUST1206,Isha Joshi,Male,27,Pune,Fashion,T-Shirt,6,649.28,15-03-2025,Credit Card,Shipped
+ORD11284,CUST1148,Aditya Patil,Female,25,Kolhapur,Grocery,Cooking Oil,7,143.27,25-07-2025,Net Banking,Shipped
+ORD10306,CUST1097,Maya Sharma,Male,43,Mumbai,Electronics,Smartphone,6,15598.39,16-02-2025,Cash,Pending
+ORD11003,CUST1190,Anaya Kulkarni,Female,52,Chhatrapati Sambhajinagar,Beauty,Face Wash,1,287.04,09-07-2025,UPI,Completed
+ORD10239,CUST1006,Priya Rao,Female,57,Nashik,Electronics,Smartwatch,3,4384.45,23-08-2025,UPI,Shipped
+ORD10979,CUST1043,Aditya Khan,Female,54,Nashik,Electronics,Laptop,1,53181.41,02-04-2025,Cash,Shipped
+ORD10823,CUST1131,Isha Shah,Female,51,Mumbai,Fashion,Shoes,5,2284.53,21-03-2025,UPI,Completed
+ORD10834,CUST1065,Aditya Jadhav,Male,37,Mumbai,Grocery,Tea,7,243.5,01-10-2025,Net Banking,Completed
+ORD10269,CUST1068,Dev Sharma,Other,19,Chhatrapati Sambhajinagar,Electronics,Headphones,1,2129.47,14-09-2025,Credit Card,Shipped
+ORD10155,CUST1064,Maya Shah,Female,38,Nagpur,Electronics,Headphones,1,1647.27,01-12-2025,,Completed
+ORD10743,CUST1070,Isha Sharma,Other,64,Thane,Home & Kitchen,Lamp,7,747.35,13-07-2025,Debit Card,Completed
+ORD10887,CUST1136,Arjun Shah,Other,,Pune,Grocery,Rice,2,95.63,18-08-2025,UPI,Completed
+ORD11295,CUST1036,Anaya Desai,Male,19,Aurangabad,Electronics,Smartwatch,3,5100.09,10-10-2025,Debit Card,Pending
+ORD10115,CUST1147,Omkar Shah,Female,27,Chhatrapati Sambhajinagar,Electronics,Smartphone,4,18143.18,09-07-2025,Credit Card,Pending
+ORD10976,CUST1168,Maya Sharma,Female,42,Mumbai,Home & Kitchen,Bedsheet,4,828.73,11-03-2025,UPI,Completed
+ORD11150,CUST1092,Isha Desai,Male,20,Kolhapur,Fashion,Jeans,7,1393.68,26-12-2025,Credit Card,Shipped
+ORD11115,CUST1194,Aditya Rao,Female,31,Mumbai,Electronics,Smartphone,5,20137.5,14-09-2025,Debit Card,Cancelled
+ORD10211,CUST1074,Anaya Sharma,Female,63,,Fashion,Jacket,2,2724.67,30-09-2025,Debit Card,Shipped
+ORD10227,CUST1199,Arjun Shah,Female,56,Kolhapur,Grocery,Tea,1,260.88,21-09-2025,Debit Card,Shipped
+ORD11487,CUST1117,Kabir More,Female,65,Mumbai,Beauty,Shampoo,7,358.89,26-11-2025,Cash,Completed
+ORD10909,CUST1167,Maya Jadhav,Male,22,Nashik,Home & Kitchen,Mixer,4,2707.78,17-08-2025,Cash,Completed
+ORD10870,CUST1106,Kunal Kulkarni,Female,55,Pune,Electronics,Laptop,2,52700.17,19-08-2025,UPI,Shipped
+ORD11439,CUST1152,Priya More,Female,22,Nashik,Grocery,Cooking Oil,7,152.6,26-01-2025,Cash,Completed
+ORD10300,CUST1011,Meera Jadhav,Female,23,Pune,Home & Kitchen,Lamp,4,558.52,19-06-2025,Net Banking,Cancelled
+ORD11176,CUST1129,Rohan Sharma,Male,43,Nashik,Home & Kitchen,Cookware Set,2,1984.45,01-06-2025,Net Banking,Completed
+ORD10478,CUST1104,Neha Shah,Male,55,Pune,Fashion,Shoes,1,2569.97,17-02-2025,Credit Card,Completed
+ORD11119,CUST1085,Arjun More,Female,41,Thane,Beauty,Face Wash,7,240.32,05-07-2025,UPI,Completed
+ORD10356,CUST1205,Arjun Shah,Male,41,Aurangabad,Grocery,Cooking Oil,5,155.95,18-02-2025,UPI,Completed
+ORD11457,CUST1209,Anaya Khan,Male,34,Aurangabad,Electronics,Laptop,2,46911.4,11-05-2025,Cash,Shipped
+ORD10673,CUST1052,Sara Kulkarni,Male,38,Thane,Grocery,Tea,7,228.89,20-11-2025,Debit Card,Shipped
+ORD11288,CUST1212,Pooja Patil,Male,22,Mumbai,Electronics,Smartwatch,5,4165.81,06-12-2025,Debit Card,Completed
+ORD10260,CUST1208,Tara More,Male,49,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,5,1643.58,07-04-2025,Credit Card,Cancelled
+ORD10889,CUST1042,Aditya Desai,Female,41,Pune,Grocery,Rice,4,94.01,07-12-2025,Cash,Completed
+ORD10631,CUST1189,Kunal Desai,Male,28,Thane,Beauty,Moisturizer,3,399.26,11-01-2025,Cash,Completed
+ORD11061,CUST1096,Meera Patil,Female,36,Kolhapur,Home & Kitchen,Mixer,4,3089.81,10-02-2025,Cash,Shipped
+ORD11393,CUST1042,Rohan More,Male,58,Aurangabad,Fashion,T-Shirt,1,722.14,03-09-2025,Cash,Pending
+ORD10335,CUST1032,Maya Khan,Male,38,Nagpur,Home & Kitchen,Mixer,7,2543.69,09-12-2025,Credit Card,Completed
+ORD11026,CUST1187,Vikram Kulkarni,Male,30,Pune,Fashion,T-Shirt,1,826.99,16-03-2025,UPI,Shipped
+ORD10975,CUST1241,Neha Kulkarni,Female,21,Mumbai,Electronics,Headphones,1,1578.11,22-07-2025,UPI,Completed
+ORD10671,CUST1113,Aarav Joshi,Male,25,Aurangabad,Electronics,Headphones,5,1756.76,04-09-2025,Debit Card,Completed
+ORD11498,CUST1216,Tara Kulkarni,Female,58,,Fashion,Jeans,7,1432.02,07-02-2025,Cash,Completed
+ORD11025,CUST1086,Omkar Patil,Female,24,Kolhapur,Electronics,Smartphone,5,20317.74,29-01-2025,UPI,Cancelled
+ORD11066,CUST1117,Rohan Rao,Female,,Nagpur,Home & Kitchen,Cookware Set,5,2139.78,17-01-2025,Debit Card,Completed
+ORD10547,CUST1113,Rahul Sharma,Male,22,Nagpur,Home & Kitchen,Cookware Set,6,1934.25,07-01-2025,UPI,Cancelled
+ORD10145,CUST1213,Neha Desai,Male,50,Aurangabad,Electronics,Smartwatch,1,5127.54,29-10-2025,Cash,Pending
+ORD10581,CUST1024,Kabir Rao,Female,62,Pune,Grocery,Biscuits,3,44.72,15-06-2025,Net Banking,Pending
+ORD10330,CUST1182,Priya More,Female,41,Chhatrapati Sambhajinagar,Grocery,Biscuits,4,37.12,31-07-2025,Credit Card,Completed
+ORD11035,CUST1210,Anaya Patil,Male,37,Pune,Grocery,Cooking Oil,1,142.95,14-10-2025,Credit Card,Completed
+ORD10420,CUST1016,Sara Desai,Female,53,Chhatrapati Sambhajinagar,Home & Kitchen,Cookware Set,4,2180.44,07-05-2025,Credit Card,Completed
+ORD10699,CUST1126,Dev Khan,Female,53,Pune,Home & Kitchen,Cookware Set,4,1631.48,30-09-2025,Credit Card,Completed
+ORD11262,CUST1078,Dev Rao,Female,55,Aurangabad,Home & Kitchen,Mixer,2,3017.79,20-04-2025,Cash,Completed
+ORD11214,CUST1146,Rahul Desai,Male,42,Kolhapur,Home & Kitchen,Bedsheet,5,800.75,02-03-2025,Debit Card,Completed
+ORD11488,CUST1227,Maya Sharma,Other,48,Pune,Beauty,Moisturizer,4,400.16,06-04-2025,Debit Card,Completed
+ORD11442,CUST1097,Tara Rao,Female,53,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,4,153.62,07-02-2025,Credit Card,Completed
+ORD10770,CUST1029,Neha Joshi,Female,40,Nagpur,Grocery,Cooking Oil,4,171.32,10-11-2025,Debit Card,Completed
+ORD10298,CUST1172,Pooja Desai,Male,35,Nagpur,Electronics,Smartwatch,1,4607.74,24-04-2025,,Completed
+ORD10706,CUST1225,Arjun Shah,Female,34,Chhatrapati Sambhajinagar,Beauty,Shampoo,4,289.15,22-10-2025,Net Banking,Completed
+ORD10409,CUST1240,Dev Desai,Male,19,Aurangabad,Electronics,Laptop,6,53408.75,05-04-2025,Credit Card,Shipped
+ORD11373,CUST1006,Arjun Kulkarni,Female,40,Nagpur,Grocery,Rice,6,82.34,01-05-2025,Credit Card,Shipped
+ORD11063,CUST1216,Priya More,Male,18,Mumbai,Beauty,Shampoo,6,290.09,07-11-2025,Credit Card,Completed
+ORD10607,CUST1155,Sara Rao,Female,58,Nashik,Beauty,Moisturizer,6,405.05,26-04-2025,Net Banking,Shipped
+ORD10893,CUST1044,Rahul Sharma,Female,24,Chhatrapati Sambhajinagar,Beauty,Moisturizer,6,463.75,18-01-2025,Credit Card,Shipped
+ORD10498,CUST1006,Neha Shah,Female,47,Nashik,Grocery,Cooking Oil,6,178.46,14-11-2025,Credit Card,Shipped
+ORD10108,CUST1084,Aarav Patil,Female,55,Thane,Home & Kitchen,Cookware Set,4,2044.87,04-09-2025,Cash,Cancelled
+ORD11310,CUST1117,Sneha Joshi,Male,59,Kolhapur,Electronics,Laptop,3,55619.52,23-01-2025,Credit Card,Shipped
+ORD11106,CUST1191,Kabir Sharma,Female,48,MUMBAI,Beauty,Moisturizer,1,397.54,23-07-2025,Cash,Completed
+ORD10126,CUST1087,Vikram Joshi,Female,,,Grocery,Biscuits,3,36.7,11-04-2025,Cash,Shipped
+ORD10471,CUST1066,Aditya Shah,Male,,Thane,Grocery,Rice,6,80.3,19-05-2025,Cash,Pending
+ORD10421,CUST1161,Rohan Joshi,Male,18,Aurangabad,Fashion,Shoes,7,2532.79,21-06-2025,Credit Card,Pending
+ORD10742,CUST1111,Rohan Joshi,Male,60,Kolhapur,Beauty,Moisturizer,7,412.26,08-06-2025,UPI,Completed
+ORD11208,CUST1063,Aarav Sharma,Female,36,Thane,Fashion,Jacket,3,2440.39,13-08-2025,Cash,Completed
+ORD11436,CUST1072,Meera Shah,Male,22,Pune,Fashion,Jacket,2,2936.01,14-01-2025,UPI,Pending
+ORD10247,CUST1148,Neha Jadhav,Male,65,Kolhapur,Grocery,Biscuits,6,38.84,03-12-2025,Credit Card,Completed
+ORD11230,CUST1169,Aditya Jadhav,Female,20,Nashik,Home & Kitchen,Mixer,3,2442.76,12-02-2025,UPI,Completed
+ORD10268,CUST1048,Sneha Rao,Female,46,Nashik,Home & Kitchen,Bedsheet,1,1005.47,10-04-2025,Credit Card,Completed
+ORD10546,CUST1108,Priya Rao,Female,62,Pune,Grocery,Tea,3,243.56,02-01-2025,Credit Card,Shipped
+ORD10050,CUST1096,Meera Kulkarni,Female,52,Kolhapur,Electronics,Laptop,7,48725.88,25-09-2025,Cash,Pending
+ORD10162,CUST1192,Aarav Kulkarni,Other,40,Thane,Beauty,Sunscreen,5,653.14,05-09-2025,Cash,Shipped
+ORD10208,CUST1163,Priya More,Female,52,Aurangabad,Grocery,Biscuits,4,34.88,26-08-2025,UPI,Pending
+ORD10578,CUST1093,Pooja Khan,Female,37,Chhatrapati Sambhajinagar,Home & Kitchen,Lamp,1,,19-02-2025,Debit Card,Pending
+ORD10514,CUST1043,Vikram Khan,Female,43,Kolhapur,Grocery,Rice,7,95.2,01-06-2025,Credit Card,Completed
+ORD10068,CUST1095,Aditya More,Male,60,Nashik,Beauty,Shampoo,5,292.38,25-06-2025,Credit Card,Shipped
+ORD11456,CUST1087,Neha Kulkarni,Female,30,Pune,Grocery,Rice,5,77.36,02-01-2025,Debit Card,Pending
+ORD11362,CUST1249,Tara Khan,Female,45,Pune,Grocery,Biscuits,5,41.59,29-08-2025,UPI,Returned
+ORD10346,CUST1197,Arjun Desai,Female,19,Nashik,Beauty,Sunscreen,6,596.84,13-01-2025,Debit Card,Cancelled
+ORD11355,CUST1183,Rohan Shah,Male,29,Mumbai,Beauty,Moisturizer,3,523.07,09-08-2025,Cash,Completed
+ORD10343,CUST1250,Priya Rao,Female,36,Chhatrapati Sambhajinagar,Grocery,Rice,1,72.41,13-06-2025,Cash,Completed
+ORD10707,CUST1113,Meera Patil,Female,50,Pune,Electronics,Headphones,5,1738.7,27-04-2025,Net Banking,Completed
+ORD10800,CUST1046,Rahul Patil,Female,50,Nagpur,Grocery,Rice,6,75.66,17-10-2025,,Pending
+ORD10759,CUST1161,Neha Shah,,24,Mumbai,Electronics,Headphones,5,2114.54,21-11-2025,Credit Card,Completed
+ORD11186,CUST1068,Aarav Shah,Female,61,Nashik,Home & Kitchen,Bedsheet,4,1019.15,06-05-2025,UPI,Shipped
+ORD10002,CUST1120,Priya Patil,Male,59,Kolhapur,Fashion,Shoes,4,2327.45,07-01-2025,Net Banking,Completed
+ORD10308,CUST1037,Meera Rao,Female,64,Chhatrapati Sambhajinagar,Home & Kitchen,Mixer,7,2233.21,15-02-2025,Debit Card,Completed
+ORD11252,CUST1120,Anaya Kulkarni,Female,51,Nagpur,Electronics,Smartphone,2,16243.95,16-01-2025,Cash,Completed
+ORD10882,CUST1137,Arjun Desai,Male,45,Kolhapur,Home & Kitchen,Mixer,7,3042.29,10-11-2025,Net Banking,Completed
+ORD10826,CUST1133,Kabir Kulkarni,Female,29,Pune,Grocery,Biscuits,3,41.63,22-05-2025,Credit Card,Completed
+ORD11075,CUST1243,Vikram Khan,Male,32,Nagpur,Beauty,Moisturizer,5,387.08,08-10-2025,UPI,Shipped
+ORD10645,CUST1172,Tara Desai,Male,38,Kolhapur,Fashion,Jacket,5,2430.77,22-06-2025,Debit Card,Completed
+ORD11377,CUST1159,Priya Sharma,Male,41,Aurangabad,Beauty,Moisturizer,7,496.47,14-06-2025,Debit Card,Shipped
+ORD10758,CUST1015,Neha Rao,Female,34,Nagpur,Beauty,Shampoo,3,303.15,22-05-2025,UPI,Completed
+ORD11320,CUST1034,Kunal Joshi,Male,37,Nagpur,Beauty,Face Wash,4,247.23,21-04-2025,Credit Card,Completed
+ORD10006,CUST1065,Rohan Shah,Male,41,Kolhapur,Fashion,Jeans,3,1569.46,14-08-2025,Credit Card,Shipped
+ORD10936,CUST1250,Aarav Khan,Male,47,Aurangabad,Home & Kitchen,Lamp,7,612.46,27-04-2025,UPI,Pending
+ORD11328,CUST1069,Kabir Shah,Male,58,Pune,Grocery,Cooking Oil,5,177.52,01-06-2025,Debit Card,Completed
+ORD11231,CUST1145,Rahul Joshi,Female,25,Kolhapur,Grocery,Rice,6,95.33,10-01-2025,Cash,Cancelled
+ORD11245,CUST1145,Aarav Shah,Male,36,Aurangabad,Electronics,Smartphone,1,19823.44,08-02-2025,Debit Card,Completed
+ORD11178,CUST1119,Arjun Jadhav,Male,55,Mumbai,Grocery,Tea,3,286.81,09-12-2025,Credit Card,Cancelled
+ORD11089,CUST1225,Rohan Patil,Male,19,Thane,Grocery,Biscuits,6,35.03,03-06-2025,Net Banking,Completed
+ORD10620,CUST1038,Aarav More,Male,48,Mumbai,Beauty,Face Wash,1,296.87,31-07-2025,Net Banking,Pending
+ORD10639,CUST1143,Isha Khan,Male,24,Kolhapur,Home & Kitchen,Mixer,1,2942.14,26-11-2025,Credit Card,Completed
+ORD11306,CUST1035,Maya Shah,Male,25,Thane,Grocery,Biscuits,2,35.76,22-06-2025,Debit Card,Shipped
+ORD10793,CUST1193,Priya Khan,Female,34,Thane,Fashion,Jeans,3,1201.41,21-01-2025,Cash,Completed
+ORD10991,CUST1127,Pooja Patil,Female,25,Nashik,Fashion,Jacket,4,3340.03,27-04-2025,Debit Card,Completed
+ORD10616,CUST1084,Tara Patil,Male,62,Thane,Fashion,Jeans,2,1530.32,06-08-2025,Credit Card,Completed
+ORD10009,CUST1112,Kabir Khan,Male,49,Mumbai,Grocery,Tea,2,210.68,03-01-2025,Net Banking,Completed
+ORD10034,CUST1082,Neha Sharma,Female,49,Chhatrapati Sambhajinagar,Electronics,Headphones,6,1674.96,07-06-2025,,Shipped
+ORD10584,CUST1138,Vikram Patil,,59,Pune,Beauty,Moisturizer,4,496.29,07-01-2025,Debit Card,Shipped
+ORD10122,CUST1107,Anaya Joshi,,59,Thane,Electronics,Smartwatch,7,4348.49,28-12-2025,Credit Card,Completed
+ORD11347,CUST1206,Aarav Joshi,Male,44,Kolhapur,Grocery,Rice,1,89.45,11-12-2025,Debit Card,Shipped
+ORD10511,CUST1133,Aditya Khan,Male,27,Aurangabad,Home & Kitchen,Lamp,6,770.69,19-03-2025,Credit Card,Pending
+ORD10182,CUST1085,Rahul Kulkarni,Male,49,Mumbai,Electronics,Headphones,2,1692.12,27-03-2025,Debit Card,Shipped
+ORD11072,CUST1185,Aditya More,Male,35,Mumbai,Grocery,Biscuits,5,43.06,14-03-2025,UPI,Returned
+ORD10410,CUST1233,Rohan More,Female,19,Pune,Grocery,Cooking Oil,5,141.65,18-02-2025,Cash,Cancelled
+ORD11088,CUST1029,Vikram More,Female,43,Aurangabad,Fashion,Jacket,7,2984.68,26-05-2025,Credit Card,Completed
+ORD11137,CUST1084,Omkar Patil,Female,33,Thane,Fashion,Jacket,2,2872.98,22-05-2025,,Shipped
+ORD10161,CUST1147,Sneha Desai,Female,56,Aurangabad,Beauty,Face Wash,6,298.45,06-09-2025,Credit Card,Completed
+ORD10393,CUST1061,Rahul Joshi,Female,36,Nashik,Grocery,Biscuits,1,47.64,03-06-2025,Cash,Cancelled
+ORD10763,CUST1182,Omkar Jadhav,Male,35,Aurangabad,Electronics,Laptop,5,45808.7,04-12-2025,Cash,Pending
+ORD11441,CUST1075,Kabir Rao,Female,20,Kolhapur,Beauty,Moisturizer,2,388.94,30-06-2025,Cash,Pending
+ORD10922,CUST1194,Sneha Khan,Male,60,Chhatrapati Sambhajinagar,Beauty,Shampoo,7,369.09,27-02-2025,UPI,Completed
+ORD10973,CUST1228,Tara More,Female,64,Nagpur,Home & Kitchen,Mixer,6,2684.92,08-08-2025,Cash,Completed
+ORD11311,CUST1067,Vikram Joshi,Male,39,Chhatrapati Sambhajinagar,Home & Kitchen,Bedsheet,5,928.91,10-05-2025,UPI,Returned
+ORD10389,CUST1071,Pooja Jadhav,Male,51,Aurangabad,Electronics,Smartphone,3,18067.41,06-06-2025,Debit Card,Completed
+ORD10954,CUST1163,Arjun Desai,Other,44,Nagpur,Home & Kitchen,Cookware Set,6,2090.42,19-06-2025,Cash,Completed
+ORD10236,CUST1197,Priya Sharma,Female,45,Thane,Beauty,Shampoo,3,286.85,20-07-2025,Cash,Completed
+ORD11350,CUST1141,Isha Patil,Other,37,Chhatrapati Sambhajinagar,Fashion,Jeans,1,1597.84,05-03-2025,Cash,Completed
+ORD11158,CUST1132,Arjun Jadhav,Male,23,Kolhapur,Fashion,Jeans,6,1224.83,08-05-2025,Credit Card,Pending
+ORD10385,CUST1040,Sara Patil,Female,63,Pune,Beauty,Sunscreen,1,506.52,05-06-2025,Debit Card,Cancelled
+ORD10878,CUST1193,Arjun Joshi,Male,42,Thane,Electronics,Headphones,2,2130.35,19-08-2025,Credit Card,Completed
+ORD10465,CUST1099,Aarav Kulkarni,Female,56,Pune,Grocery,Cooking Oil,7,178.07,15-02-2025,Credit Card,Pending
+ORD11162,CUST1168,Kabir Shah,Female,52,Nagpur,Beauty,Moisturizer,2,426.64,05-03-2025,Credit Card,Completed
+ORD11053,CUST1173,Anaya Joshi,Male,,Chhatrapati Sambhajinagar,Fashion,Jacket,5,2916.22,15-10-2025,UPI,Pending
+ORD10859,CUST1097,Omkar More,Male,35,Thane,Beauty,Moisturizer,1,493.73,13-05-2025,Debit Card,Completed
+ORD10272,CUST1195,Priya More,Female,51,Pune,Fashion,Jeans,6,1481.43,20-01-2025,Net Banking,Completed
+ORD10241,CUST1150,Rahul Desai,Male,46,Mumbai,Home & Kitchen,Mixer,2,3027.41,14-04-2025,Net Banking,Cancelled
+ORD10781,CUST1043,Neha Joshi,Female,34,Aurangabad,Beauty,Face Wash,5,219.94,28-04-2025,Net Banking,Completed
+ORD10930,CUST1027,Aarav Jadhav,Male,64,Chhatrapati Sambhajinagar,Fashion,Shoes,7,2570.65,28-03-2025,Cash,Cancelled
+ORD10476,CUST1036,Aarav Sharma,Male,50,Kolhapur,Electronics,Headphones,6,1802.37,19-01-2025,Net Banking,Completed
+ORD10249,CUST1018,Kabir Desai,Female,24,Kolhapur,Grocery,Rice,7,92.62,04-07-2025,Cash,Completed
+ORD10044,CUST1219,Maya Jadhav,Other,65,Nashik,Home & Kitchen,Bedsheet,5,905.93,01-06-2025,Cash,Shipped
+ORD11316,CUST1156,Omkar Patil,Female,20,Nashik,Electronics,Smartphone,1,19203.97,04-08-2025,Cash,Shipped
+ORD11105,CUST1172,Aditya More,Male,25,Nashik,Beauty,Face Wash,5,291.9,28-06-2025,Debit Card,Completed
+ORD11334,CUST1200,Neha Desai,Male,64,,Home & Kitchen,Lamp,2,660.35,14-05-2025,Debit Card,Completed
+ORD10561,CUST1183,Rohan Shah,Male,44,Chhatrapati Sambhajinagar,Grocery,Rice,4,87.91,21-07-2025,Debit Card,Completed
+ORD10483,CUST1230,Rahul Rao,Male,61,Nashik,Electronics,Smartwatch,2,5145.36,07-01-2025,Debit Card,Completed
+ORD10953,CUST1193,Kabir Patil,Female,52,Chhatrapati Sambhajinagar,Electronics,Laptop,6,61387.52,22-01-2025,,Completed
+ORD10051,CUST1247,Tara Shah,Male,27,Kolhapur,Fashion,Jacket,1,3248.83,12-01-2025,UPI,Cancelled
+ORD11479,CUST1239,Kabir Shah,Male,31,Mumbai,Fashion,Jacket,2,,21-08-2025,Credit Card,Completed
+ORD10275,CUST1050,Priya Sharma,Male,56,Nagpur,Beauty,Face Wash,2,,25-01-2025,Debit Card,Completed
+ORD10487,CUST1210,Pooja More,Male,54,Nashik,Grocery,Cooking Oil,7,173.88,14-05-2025,Debit Card,Completed
+ORD10682,CUST1107,Rohan Rao,Male,20,Mumbai,Fashion,T-Shirt,6,636.9,17-11-2025,Cash,Completed
+ORD11209,CUST1107,Arjun Patil,Female,57,Nashik,Beauty,Face Wash,4,251.77,29-09-2025,Credit Card,Completed
+ORD10888,CUST1214,Tara More,Male,32,Mumbai,Grocery,Rice,7,91.78,26-12-2025,Debit Card,Shipped
+ORD10661,CUST1118,Meera Joshi,Female,20,Mumbai,Grocery,Tea,3,221.86,09-03-2025,Credit Card,Completed
+ORD11340,CUST1074,Kunal Jadhav,Male,59,,Grocery,Tea,5,272.17,02-05-2025,Cash,Completed
+ORD10597,CUST1192,Aditya More,Female,24,Chhatrapati Sambhajinagar,Grocery,Cooking Oil,5,184.69,05-09-2025,Net Banking,Completed
+ORD10999,CUST1013,Arjun Rao,Male,37,Aurangabad,Electronics,Laptop,7,50381.86,26-07-2025,Cash,Pending
+ORD10869,CUST1214,Dev Desai,Female,62,Nagpur,Electronics,Headphones,5,1920.67,26-06-2025,Credit Card,Pending
+ORD11263,CUST1054,Pooja Kulkarni,Female,53,Nagpur,Fashion,Jeans,2,1328.74,06-12-2025,Debit Card,Completed
+ORD10305,CUST1157,Isha Khan,Female,51,Chhatrapati Sambhajinagar,Electronics,Headphones,5,1982.77,15-06-2025,Debit Card,Pending
+ORD10123,CUST1249,Rohan Desai,Female,44,Thane,Grocery,Cooking Oil,6,154.55,31-12-2025,Debit Card,Cancelled
+ORD10234,CUST1107,Maya More,Female,25,Kolhapur,Grocery,Rice,2,70.8,19-02-2025,UPI,Returned
+ORD11278,CUST1211,Kabir Desai,Male,47,Kolhapur,Grocery,Biscuits,1,45.99,24-03-2025,UPI,Completed
+ORD10830,CUST1053,Priya Khan,Female,59,Pune,Electronics,Headphones,4,1923.35,29-04-2025,UPI,Returned
+ORD11453,CUST1170,Neha Shah,Female,21,Pune,Grocery,Cooking Oil,2,172.59,08-12-2025,Debit Card,Completed
+ORD10448,CUST1052,Anaya Shah,Female,50,Aurangabad,Grocery,Tea,4,267.55,12-08-2025,Credit Card,Shipped
+ORD10841,CUST1243,Tara Khan,Female,21,Nashik,Home & Kitchen,Lamp,3,707.78,28-12-2025,Debit Card,Pending
+ORD10203,CUST1104,Isha Kulkarni,Male,65,Nagpur,Beauty,Sunscreen,4,643.96,04-05-2025,Debit Card,Completed
+ORD10754,CUST1184,Omkar Jadhav,Male,65,Aurangabad,Home & Kitchen,Cookware Set,4,2114.62,22-03-2025,UPI,Completed
+ORD10512,CUST1091,Aarav Patil,Male,28,Thane,Fashion,Shoes,1,2414.6,18-07-2025,UPI,Cancelled
+ORD10611,CUST1072,Dev Khan,Female,55,Kolhapur,Fashion,Shoes,4,2375.16,20-12-2025,Debit Card,Completed
+ORD10701,CUST1246,Pooja More,Female,21,Chhatrapati Sambhajinagar,Fashion,T-Shirt,4,811.42,13-01-2025,Debit Card,Shipped
+ORD11444,CUST1012,Tara Patil,Male,65,Nagpur,Electronics,Smartphone,5,21045.52,24-07-2025,Debit Card,Completed
+ORD11145,CUST1120,Aditya Rao,Female,37,Nashik,Home & Kitchen,Mixer,5,2641.72,25-03-2025,Net Banking,Pending
+ORD10369,CUST1092,Kabir Kulkarni,Male, ,Pune,Electronics,Smartphone,7,16150.82,10-10-2025,Credit Card,Shipped
+ORD10049,CUST1103,Isha More,Female,57,Thane,Home & Kitchen,Mixer,4,3045.98,30-05-2025,Debit Card,Pending
+ORD10773,CUST1129,Arjun Shah,Other,59,Pune,Fashion,Shoes,2,,30-10-2025,Credit Card,Returned
+ORD11232,CUST1084,Priya More,Male,39,Thane,Home & Kitchen,Lamp,1,559.95,05-12-2025,Credit Card,Completed
+ORD10970,CUST1039,Maya Kulkarni,Female,53,Pune,Fashion,Shoes,2,1980.37,23-04-2025,Cash,Shipped
